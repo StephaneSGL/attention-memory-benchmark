@@ -1,0 +1,60 @@
+One Key per Pair - Attention Memory Benchmark
+Copyright (c) 2026 Stephane LEOPOLD
+
+1. Papers, figures, documentation and dataset
+
+Stephane LEOPOLD licenses the original text, illustrations, questions,
+translations and protected selection and arrangement of the dataset,
+including applicable sui generis database rights, under Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+The complete terms are included in CC-BY-4.0.txt and available at
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+When sharing licensed material or adaptations, credit Stephane LEOPOLD,
+retain the required notices, identify the license, link to the source
+where reasonably practicable and indicate changes. The manner of
+attribution may be adapted to the medium in accordance with section 3.
+CITATION.cff provides the preferred reference. No particular citation
+style is mandatory.
+
+2. Research software attribution license, version 1.0
+
+This separate grant covers the original software in methods/, verify.py
+and the original computation scripts in annexes/reference-fixtures.zip.
+It does not add conditions to material licensed under section 1.
+
+Permission is granted free of charge to use, reproduce, modify and
+distribute the software in source or binary form, subject to these terms:
+
+(a) Retain this copyright notice, grant and disclaimer in copies or
+substantial portions. In binary distributions include them in accompanying
+documentation or another reasonably accessible notice.
+
+(b) When distributing this software or a substantial adaptation, credit
+Stephane LEOPOLD and identify One Key per Pair in the accompanying
+documentation or, for a paper containing the software, in the references.
+Indicate significant modifications.
+
+(c) If you use the software under this grant to produce results for public
+release, include a citation to Stephane LEOPOLD, One Key per Pair (2026)
+in the associated publication, project documentation or dataset card.
+The citation format may follow the conventions of the publication.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR
+IS NOT LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+SOFTWARE OR ITS USE.
+
+3. Scope
+
+This license does not cover third-party models, weights, libraries,
+trademarks or other rights held by third parties. Neither section claims
+exclusive rights in facts, mathematical ideas, or independently written
+implementations. Applicable exceptions and limitations remain unaffected.
+No endorsement is implied.
+
+Preferred source
+https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark

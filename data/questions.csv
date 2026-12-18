@@ -1,0 +1,433 @@
+split,question,english_translation,expected,original_input_fr
+pilot,arithmetic-1,"A workshop receives 17 boxes of 24 screws and uses 93 screws. How many screws from this delivery remain?
+Answer with the integer in digits only, without units or explanation.",315,"Un atelier reçoit 17 cartons de 24 vis et en utilise 93. Combien de vis de cette livraison reste-t-il ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,arithmetic-2,"How many minutes pass between 8:47 a.m. and 12:16 p.m. on the same day?
+Answer with the integer in digits only, without units or explanation.",209,"Combien de minutes s'écoulent entre 8 h 47 et 12 h 16 le même jour ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,arithmetic-3,"What is the remainder when 873 is divided by 29?
+Answer with the integer in digits only, without units or explanation.",3,"Quel est le reste de la division euclidienne de 873 par 29 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,arithmetic-4,"A coat costs 240 euros before a 15% discount. How much does it cost in euros after the discount?
+Answer with the integer in digits only, without units or explanation.",204,"Un manteau coûte 240 euros avant une réduction de 15 %. Quel est son prix en euros après réduction ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,code-1,"What integer does this Python program print?
+print(sum(range(4, 20, 3)))
+Answer with the integer in digits only, without units or explanation.",69,"Quel entier affiche ce programme Python ?
+print(sum(range(4, 20, 3)))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,code-2,"What integer does this Python program print?
+x = 2
+for i in [3, 1, 4]:
+    x = 2 * x + i
+print(x)
+Answer with the integer in digits only, without units or explanation.",34,"Quel entier affiche ce programme Python ?
+x = 2
+for i in [3, 1, 4]:
+    x = 2 * x + i
+print(x)
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,code-3,"What integer does this Python program print?
+a = [13, 25, 37, 49, 61, 73]
+print(a[::-2][1])
+Answer with the integer in digits only, without units or explanation.",49,"Quel entier affiche ce programme Python ?
+a = [13, 25, 37, 49, 61, 73]
+print(a[::-2][1])
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,code-4,"What integer does this Python program print?
+a = [5, 2, 5, 3, 5, 2]
+print(sum(x*x for x in set(a)))
+Answer with the integer in digits only, without units or explanation.",38,"Quel entier affiche ce programme Python ?
+a = [5, 2, 5, 3, 5, 2]
+print(sum(x*x for x in set(a)))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,logic-1,"There are 14 people in line when I join at the back. Three people ahead of me leave. What is my position from the front?
+Answer with the integer in digits only, without units or explanation.",12,"Avant mon arrivée, 14 personnes font la queue. Je me place à la fin. Trois personnes devant moi partent. Quel est mon rang depuis le début de la file ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,logic-2,"Four runners finish without a tie. Lila finishes before Sami and after Noé. Jade finishes after Sami. What place does Sami take?
+Answer with the integer in digits only, without units or explanation.",3,"Quatre coureurs finissent sans égalité. Lila arrive avant Sami et après Noé. Jade arrive après Sami. Quel est le rang de Sami ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,logic-3,"A box contains ten red, ten blue and ten green tokens. How many must you draw blind without replacement to guarantee four of one color?
+Answer with the integer in digits only, without units or explanation.",10,"Une boîte contient des jetons rouges, bleus et verts, dix de chaque couleur. Combien faut-il en tirer au minimum à l'aveugle, sans remise, pour être certain d'avoir quatre jetons d'une même couleur ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,logic-4,"Five seats are numbered 1 to 5 from left to right. Ana is in seat 2. Max is immediately to Ana's right and Léo immediately to Max's right. What is Léo's seat number?
+Answer with the integer in digits only, without units or explanation.",4,"Cinq sièges sont numérotés de 1 à 5 de gauche à droite. Ana est au siège 2. Max est juste à droite d'Ana et Léo est juste à droite de Max. Quel est le numéro du siège de Léo ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,lookup-1,"Each locker has a code.
+C2=894, P7=721, F6=359, F8=195, H1=536
+What is the code for locker F6?
+Answer with the integer in digits only, without units or explanation.",359,"Chaque casier porte un code.
+C2=894, P7=721, F6=359, F8=195, H1=536
+Quel est le code du casier F6 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,lookup-2,"Each locker has a code.
+A8=573, N8=254, J1=187, P3=169, G2=826, N3=481, L4=923, M3=368, C2=842, N5=199, B9=519
+What is the code for locker N3?
+Answer with the integer in digits only, without units or explanation.",481,"Chaque casier porte un code.
+A8=573, N8=254, J1=187, P3=169, G2=826, N3=481, L4=923, M3=368, C2=842, N5=199, B9=519
+Quel est le code du casier N3 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,lookup-3,"Each locker has a code.
+T1=457, Y8=832, A2=413, B5=827, H7=294, K2=391, F1=765, W3=182, D2=591, J7=127, M8=839, P9=947, K1=268, G4=671, F5=285, H2=815, L7=418, E3=572, K7=632, N2=194, P3=716, T2=856, B3=392, R8=218, K3=927, S2=458, C9=612, J2=789, D7=421, G2=139, A7=835, F7=642, L1=251, T7=784, W7=916, S6=971, O4=658
+What is the code for locker K7?
+Answer with the integer in digits only, without units or explanation.",632,"Chaque casier porte un code.
+T1=457, Y8=832, A2=413, B5=827, H7=294, K2=391, F1=765, W3=182, D2=591, J7=127, M8=839, P9=947, K1=268, G4=671, F5=285, H2=815, L7=418, E3=572, K7=632, N2=194, P3=716, T2=856, B3=392, R8=218, K3=927, S2=458, C9=612, J2=789, D7=421, G2=139, A7=835, F7=642, L1=251, T7=784, W7=916, S6=971, O4=658
+Quel est le code du casier K7 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+pilot,lookup-4,"Each locker has a code.
+W9=813, A4=163, K4=928, Y5=415, F4=693, D3=829, H8=382, L5=519, T3=917, T1=587, X4=156, G8=285, H9=624, J8=256, M1=198, W6=591, D7=483, Z5=134, B3=725, P4=678, G1=397, T4=853, N8=146, D4=827, C9=278, E3=495, L4=863, T8=981, M4=538, S6=812, J3=749, F3=476, Q4=375, T2=683, K5=487, O2=153, V4=936, H4=671, G3=485, J4=865, H3=783, T9=236, Z4=628
+What is the code for locker T4?
+Answer with the integer in digits only, without units or explanation.",853,"Chaque casier porte un code.
+W9=813, A4=163, K4=928, Y5=415, F4=693, D3=829, H8=382, L5=519, T3=917, T1=587, X4=156, G8=285, H9=624, J8=256, M1=198, W6=591, D7=483, Z5=134, B3=725, P4=678, G1=397, T4=853, N8=146, D4=827, C9=278, E3=495, L4=863, T8=981, M4=538, S6=812, J3=749, F3=476, Q4=375, T2=683, K5=487, O2=153, V4=936, H4=671, G3=485, J4=865, H3=783, T9=236, Z4=628
+Quel est le code du casier T4 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-1,"A tank holds 386 liters of water. A pump adds 17 liters per minute for 9 minutes. How many liters are in the tank now?
+Answer with the integer in digits only, without units or explanation.",539,"Un réservoir contient 386 litres d'eau. Une pompe y ajoute 17 litres par minute pendant 9 minutes. Combien de litres contient-il alors ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-2,"A rectangular plot measures 37 by 18 meters. How many meters of fencing are needed around it, leaving a 4-meter entrance?
+Answer with the integer in digits only, without units or explanation.",106,"Une parcelle rectangulaire mesure 37 mètres sur 18. On clôture son contour sauf une entrée de 4 mètres. Combien de mètres de clôture faut-il ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-3,"Alice cycles three eighths of a 72-kilometer trip and walks the rest. How many kilometers does she walk?
+Answer with the integer in digits only, without units or explanation.",45,"Pour une randonnée de 72 kilomètres, Alice fait trois huitièmes du trajet à vélo et le reste à pied. Combien de kilomètres marche-t-elle ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-4,"A 25-meter roll is cut into as many complete 60-centimeter lengths as possible without loss. How many centimeters remain?
+Answer with the integer in digits only, without units or explanation.",40,"Un rouleau de 25 mètres est découpé en longueurs de 60 centimètres, sans perte. Combien de centimètres reste-t-il après avoir fait le maximum de longueurs entières ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-5,"A train departs at 22:36 and arrives at 01:14 the next day. There is no clock change. How long is the journey in minutes?
+Answer with the integer in digits only, without units or explanation.",158,"Un train part à 22 h 36 et arrive à 1 h 14 le lendemain. Il n'y a pas de changement d'heure. Quelle est la durée du trajet en minutes ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-6,"A club had 160 members. Membership grew by 25% and then fell by 10% of the new total. How many members remain?
+Answer with the integer in digits only, without units or explanation.",180,"Un club comptait 160 membres. Son effectif a augmenté de 25 %, puis diminué de 10 % du nouvel effectif. Combien de membres reste-t-il ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-7,"A customer pays 50 euros for six notebooks at 3 euros each and four pens at 2 euros each. How many euros in change are due?
+Answer with the integer in digits only, without units or explanation.",24,"Un client paie avec 50 euros pour six cahiers à 3 euros et quatre stylos à 2 euros. Combien d'euros doit-on lui rendre ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-8,"A road is 14 centimeters long on a map at a scale of 1 to 50,000. What is its actual length in kilometers?
+Answer with the integer in digits only, without units or explanation.",7,"Une carte à l'échelle 1 pour 50 000 montre une route de 14 centimètres. Quelle est la longueur réelle de cette route en kilomètres ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-9,"A student's first four grades are 12, 17, 15 and 13. What fifth grade gives an equally weighted average of 15?
+Answer with the integer in digits only, without units or explanation.",18,"Les quatre premières notes d'un élève sont 12, 17, 15 et 13. Quelle cinquième note lui faut-il pour une moyenne de 15 à coefficients égaux ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-10,"A shuttle carries 18 passengers per trip. What is the minimum number of trips needed to carry all 295 passengers?
+Answer with the integer in digits only, without units or explanation.",17,"Chaque navette peut transporter 18 passagers par trajet. Quel est le nombre minimal de trajets pour transporter 295 passagers sans en laisser sur place ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-11,"A server transfers 45 megabytes per second at a constant rate. How many megabytes does it send in two minutes and eight seconds?
+Answer with the integer in digits only, without units or explanation.",5760,"Un serveur transfère 45 mégaoctets par seconde à débit constant. Combien de mégaoctets envoie-t-il en deux minutes et huit secondes ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-12,"A recipe for eight people uses 360 grams of rice. How many grams serve fourteen people at the same portion size?
+Answer with the integer in digits only, without units or explanation.",630,"Une recette pour huit personnes utilise 360 grammes de riz. En gardant la même portion par personne, combien de grammes faut-il pour quatorze personnes ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-13,"A solid cube 9 centimeters on a side is cut without loss into cubes 3 centimeters on a side. How many small cubes result?
+Answer with the integer in digits only, without units or explanation.",27,"Un cube plein de 9 centimètres de côté est découpé sans perte en petits cubes de 3 centimètres de côté. Combien de petits cubes obtient-on ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-14,"A library orders three batches of 46 novels and two batches of 31 comic books. How many books is that in all?
+Answer with the integer in digits only, without units or explanation.",200,"Une bibliothèque commande trois lots de 46 romans et deux lots de 31 bandes dessinées. Combien de livres cela représente-t-il en tout ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-15,"A pool holds 740 liters. Each minute 18 liters flow in and 31 flow out. How many liters remain after 24 minutes?
+Answer with the integer in digits only, without units or explanation.",428,"Un bassin contient 740 litres. Chaque minute, 18 litres entrent et 31 litres sortent. Combien de litres reste-t-il au bout de 24 minutes ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,arithmetic-16,"A fully charged 90-watt-hour battery powers a constant 12-watt load without losses. How many minutes until the battery runs out?
+Answer with the integer in digits only, without units or explanation.",450,"Une batterie de 90 wattheures, entièrement chargée, alimente un appareil de 12 watts constants sans perte. En combien de minutes se vide-t-elle ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-1,"What integer does this Python 3 program print?
+a = [2, 8, 3, 5, 9]
+print(sum(a[1:4]))
+Answer with the integer in digits only, without units or explanation.",16,"Quel entier affiche ce programme Python 3 ?
+a = [2, 8, 3, 5, 9]
+print(sum(a[1:4]))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-2,"What integer does this Python 3 program print?
+x = 35
+while x > 8:
+    x -= 6
+print(x)
+Answer with the integer in digits only, without units or explanation.",5,"Quel entier affiche ce programme Python 3 ?
+x = 35
+while x > 8:
+    x -= 6
+print(x)
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-3,"What integer does this Python 3 program print?
+d = {'a': 12, 'b': 7}
+d['b'] += d['a']
+print(sum(d.values()))
+Answer with the integer in digits only, without units or explanation.",31,"Quel entier affiche ce programme Python 3 ?
+d = {'a': 12, 'b': 7}
+d['b'] += d['a']
+print(sum(d.values()))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-4,"What integer does this Python 3 program print?
+print(sum(x for x in range(1, 13) if x % 3 == 0))
+Answer with the integer in digits only, without units or explanation.",30,"Quel entier affiche ce programme Python 3 ?
+print(sum(x for x in range(1, 13) if x % 3 == 0))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-5,"What integer does this Python 3 program print?
+a = [4, 7, 9]
+b = a.copy()
+b[0] = 15
+print(a[0] + b[0])
+Answer with the integer in digits only, without units or explanation.",19,"Quel entier affiche ce programme Python 3 ?
+a = [4, 7, 9]
+b = a.copy()
+b[0] = 15
+print(a[0] + b[0])
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-6,"What integer does this Python 3 program print?
+x = 6
+y = 11
+x, y = y - x, x + y
+print(x * y)
+Answer with the integer in digits only, without units or explanation.",85,"Quel entier affiche ce programme Python 3 ?
+x = 6
+y = 11
+x, y = y - x, x + y
+print(x * y)
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-7,"What integer does this Python 3 program print?
+s = 'abracadabra'
+print(s.count('a') * len(s))
+Answer with the integer in digits only, without units or explanation.",55,"Quel entier affiche ce programme Python 3 ?
+s = 'abracadabra'
+print(s.count('a') * len(s))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-8,"What integer does this Python 3 program print?
+a = [9, 3, 8, 2, 6]
+a.sort()
+print(a[-2] * a[1])
+Answer with the integer in digits only, without units or explanation.",24,"Quel entier affiche ce programme Python 3 ?
+a = [9, 3, 8, 2, 6]
+a.sort()
+print(a[-2] * a[1])
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-9,"What integer does this Python 3 program print?
+def f(x):
+    return x * x - 1
+print(f(2) + f(5))
+Answer with the integer in digits only, without units or explanation.",27,"Quel entier affiche ce programme Python 3 ?
+def f(x):
+    return x * x - 1
+print(f(2) + f(5))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-10,"What integer does this Python 3 program print?
+n = 247
+print(n // 10 + n % 10)
+Answer with the integer in digits only, without units or explanation.",31,"Quel entier affiche ce programme Python 3 ?
+n = 247
+print(n // 10 + n % 10)
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-11,"What integer does this Python 3 program print?
+a = [2, 4, 6]
+a.insert(1, 9)
+print(a.pop() + a[1])
+Answer with the integer in digits only, without units or explanation.",15,"Quel entier affiche ce programme Python 3 ?
+a = [2, 4, 6]
+a.insert(1, 9)
+print(a.pop() + a[1])
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-12,"What integer does this Python 3 program print?
+s = 0
+for i in range(1, 4):
+    for j in range(2, 5):
+        s += i * j
+print(s)
+Answer with the integer in digits only, without units or explanation.",54,"Quel entier affiche ce programme Python 3 ?
+s = 0
+for i in range(1, 4):
+    for j in range(2, 5):
+        s += i * j
+print(s)
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-13,"What integer does this Python 3 program print?
+a = [7, 2, 7, 5]
+print(sum(i for i, x in enumerate(a, 1) if x == 7))
+Answer with the integer in digits only, without units or explanation.",4,"Quel entier affiche ce programme Python 3 ?
+a = [7, 2, 7, 5]
+print(sum(i for i, x in enumerate(a, 1) if x == 7))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-14,"What integer does this Python 3 program print?
+x = 1
+for a in [2, 3, 4]:
+    x *= a + 1
+print(x)
+Answer with the integer in digits only, without units or explanation.",60,"Quel entier affiche ce programme Python 3 ?
+x = 1
+for a in [2, 3, 4]:
+    x *= a + 1
+print(x)
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-15,"What integer does this Python 3 program print?
+s = '12-4-23'
+print(sum(map(int, s.split('-'))))
+Answer with the integer in digits only, without units or explanation.",39,"Quel entier affiche ce programme Python 3 ?
+s = '12-4-23'
+print(sum(map(int, s.split('-'))))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,code-16,"What integer does this Python 3 program print?
+a = [5, 9, 2]
+b = [4, 3, 7]
+print(sum(x*y for x, y in zip(a, b)))
+Answer with the integer in digits only, without units or explanation.",61,"Quel entier affiche ce programme Python 3 ?
+a = [5, 9, 2]
+b = [4, 3, 7]
+print(sum(x*y for x, y in zip(a, b)))
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-1,"I am thinking of an integer strictly between 50 and 80 divisible by both 7 and 9. What is it?
+Answer with the integer in digits only, without units or explanation.",63,"Je pense à un entier strictement compris entre 50 et 80, multiple à la fois de 7 et de 9. Quel est cet entier ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-2,"A farm has only two-legged chickens and four-legged rabbits. There are 19 heads and 54 legs. How many rabbits are there?
+Answer with the integer in digits only, without units or explanation.",8,"Dans une ferme, il y a uniquement des poules à deux pattes et des lapins à quatre pattes. Je compte 19 têtes et 54 pattes. Combien y a-t-il de lapins ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-3,"A drawer holds 9 black socks, 7 white socks and 5 blue socks. How many must you draw blind without replacement to guarantee a white sock?
+Answer with the integer in digits only, without units or explanation.",15,"Un tiroir contient 9 chaussettes noires, 7 blanches et 5 bleues. Combien faut-il en prendre à l'aveugle, sans remise, pour être certain d'avoir une blanche ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-4,"Six friends meet. Each shakes hands with each other person exactly once. How many handshakes take place?
+Answer with the integer in digits only, without units or explanation.",15,"Six amis se réunissent. Chaque personne serre une seule fois la main de chacune des autres. Combien de poignées de main ont lieu en tout ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-5,"A father is exactly three times as old as his son. In six years he will be exactly twice as old as his son. How old is his son today in years?
+Answer with the integer in digits only, without units or explanation.",6,"Un père a exactement trois fois l'âge de son fils. Dans six ans, il aura exactement deux fois l'âge du fils. Quel âge en années a le fils aujourd'hui ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-6,"A counter cycles through the digits 0 to 9 and back to 0. Starting at 7, what digit does it show after 26 single steps?
+Answer with the integer in digits only, without units or explanation.",3,"Un compteur parcourt les chiffres de 0 à 9 dans l'ordre puis revient à 0. En partant de 7, quel chiffre affiche-t-il après 26 avances d'un cran ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-7,"Two bells ring together at noon. One rings every 12 minutes and the other every 18 minutes. How many minutes until they next ring together?
+Answer with the integer in digits only, without units or explanation.",36,"Deux sonneries retentissent ensemble à midi. La première sonne toutes les 12 minutes et la seconde toutes les 18 minutes. Après combien de minutes sonneront-elles de nouveau ensemble pour la première fois ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-8,"Three boxes numbered 1, 2 and 3 contain a single marble between them. The marble is in an odd-numbered box other than box 3. What is its box number?
+Answer with the integer in digits only, without units or explanation.",1,"Trois boîtes numérotées 1, 2 et 3 contiennent au total une bille. La bille est dans une boîte de numéro impair et elle n'est pas dans la boîte 3. Quel est le numéro de sa boîte ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-9,"An open book shows consecutive pages with numbers summing to 157. What is the larger page number?
+Answer with the integer in digits only, without units or explanation.",79,"Un livre ouvert montre deux pages consécutives dont les numéros ont pour somme 157. Quel est le plus grand de ces deux numéros ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-10,"A keypad passcode consists of three distinct digits from 1, 2, 3 and 4. How many different passcodes are possible if order matters?
+Answer with the integer in digits only, without units or explanation.",24,"Sur un clavier, un mot de passe comporte trois chiffres différents choisis parmi 1, 2, 3 et 4. Combien de mots de passe distincts peut-on former si l'ordre compte ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-11,"I am a two-digit integer. My digits add up to 11 and my tens digit exceeds my units digit by 3. What number am I?
+Answer with the integer in digits only, without units or explanation.",74,"Je suis un entier à deux chiffres. La somme de mes chiffres vaut 11 et le chiffre des dizaines dépasse de 3 celui des unités. Quel entier suis-je ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-12,"A team plays 12 games without draws. A win earns three points and a loss earns one. With 28 points, how many games did the team win?
+Answer with the integer in digits only, without units or explanation.",8,"Une équipe joue 12 matchs sans nul. Une victoire rapporte trois points et une défaite un point. Avec 28 points au total, combien de matchs a-t-elle gagnés ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-13,"A snail starts at the bottom of a 17-meter well. It climbs 5 meters each day and slips 2 meters each night until it gets out. On which day does it escape, counting the first day as day 1?
+Answer with the integer in digits only, without units or explanation.",5,"Un escargot part du fond d'un puits de 17 mètres. Il monte de 5 mètres chaque jour et redescend de 2 mètres chaque nuit tant qu'il n'est pas sorti. Quel jour sort-il, en comptant le premier jour comme jour 1 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-14,"Of 30 students, 18 play tennis and 17 swim. Each plays at least one of the two sports. How many do both?
+Answer with the integer in digits only, without units or explanation.",5,"Parmi 30 élèves, 18 pratiquent le tennis et 17 la natation. Tous pratiquent au moins un de ces deux sports. Combien pratiquent les deux ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-15,"A robot starts on square 1 and moves forward 3 squares per jump. It stops upon reaching or passing square 20. On which square does it stop?
+Answer with the integer in digits only, without units or explanation.",22,"Un robot part de la case 1 et avance de 3 cases à chaque saut. Il s'arrête dès qu'il atteint ou dépasse la case 20. Sur quelle case s'arrête-t-il ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,logic-16,"Each child has at least one pencil. There are 37 pencils shared among 8 children. What is the smallest possible number held by the child with the most pencils?
+Answer with the integer in digits only, without units or explanation.",5,"Dans un groupe, chaque enfant a au moins un crayon. On répartit 37 crayons entre 8 enfants. Quel est le plus petit nombre possible de crayons détenus par l'enfant qui en a le plus ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-1,"Each locker has a three-digit code.
+X3=369, J3=205, P7=138, W6=141, Q7=476, K3=968, S6=196, F4=771, K8=797, E3=627, R1=661, U7=684, Q9=378, X1=819, L7=687, M5=925, Z6=468, L2=322, E2=906, S9=331, U8=506, A5=377, F8=697, L4=388
+What is the code for locker X3?
+Answer with the integer in digits only, without units or explanation.",369,"Chaque casier porte un code à trois chiffres.
+X3=369, J3=205, P7=138, W6=141, Q7=476, K3=968, S6=196, F4=771, K8=797, E3=627, R1=661, U7=684, Q9=378, X1=819, L7=687, M5=925, Z6=468, L2=322, E2=906, S9=331, U8=506, A5=377, F8=697, L4=388
+Quel est le code du casier X3 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-2,"Each locker has a three-digit code.
+V7=327, Z8=691, U3=421, L6=285, G9=151, Z3=488, F2=314, A8=519, C7=728, B4=126, D7=758, C2=932, S2=604, Y9=689, J4=419, K7=705, Z7=297, Q5=750, N1=848, M4=913, R4=609, V4=157, N7=195, G8=662
+What is the code for locker Z7?
+Answer with the integer in digits only, without units or explanation.",297,"Chaque casier porte un code à trois chiffres.
+V7=327, Z8=691, U3=421, L6=285, G9=151, Z3=488, F2=314, A8=519, C7=728, B4=126, D7=758, C2=932, S2=604, Y9=689, J4=419, K7=705, Z7=297, Q5=750, N1=848, M4=913, R4=609, V4=157, N7=195, G8=662
+Quel est le code du casier Z7 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-3,"Each locker has a three-digit code.
+P6=428, F5=210, R8=917, R2=979, E1=965, M9=458, B4=227, H2=204, G9=726, D3=704, R1=361, V6=389, M4=875, T5=463, V9=582, U2=928, Q4=982, W5=868, C5=272, H5=700, Z4=225, B6=374, S3=146, J4=278
+What is the code for locker G9?
+Answer with the integer in digits only, without units or explanation.",726,"Chaque casier porte un code à trois chiffres.
+P6=428, F5=210, R8=917, R2=979, E1=965, M9=458, B4=227, H2=204, G9=726, D3=704, R1=361, V6=389, M4=875, T5=463, V9=582, U2=928, Q4=982, W5=868, C5=272, H5=700, Z4=225, B6=374, S3=146, J4=278
+Quel est le code du casier G9 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-4,"Each locker has a three-digit code.
+P3=598, D9=189, Z3=370, R9=656, P7=713, E6=694, X9=441, Y4=336, E1=791, L1=793, K5=625, N2=413, N8=456, X6=683, X4=407, A2=655, H9=846, Q4=970, J9=198, S6=962, M2=405, V1=765, S9=215, K1=692
+What is the code for locker K1?
+Answer with the integer in digits only, without units or explanation.",692,"Chaque casier porte un code à trois chiffres.
+P3=598, D9=189, Z3=370, R9=656, P7=713, E6=694, X9=441, Y4=336, E1=791, L1=793, K5=625, N2=413, N8=456, X6=683, X4=407, A2=655, H9=846, Q4=970, J9=198, S6=962, M2=405, V1=765, S9=215, K1=692
+Quel est le code du casier K1 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-5,"Each locker has a three-digit code.
+X5=977, U8=257, Z2=156, X7=866, A3=290, H5=729, C7=259, T7=183, F7=761, G8=244, Y4=538, H3=168, J8=125, L3=803, E6=247, Q3=422, S7=399, B2=873, T8=861, R7=600, N7=490, W3=158, C6=123, S2=907
+What is the code for locker X7?
+Answer with the integer in digits only, without units or explanation.",866,"Chaque casier porte un code à trois chiffres.
+X5=977, U8=257, Z2=156, X7=866, A3=290, H5=729, C7=259, T7=183, F7=761, G8=244, Y4=538, H3=168, J8=125, L3=803, E6=247, Q3=422, S7=399, B2=873, T8=861, R7=600, N7=490, W3=158, C6=123, S2=907
+Quel est le code du casier X7 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-6,"Each locker has a three-digit code.
+L1=783, G6=500, R5=264, M2=400, E1=448, H2=734, R7=960, G4=545, Y7=568, P5=624, E7=318, U5=430, C1=187, U4=454, U9=302, Z4=493, S6=300, C6=306, T2=310, D3=274, Y5=180, J4=583, S3=236, F4=263
+What is the code for locker U9?
+Answer with the integer in digits only, without units or explanation.",302,"Chaque casier porte un code à trois chiffres.
+L1=783, G6=500, R5=264, M2=400, E1=448, H2=734, R7=960, G4=545, Y7=568, P5=624, E7=318, U5=430, C1=187, U4=454, U9=302, Z4=493, S6=300, C6=306, T2=310, D3=274, Y5=180, J4=583, S3=236, F4=263
+Quel est le code du casier U9 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-7,"Each locker has a three-digit code.
+V9=754, M2=132, A3=926, C1=615, Q4=276, M1=520, V8=424, K7=844, V1=924, C7=154, S4=102, Y6=171, W7=908, U8=841, P8=594, R8=948, S1=786, W1=238, P1=870, G6=673, F2=896, B9=164, N9=663, Q6=967
+What is the code for locker F2?
+Answer with the integer in digits only, without units or explanation.",896,"Chaque casier porte un code à trois chiffres.
+V9=754, M2=132, A3=926, C1=615, Q4=276, M1=520, V8=424, K7=844, V1=924, C7=154, S4=102, Y6=171, W7=908, U8=841, P8=594, R8=948, S1=786, W1=238, P1=870, G6=673, F2=896, B9=164, N9=663, Q6=967
+Quel est le code du casier F2 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-8,"Each locker has a three-digit code.
+U5=365, B6=398, R6=554, D5=631, J7=852, E4=254, G8=139, E7=502, H1=569, J6=128, X3=816, G2=644, E8=475, X4=886, F2=709, C4=392, X5=344, L6=485, Q8=333, W9=980, P4=564, E3=828, L4=330, L1=442
+What is the code for locker G8?
+Answer with the integer in digits only, without units or explanation.",139,"Chaque casier porte un code à trois chiffres.
+U5=365, B6=398, R6=554, D5=631, J7=852, E4=254, G8=139, E7=502, H1=569, J6=128, X3=816, G2=644, E8=475, X4=886, F2=709, C4=392, X5=344, L6=485, Q8=333, W9=980, P4=564, E3=828, L4=330, L1=442
+Quel est le code du casier G8 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-9,"Each locker has a three-digit code.
+E3=200, T8=367, C6=223, E4=313, G9=677, S7=649, N9=155, A7=487, H8=637, B3=354, B5=834, K5=606, R5=492, M2=250, J1=927, Z7=865, R3=503, V8=465, V6=879, J5=309, K2=357, L5=150, W5=228, G1=981
+What is the code for locker R5?
+Answer with the integer in digits only, without units or explanation.",492,"Chaque casier porte un code à trois chiffres.
+E3=200, T8=367, C6=223, E4=313, G9=677, S7=649, N9=155, A7=487, H8=637, B3=354, B5=834, K5=606, R5=492, M2=250, J1=927, Z7=865, R3=503, V8=465, V6=879, J5=309, K2=357, L5=150, W5=228, G1=981
+Quel est le code du casier R5 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-10,"Each locker has a three-digit code.
+U6=510, Y3=650, K4=119, R4=626, T3=524, B2=636, F7=397, B7=719, L9=283, U7=433, J2=646, N3=319, M9=903, C7=762, K1=469, Q5=177, M3=707, D5=745, F9=799, T6=217, L6=988, E6=642, H5=778, K7=994
+What is the code for locker Y3?
+Answer with the integer in digits only, without units or explanation.",650,"Chaque casier porte un code à trois chiffres.
+U6=510, Y3=650, K4=119, R4=626, T3=524, B2=636, F7=397, B7=719, L9=283, U7=433, J2=646, N3=319, M9=903, C7=762, K1=469, Q5=177, M3=707, D5=745, F9=799, T6=217, L6=988, E6=642, H5=778, K7=994
+Quel est le code du casier Y3 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-11,"Each locker has a three-digit code.
+N3=721, B2=890, H6=792, Z9=497, D8=712, P3=280, T2=590, R4=664, U8=669, F9=963, W2=222, S2=103, N9=350, B5=720, Y7=639, M9=153, C1=910, A9=460, J4=149, U5=915, D7=837, K6=292, A7=587, N4=619
+What is the code for locker J4?
+Answer with the integer in digits only, without units or explanation.",149,"Chaque casier porte un code à trois chiffres.
+N3=721, B2=890, H6=792, Z9=497, D8=712, P3=280, T2=590, R4=664, U8=669, F9=963, W2=222, S2=103, N9=350, B5=720, Y7=639, M9=153, C1=910, A9=460, J4=149, U5=915, D7=837, K6=292, A7=587, N4=619
+Quel est le code du casier J4 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-12,"Each locker has a three-digit code.
+N9=630, U5=934, H9=942, W7=504, L2=134, C5=345, L4=972, U1=842, J5=383, V5=472, M2=648, C9=394, H1=674, D1=827, N2=581, S7=356, K1=140, P3=295, H2=483, S9=592, B8=987, P9=629, E4=751, Y1=113
+What is the code for locker V5?
+Answer with the integer in digits only, without units or explanation.",472,"Chaque casier porte un code à trois chiffres.
+N9=630, U5=934, H9=942, W7=504, L2=134, C5=345, L4=972, U1=842, J5=383, V5=472, M2=648, C9=394, H1=674, D1=827, N2=581, S7=356, K1=140, P3=295, H2=483, S9=592, B8=987, P9=629, E4=751, Y1=113
+Quel est le code du casier V5 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-13,"Each locker has a three-digit code.
+T6=845, R3=169, A7=420, E3=166, M3=955, U8=401, J5=833, D8=775, C4=509, B2=133, N2=411, Z7=805, L8=973, C1=681, W8=550, D4=996, T2=403, L3=585, D3=946, Y4=362, V5=284, A1=174, L1=620, J4=956
+What is the code for locker L1?
+Answer with the integer in digits only, without units or explanation.",620,"Chaque casier porte un code à trois chiffres.
+T6=845, R3=169, A7=420, E3=166, M3=955, U8=401, J5=833, D8=775, C4=509, B2=133, N2=411, Z7=805, L8=973, C1=681, W8=550, D4=996, T2=403, L3=585, D3=946, Y4=362, V5=284, A1=174, L1=620, J4=956
+Quel est le code du casier L1 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-14,"Each locker has a three-digit code.
+A3=408, Z9=234, T4=652, H9=529, M7=107, C4=679, Z5=522, H7=954, U5=579, N5=998, W4=478, A5=211, R4=233, B8=486, K5=371, M8=613, G9=935, W6=161, C5=832, L7=850, J4=477, H2=201, Y8=823, Z7=638
+What is the code for locker C4?
+Answer with the integer in digits only, without units or explanation.",679,"Chaque casier porte un code à trois chiffres.
+A3=408, Z9=234, T4=652, H9=529, M7=107, C4=679, Z5=522, H7=954, U5=579, N5=998, W4=478, A5=211, R4=233, B8=486, K5=371, M8=613, G9=935, W6=161, C5=832, L7=850, J4=477, H2=201, Y8=823, Z7=638
+Quel est le code du casier C4 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-15,"Each locker has a three-digit code.
+K2=108, H2=532, Y6=464, D5=912, V8=685, W7=406, N7=618, K1=246, T7=127, U4=298, Y7=360, J6=897, X1=447, E6=104, K6=657, U3=439, T1=914, B9=230, C5=724, D4=985, B6=766, K9=597, P9=208, W1=710
+What is the code for locker U3?
+Answer with the integer in digits only, without units or explanation.",439,"Chaque casier porte un code à trois chiffres.
+K2=108, H2=532, Y6=464, D5=912, V8=685, W7=406, N7=618, K1=246, T7=127, U4=298, Y7=360, J6=897, X1=447, E6=104, K6=657, U3=439, T1=914, B9=230, C5=724, D4=985, B6=766, K9=597, P9=208, W1=710
+Quel est le code du casier U3 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."
+validation,lookup-16,"Each locker has a three-digit code.
+A4=921, Y9=311, Q3=995, V9=170, K4=781, G9=380, Y6=776, S4=266, M7=382, G2=802, E7=889, F3=543, T2=363, M5=516, R8=804, V2=859, H7=798, H8=501, E4=738, E6=874, B1=375, M3=851, F7=452, V7=533
+What is the code for locker F3?
+Answer with the integer in digits only, without units or explanation.",543,"Chaque casier porte un code à trois chiffres.
+A4=921, Y9=311, Q3=995, V9=170, K4=781, G9=380, Y6=776, S4=266, M7=382, G2=802, E7=889, F3=543, T2=363, M5=516, R8=804, V2=859, H7=798, H8=501, E4=738, E6=874, B1=375, M3=851, F7=452, V7=533
+Quel est le code du casier F3 ?
+Réponds uniquement par l'entier en chiffres, sans unité ni explication."

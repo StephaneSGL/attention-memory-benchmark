@@ -1,0 +1,254 @@
+{
+  "trials": 112,
+  "scores": {
+    "native": {
+      "name": "Native Qwen4",
+      "correct": 11,
+      "split": [
+        3,
+        1,
+        3,
+        4
+      ],
+      "leading": 12,
+      "leading_split": [
+        3,
+        1,
+        4,
+        4
+      ],
+      "same_tokens": 16,
+      "lost": [],
+      "won": [],
+      "cut": 0,
+      "nonpositive": 0,
+      "total_heads": 0
+    },
+    "dense": {
+      "name": "Recomputed softmax",
+      "correct": 10,
+      "split": [
+        3,
+        0,
+        3,
+        4
+      ],
+      "leading": 11,
+      "leading_split": [
+        3,
+        0,
+        4,
+        4
+      ],
+      "same_tokens": 12,
+      "lost": [
+        "code-4"
+      ],
+      "won": [],
+      "cut": 0,
+      "nonpositive": 0,
+      "total_heads": 302880
+    },
+    "first": {
+      "name": "R040, first layer QSA",
+      "correct": 11,
+      "split": [
+        3,
+        0,
+        4,
+        4
+      ],
+      "leading": 11,
+      "leading_split": [
+        3,
+        0,
+        4,
+        4
+      ],
+      "same_tokens": 11,
+      "lost": [
+        "code-4"
+      ],
+      "won": [
+        "logic-1"
+      ],
+      "cut": 0,
+      "nonpositive": 0,
+      "total_heads": 30256
+    },
+    "five": {
+      "name": "R040, first 5 QSA",
+      "correct": 3,
+      "split": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "leading": 6,
+      "leading_split": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "same_tokens": 3,
+      "lost": [
+        "code-4",
+        "logic-2",
+        "logic-3",
+        "logic-4",
+        "lookup-1",
+        "lookup-2",
+        "lookup-3",
+        "lookup-4"
+      ],
+      "won": [],
+      "cut": 8,
+      "nonpositive": 80,
+      "total_heads": 157520
+    },
+    "all": {
+      "name": "R040, 10 QSA",
+      "correct": 0,
+      "split": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "leading": 2,
+      "leading_split": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "same_tokens": 0,
+      "lost": [
+        "arithmetic-1",
+        "arithmetic-2",
+        "arithmetic-4",
+        "code-4",
+        "logic-2",
+        "logic-3",
+        "logic-4",
+        "lookup-1",
+        "lookup-2",
+        "lookup-3",
+        "lookup-4"
+      ],
+      "won": [],
+      "cut": 15,
+      "nonpositive": 80,
+      "total_heads": 323840
+    },
+    "last": {
+      "name": "R040, last QSA",
+      "correct": 10,
+      "split": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "leading": 12,
+      "leading_split": [
+        3,
+        1,
+        4,
+        4
+      ],
+      "same_tokens": 13,
+      "lost": [
+        "logic-3"
+      ],
+      "won": [],
+      "cut": 2,
+      "nonpositive": 0,
+      "total_heads": 30544
+    },
+    "mix10": {
+      "name": "90 % native + 10 % R040",
+      "correct": 9,
+      "split": [
+        3,
+        0,
+        2,
+        4
+      ],
+      "leading": 11,
+      "leading_split": [
+        3,
+        0,
+        4,
+        4
+      ],
+      "same_tokens": 11,
+      "lost": [
+        "code-4",
+        "logic-3"
+      ],
+      "won": [],
+      "cut": 0,
+      "nonpositive": 80,
+      "total_heads": 303200
+    }
+  },
+  "diag": {
+    "outside_q": 69760,
+    "nq": 69760,
+    "outside_k": 8720,
+    "nk": 8720,
+    "negative": 130247,
+    "weights": 11002720,
+    "den_nonpos": 10,
+    "rows": 69760,
+    "dense_rel": [
+      0.002186221769079566,
+      0.0023880151566118,
+      0.002433749847114086
+    ],
+    "affine_rel": [
+      0.30664709210395813,
+      0.5212612450122833,
+      1.5323078632354736
+    ],
+    "stream_rel": [
+      2.0020750923777086e-07,
+      2.9089827080497344e-07,
+      3.7210645587038016e-07
+    ],
+    "qmax": [
+      5.402821063995361,
+      5.907900333404541,
+      6.388156414031982
+    ],
+    "kmax": [
+      5.3153977394104,
+      6.495177984237671,
+      6.815165996551514
+    ],
+    "max_score": [
+      14.598336219787598,
+      18.390027046203613,
+      24.197399139404297
+    ]
+  },
+  "speed": [
+    {
+      "n": 73,
+      "kv": 149504,
+      "moments": 528388,
+      "sdpa_us": 21.0376,
+      "r040_us": 109.7432
+    },
+    {
+      "n": 363,
+      "kv": 743424,
+      "moments": 528388,
+      "sdpa_us": 21.5072,
+      "r040_us": 109.7336
+    }
+  ]
+}

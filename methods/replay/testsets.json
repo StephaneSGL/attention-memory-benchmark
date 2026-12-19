@@ -1,0 +1,26 @@
+{
+  "gsm": {
+    "count": 1319,
+    "min": 47,
+    "max": 212,
+    "order": "bbb6ceeb34dc17ee148c98bb62a92513d30f4273e32ca60fb823f6dc6d8351b0",
+    "bridge": [
+      16141,
+      25
+    ],
+    "ids": "09c3f69acb962e2f4bfe6f5cbd5bc4187ea1ff4ac43d195e9fe711dcbe1f9446",
+    "labels": "708cf5f5f929e8ecf0f15d86c2ed45b16aa54a2fc4d3ad80077c5168717f249f"
+  },
+  "arc": {
+    "count": 1172,
+    "min": 38,
+    "max": 209,
+    "order": "8419df568eacc10f40d15b4b1ba93db894e7c3e5f2ea7aa1271814e21fbf2c21",
+    "bridge": [
+      16141,
+      25
+    ],
+    "ids": "2d4b2b77da7cffd517c9d282b00d54d3ccf225b63890a203f23b81ad32911c49",
+    "labels": "cd8aa7225856c453921d2e3d50f327d4e6764dda5951215fc3b64bde7e3594c8"
+  }
+}

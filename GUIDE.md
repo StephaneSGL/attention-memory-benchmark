@@ -1,6 +1,22 @@
 # Data and reproduction guide
 
-## Reading the tables
+Studies 1 through 4 use the original tables below. [Study 4](GUIDE-4.md) explains physical packing in selected layers. [Studies 5 and 6](GUIDE-5-6.md) extend packing to every layer and test a mixed-precision cache. [Studies 7 and 8](GUIDE-7-8.md) test independent questions, expert routing and extended generation.
+
+## Recompute the published results
+
+Run from the root of the extracted archive with Python 3.11 or later.
+
+```bash
+sha256sum -c --quiet SHA256SUMS
+python3 -B verify.py --math
+python3 -B verify_extra.py
+python3 -B verify_independent.py data
+python3 -B verify_long.py
+```
+
+The mathematical checks use the archived fixtures. The remaining scripts recompute comparisons from recorded observations. Repeating the GPU experiments and checking newly generated text require the model and inputs described in the study guides.
+
+## Reading the tables for studies 1 to 4
 
 | File | Unit | Join keys |
 |---|---|---|
@@ -81,7 +97,7 @@ python3 -B verify.py
 python3 -B verify.py --math
 ```
 
-The verifier reconstructs all 331 scores and the question-level sign-flip distributions from 8,560 graded observations. It also reconstructs all eight memory and speed comparisons from the 960 timed batches and 512 pairs. It matches each mathematical output to the digest recorded on the server. With `--math` it also reproduces those outputs byte for byte. The reference archive preserves the original identifiers, comments and serialized keys verbatim for this check.
+The first verifier reconstructs the original 331 scores and the question-level sign-flip distributions from 8,560 graded observations. It also reconstructs all eight memory and speed comparisons from the 960 timed batches and 512 pairs. It matches each mathematical output to the digest recorded on the server. With `--math` it also reproduces those outputs byte for byte. The reference archive preserves the original identifiers, comments and serialized keys verbatim for this check.
 
 The [intervention code](methods/) includes the affine rule, pair selector, synthetic control and tensor checks. With PyTorch available, run `python3 -B methods/test_pairs.py` for the algebra and masking tests. For physical packing, run `python3 -B methods/test_kv.py` with PyTorch and Transformers. The tensor tests use synthetic inputs with the original batch shapes. No model is downloaded. The recorded model runs are not repeated. The published observations omit generated free text and output token IDs. They support reaggregation and paired analysis. Independent regrading requires a new inference run.
 

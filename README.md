@@ -1,77 +1,67 @@
 # One Key per Pair
 
-**Can a language model keep just one entry from each pair in its memory and still get the answer right?**
+**Can a language model use 40% less memory for its KV cache and still give the same answers at the same speed?**
 
-We tried it on four models. For each eligible pair, we kept one entry and doubled its weight. We did this in five layers, removed the unused entries from GPU memory and asked each model the same 64 questions.
+When you give a model a long document, it keeps a working memory of what it has read. Engineers call this the *KV cache*. We tried cutting it in half by dropping entries. That cost us too many correct answers. We got better results by keeping every position and using fewer bits to store it.
 
-The models got **138 out of 256 answers right**, exactly the same total as the original models. Three answers improved and three got worse. The shorter cache saved memory after the models read the prompts. The full run took longer on every model.
+On **Qwen3-30B-A3B**, a 131,072-token prompt took **7.08 GiB** of cache instead of **12.00 GiB**. That freed **4.92 GiB** on one RTX PRO 6000 Blackwell. The model weights stayed the same size. We hit the 40% target on eight short answers at this length. We narrowly missed it on the long response.
 
-[Read the new paper](papers/03-physical-kv-cache.pdf) · [Compare the measurements](data/cache_comparison.csv) · [Explore all 331 settings](data/scores.csv) · [Verify the results](GUIDE.md)
+[Independent tests](papers/06-independent-tests.pdf) · [128K experiment](papers/07-long-context.pdf) · [Reproduce the results](GUIDE.md) · [Download the release](https://github.com/StephaneSGL/attention-memory-benchmark/releases/tag/v1.2.0)
 
-![Five-layer packing saved 2.68% to 4.83% of the whole cache. Combined throughput fell 1.99% to 4.07% versus native attention.](assets/physical-cache.png)
+## Does the saving last?
 
-## Where did the memory go?
+Every new token goes into the cache at full precision. The number of bytes saved stays constant, but it becomes a smaller share of the total. After 4,096 appends, the cache used **7.45 GiB instead of 12.38 GiB**. That is **39.77% less**, just short of the target.
 
-Take Llama 70B. The five layers we changed used **42.83% less space** for keys and values. The model has 80 layers, so that saved **2.68% of its entire key-value cache**. Across batches of eight prompts, PyTorch reported 9.51 MiB less live memory on average once the prompt had been read.
+![The percentage saved falls from 41.02% at the end of the prompt to 39.77% after 4,096 appends.](assets/long-storage.png)
 
-Peak memory tells a different story. The prototype builds the full cache first, then packs it. By then the run has already reached its peak. On Qwen3-32B, peak allocation was 223.61 MiB higher than on the original model. The same peak occurred when we ran the selection rule without removing entries.
+We compared the original cache (**Native**) with two versions that keep eight layers at full precision and compress the other forty. **Fixed** spaces those eight layers evenly. **Guided** chooses layers where compression most often changed which experts the model used during calibration.
 
-| Five modified layers | KV space saved in those layers | Peak increase vs. native | Decoding rate vs. native | Overall throughput vs. native |
-|---|---:|---:|---:|---:|
-| Qwen3-32B | 38.95% | 223.61 MiB | -0.15% | -2.15% |
-| Mistral Small 24B | 38.60% | 0.27 MiB | -0.30% | -3.13% |
-| Llama 3.3 70B FP8 | 42.83% | 0.26 MiB | -1.43% | -1.99% |
-| Qwen3-30B-A3B | 39.00% | 0.14 MiB | -1.10% | -4.07% |
-
-These are short prompts of 59 to 224 tokens, with up to 12 generated tokens. We replayed the same continuation six times per setting and compared paired times. Overall throughput includes prompt processing, cache preparation and decoding. Longer contexts remain untested with physical packing.
-
-## Which answers changed?
-
-We used two controls. **Native** is the model's usual attention. **Full** uses the R059 selection rule but leaves the discarded entries in memory with zero weight. **Packed** runs the same rule and physically removes them.
-
-| Correct out of 64 | Native | Full, 1 layer | Packed, 1 layer | Full, 5 layers | Packed, 5 layers |
+| Cache at 128K | Correct | Same output as Native | 31-step decode, tokens/s | Prompt + 31 steps, mean | 4,096-step decode, tokens/s |
 |---|---:|---:|---:|---:|---:|
-| Qwen3-32B | 37 | 36 | 36 | 37 | 37 |
-| Mistral Small 24B | 26 | 26 | 26 | 25 | 26 |
-| Llama 3.3 70B FP8 | 37 | 36 | 36 | 37 | 37 |
-| Qwen3-30B-A3B | 38 | 38 | 38 | 38 | 38 |
-| **Total out of 256** | **138** | **136** | **136** | **137** | **138** |
+| Native | 4/8 | 8/8 | 11.40 | 27.294 s | 11.28 |
+| Fixed | 4/8 | 8/8 | 11.89 | 27.193 s | 11.87 |
+| Guided | 4/8 | 8/8 | 11.88 | 27.191 s | 11.82 |
 
-With five modified layers, packing preserved 254 of 256 token sequences compared with Full. Both changes were on Mistral arithmetic questions. One was about how long a 90 Wh battery can power a 12 W load. Packing turned that answer from incorrect to correct. The other answer stayed wrong.
+The first four columns of measurements cover eight inventory questions. All three versions made the same four mistakes. We timed the same 31 tokens under each policy and scored answers separately. Guided changed decoding throughput by **+4.16%**. Including prompt processing, the change was **+0.38%**. The highest PyTorch allocation fell from 75.25 to 70.45 GiB.
 
-Compared with Native, 222 of 256 sequences stayed identical. All 64 locker-code lookups succeeded in both settings. The small test set and repeated questions limit what we can conclude about accuracy elsewhere.
+The last column comes from one separate task. We asked for a numbered list, one line at a time. All three versions generated exactly the same 4,096 tokens, including 819 complete, correctly numbered lines. Including the prompt, Native took 387.80 seconds, Fixed 369.76 and Guided 371.06. Overall throughput rose **4.88% for Fixed** and **4.51% for Guided**. This checks a predictable sequence. It tells us little about long essays or multi-step reasoning.
 
-## Four experiments, three papers
+## Did calibration help on other questions?
 
-| Campaign | Question | Settings | Graded generations |
-|---|---|---:|---:|
-| 1 · Qwen4-35B-A3B-FP8 | Can a fixed-size affine summary replace softmax? | 7 | 112 |
-| 2 · Four-model sweep | Which of 232 individual layers tolerate that change? | 256 | 4,096 |
-| 3 · Pair selection | Can a model still answer correctly when we mask one key per pair? | 48 | 3,072 |
-| 4 · Physical packing | Does removing those entries save memory or time? | 20 | 1,280 |
-| **Total** | **Five GPU models and 80 distinct questions** | **331** | **8,560** |
+We ran the full [ARC-Challenge](https://huggingface.co/datasets/allenai/ai2_arc) and [GSM8K](https://huggingface.co/datasets/openai/gsm8k) test splits. Each response had twelve tokens to give just a letter or a number and stop. A second, exploratory check counted a correct first answer even if an explanation followed or the response ran out of space.
 
-All four campaigns ran on NVIDIA RTX PRO 6000 Blackwell 96 GB cards. Campaigns 1 and 2 share 16 pilot questions. Campaigns 3 and 4 share the other 64. The 960 timing replays are separate from the graded generations. The [Phi 3.5 Mini CPU diagnostic](annexes/phi35.json) and the 1,688 synthetic prefix checks are separate as well.
+| Cache | ARC strict / 1,172 | GSM8K strict / 1,319 | ARC first answer | GSM8K first answer |
+|---|---:|---:|---:|---:|
+| Native | 374 | 542 | 1,110 | 542 |
+| Fixed | 368 | 543 | 1,111 | 543 |
+| Guided | 372 | 541 | 1,111 | 541 |
 
-1. [Mathematical analysis](papers/01-mathematics.pdf) derives the error bound and shows why preserving the sum of attention weights can still give a wrong answer.
-2. [Model experiments](papers/02-benchmarks.pdf) covers the original three campaigns, including the affine method and a simple alternating rule.
-3. [Physical KV cache compaction](papers/03-physical-kv-cache.pdf) measures the live cache, peak memory, decoding speed and answer changes.
+Guided gained **25** correct answers and lost **28** relative to Native on the strict test. It reproduced **2,371 of 2,491** native token sequences exactly. Calibration helped preserve the model's expert choices. Guided changed **11.45%** of expert sets, compared with **11.72%** for Fixed. The pooled reduction was 0.27 percentage points (approximate 95% interval from 0.09 to 0.44). That small routing benefit did not establish an accuracy gain. Guided got just two more answers right than Fixed, with 31 gains and 29 losses. On these short prompts, overall throughput was 1.37% below Native.
 
-### Why did the earlier five-layer result change?
+![Paired differences between Guided and two controls in the fraction of expert sets that changed.](assets/routing-effect.png)
 
-Campaign 3 scored **135/256** with R059. It multiplied probabilities after softmax. Campaign 4 adds a log weight before softmax, which is equivalent in exact arithmetic. Floating-point rounding can change the next token. The full-cache score with that implementation was **137/256**. Comparing **137 with 138** isolates the storage change in this experiment.
+The three random layer selections and the paired uncertainty estimates are in the [policy summaries](data/independent_summary.csv) and [paired comparisons](data/independent_pairs.csv). These are direct-answer tests on one model. They do not measure unrestricted reasoning or writing quality.
 
-![Campaign 3 only. Correct answers gained and lost against native attention under three selection rules.](assets/paired-results.png)
+## How we got here
 
-## Data and reproduction
+| Study | Finding | Evidence |
+|---|---|---|
+| 1. Affine summary | At 363 tokens on Qwen4, R040 used 28.9% fewer bytes but took 5.1 times as long to read. | [Mathematics](papers/01-mathematics.pdf) |
+| 2. Individual layers | We tested each of 232 attention layers in four models. | [Model experiments](papers/02-benchmarks.pdf) |
+| 3. One key per pair | Across four models, R059 scored 135/256 against 138/256 for native attention. | [Earlier scores](data/scores.csv) |
+| 4. Packing five layers | The same total score of 138/256 hid three gains and three losses. | [Physical storage](papers/03-physical-kv-cache.pdf) |
+| 5. Packing every layer | At 32,736 tokens, the four models went from 20/32 correct to 5/32. | [All-layer tests](papers/04-all-layer-kv-cache.pdf) |
+| 6. Mixed precision | Qwen3 retained 48/80 correct. At 32,736 tokens, Guided saved 40.98% after 31 steps and overall throughput fell 3.06%. | [Calibration](papers/05-moe-cache.pdf) |
+| 7. Independent evaluation | Six policies answered 2,491 questions each, with expert choices recorded on matched inputs. | [Independent tests](papers/06-independent-tests.pdf) |
+| 8. Long context | We followed cache storage and speed for 4,096 updates after a 131,072-token prompt. | [Long context](papers/07-long-context.pdf) |
 
-- [Questions and English translations](data/questions.csv) · [Scored trials](data/trials.csv) · [Free-generation timings](data/timings.csv)
-- [Physical cache comparisons](data/cache_comparison.csv) · [Matched sequences](data/cache_pairs.csv) · [All timed replays](data/cache_replays.csv)
-- [Reproduction guide](GUIDE.md) · [Model revisions](annexes/models.json) · [Research code](methods/) · [Release history](CHANGELOG.md)
+The collection includes **24,413 graded generations** across eight studies and five models on NVIDIA RTX PRO 6000 Blackwell 96 GB cards. Repeated questions, timing replays and intermediate checkpoints are distinct from independent questions. [See the counts](CHANGELOG.md).
+
+[Research code](methods/) · [Five-layer results](GUIDE-4.md) · [All layers and mixed precision](GUIDE-5-6.md) · [Independent and long-context tables](GUIDE-7-8.md) · [Model revisions](annexes/models.json)
 
 ## Citation and reuse
 
-**Stephane LEOPOLD (2026). _One Key per Pair: Attention Memory Benchmark_. Version 1.1.0.** [Hugging Face dataset](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark) · [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
+**Stephane LEOPOLD (2026). _One Key per Pair: Attention Memory Benchmark_. Version 1.2.0.** [Hugging Face dataset](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark) · [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
 
 The papers, figures and protected dataset content are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Stephane LEOPOLD when sharing covered material and indicate changes. The [research software terms](LICENSE) require citation when publishing results produced with the supplied software.
 

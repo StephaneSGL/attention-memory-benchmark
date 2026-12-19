@@ -1,0 +1,74 @@
+{
+  "long_sha256": {
+    "q32": {
+      "8192": "e6c8976740af01ff2cd8dcfd54c813a0095ac5650cf9551a4ea38f81ac8aea47",
+      "32736": "8d92f8a3c1c2672164e95b2cf4cd9229f63d9e9abcb33cd49e825a34ff7c3ac8"
+    },
+    "m24": {
+      "8192": "a0ac2f0aaea872e2bff9d1ec32f2b69ebe11e600a076ee682eab6414f7b19dfc",
+      "32736": "6898445adea695a8fcf3b6ef3f056553b65b178de458267e7688c210236509c7"
+    },
+    "l70": {
+      "8192": "4ec41a6fe9f1180f818251e198784d4850774cca5d59741b3ff7466d282fb948",
+      "32736": "070eed74844b873f80f43962fa38855dcc4556dc0ad67512f530ed2ed5d41e5c"
+    },
+    "q30": {
+      "8192": "5f540dc5bdb26605445ca1b1f2212e097afd43b41d082c37d83b9ec347a315ea",
+      "32736": "77186bdea1cdf2ca852ea7e6239c3c9f458aca54513de1e9343051cbb567b5fe"
+    }
+  },
+  "packing_checks": {
+    "q32": {
+      "pre_max": 0.015625,
+      "dec_max": 0.00390625
+    },
+    "m24": {
+      "pre_max": 0.015625,
+      "dec_max": 0.00390625
+    },
+    "l70": {
+      "pre_max": 0.015625,
+      "dec_max": 0.00390625
+    },
+    "q30": {
+      "pre_max": 0.015625,
+      "dec_max": 0.00390625
+    }
+  },
+  "int8_checks": {
+    "tests": [
+      {
+        "batch": 8,
+        "width": 60,
+        "tail": 1,
+        "max_error": 0.0078125
+      },
+      {
+        "batch": 8,
+        "width": 99,
+        "tail": 3,
+        "max_error": 0.0078125
+      },
+      {
+        "batch": 8,
+        "width": 224,
+        "tail": 11,
+        "max_error": 0.00390625
+      },
+      {
+        "batch": 1,
+        "width": 8192,
+        "tail": 31,
+        "max_error": 0.000244140625
+      },
+      {
+        "batch": 1,
+        "width": 32736,
+        "tail": 7,
+        "max_error": 0.0001220703125
+      }
+    ],
+    "packer": "int8pack.pack",
+    "reader": "int8read.decode"
+  }
+}

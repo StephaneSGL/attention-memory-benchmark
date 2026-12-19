@@ -1,0 +1,97 @@
+id,corpus,domain,arm,width,tokens,finish,correct,fact_count,fact_hits,copied_12grams,format_ok,length_ok,repeated,judge_flag,second_flag
+free/01,free,Visitor notice,native,191,111,stop,False,4,4,0,True,True,False,False,False
+free/01,free,Visitor notice,fixed,191,111,stop,False,4,4,0,True,True,False,False,False
+free/02,free,Editorial decision,native,185,124,stop,False,4,4,0,True,True,False,False,False
+free/02,free,Editorial decision,fixed,185,115,stop,False,4,4,0,True,True,False,True,False
+free/03,free,Stock reconciliation,native,187,128,stop,False,4,4,0,True,True,False,False,False
+free/03,free,Stock reconciliation,fixed,187,137,stop,True,4,4,0,True,True,False,False,False
+free/04,free,Audio production,native,180,155,stop,False,4,4,0,True,True,False,True,True
+free/04,free,Audio production,fixed,180,155,stop,False,4,4,0,True,True,False,True,True
+free/05,free,Exhibit caption,native,179,171,stop,True,4,4,0,True,True,False,False,False
+free/05,free,Exhibit caption,fixed,179,173,stop,False,4,4,0,True,True,False,True,True
+free/06,free,Meeting summary,native,176,139,stop,False,4,4,0,True,True,False,True,True
+free/06,free,Meeting summary,fixed,176,136,stop,False,4,4,0,True,True,False,True,True
+free/07,free,Service reply,native,177,129,stop,False,4,3,0,True,True,False,True,True
+free/07,free,Service reply,fixed,177,133,stop,False,4,3,0,True,True,False,False,False
+free/08,free,Scheduling,native,184,177,stop,False,4,4,0,True,True,False,True,True
+free/08,free,Scheduling,fixed,184,168,stop,False,4,4,0,True,True,False,True,True
+free/09,free,Research brief,native,182,150,stop,True,4,4,0,True,True,False,False,False
+free/09,free,Research brief,fixed,182,150,stop,True,4,4,0,True,True,False,False,False
+free/10,free,Restoration note,native,183,169,stop,False,4,4,0,True,True,False,True,True
+free/10,free,Restoration note,fixed,183,168,stop,False,4,4,0,True,True,False,True,True
+free/11,free,Event logistics,native,198,133,stop,False,4,4,0,True,True,False,False,False
+free/11,free,Event logistics,fixed,198,135,stop,False,4,4,0,True,True,False,False,False
+free/12,free,Cartography,native,184,160,stop,False,4,4,0,True,True,False,False,False
+free/12,free,Cartography,fixed,184,167,stop,False,4,4,0,True,True,False,True,True
+free/13,free,Workshop allocation,native,186,136,stop,False,4,4,0,True,True,False,False,False
+free/13,free,Workshop allocation,fixed,186,127,stop,False,4,4,0,True,True,False,False,False
+free/14,free,Correction notice,native,172,141,stop,False,4,4,0,True,True,False,False,False
+free/14,free,Correction notice,fixed,172,143,stop,False,4,4,0,True,True,False,True,True
+free/15,free,Field notes,native,186,135,stop,False,4,4,0,True,True,False,False,False
+free/15,free,Field notes,fixed,186,142,stop,False,4,4,0,True,True,False,False,False
+free/16,free,Recipe planning,native,182,172,stop,False,4,4,0,True,True,False,False,False
+free/16,free,Recipe planning,fixed,182,143,stop,True,4,4,0,True,True,False,False,False
+free/17,free,Publication handoff,native,186,166,stop,False,4,4,0,True,True,False,False,True
+free/17,free,Publication handoff,fixed,186,136,stop,False,4,4,0,True,True,False,False,False
+free/18,free,Fulfillment note,native,170,149,stop,False,4,4,0,True,True,False,True,True
+free/18,free,Fulfillment note,fixed,170,154,stop,False,4,4,0,True,True,False,True,True
+free/19,free,Staff briefing,native,183,170,stop,False,4,4,0,True,True,False,False,False
+free/19,free,Staff briefing,fixed,183,169,stop,False,4,4,0,True,True,False,False,False
+free/20,free,Correspondence,native,190,139,stop,True,4,4,0,True,True,False,False,False
+free/20,free,Correspondence,fixed,190,141,stop,False,4,4,0,True,True,False,True,True
+free/21,free,Program note,native,184,156,stop,False,4,4,0,True,True,False,False,False
+free/21,free,Program note,fixed,184,150,stop,False,4,4,0,True,True,False,True,True
+free/22,free,Repair report,native,182,141,stop,False,4,4,0,True,True,False,True,True
+free/22,free,Repair report,fixed,182,135,stop,False,4,4,0,True,True,False,True,True
+free/23,free,Eligibility decision,native,196,153,stop,False,4,4,0,True,True,False,False,False
+free/23,free,Eligibility decision,fixed,196,153,stop,False,4,4,0,True,True,False,False,False
+free/24,free,Project handover,native,184,134,stop,False,4,4,0,True,True,False,False,False
+free/24,free,Project handover,fixed,184,138,stop,False,4,4,0,True,True,False,False,False
+long/01,long,Museum operations,native,419,945,stop,False,8,8,2,True,True,False,True,True
+long/01,long,Museum operations,fixed,419,948,stop,False,8,0,0,False,False,False,True,True
+long/02,long,Coastal archive,native,397,947,stop,False,8,8,0,True,True,False,True,True
+long/02,long,Coastal archive,fixed,397,908,stop,False,8,8,0,True,True,False,True,True
+long/03,long,Instrument repair,native,387,925,stop,False,8,8,4,True,True,False,True,True
+long/03,long,Instrument repair,fixed,387,1046,stop,False,8,8,3,True,True,False,True,True
+long/04,long,Public gardens,native,385,934,stop,False,8,8,6,True,True,False,True,False
+long/04,long,Public gardens,fixed,385,1057,stop,False,8,8,6,True,True,False,False,False
+long/05,long,Literary festival,native,384,965,stop,False,8,8,79,True,True,False,False,False
+long/05,long,Literary festival,fixed,384,1084,stop,False,8,8,79,True,True,False,False,False
+long/06,long,Public library,native,405,1017,stop,False,8,8,0,True,True,False,True,True
+long/06,long,Public library,fixed,405,1092,stop,False,8,8,0,True,True,False,True,True
+long/07,long,Community kitchen,native,393,1084,stop,False,8,0,85,False,False,False,True,True
+long/07,long,Community kitchen,fixed,393,1046,stop,False,8,0,85,False,False,False,False,True
+long/08,long,Book design,native,387,828,stop,False,8,8,1,True,True,False,False,False
+long/08,long,Book design,fixed,387,903,stop,False,8,8,0,True,True,False,True,True
+long/09,long,Folk dance,native,396,985,stop,False,8,8,0,True,True,False,True,True
+long/09,long,Folk dance,fixed,396,942,stop,False,8,8,5,True,True,False,False,False
+long/10,long,Printmaking,native,386,1042,stop,True,8,8,0,True,True,False,False,False
+long/10,long,Printmaking,fixed,386,1028,stop,False,8,8,0,True,True,False,False,False
+long/11,long,Studio scheduling,native,382,867,stop,False,8,8,10,True,True,False,False,False
+long/11,long,Studio scheduling,fixed,382,937,stop,False,8,0,78,False,False,False,True,True
+long/12,long,Textile display,native,388,973,stop,False,8,8,3,True,True,False,False,False
+long/12,long,Textile display,fixed,388,947,stop,False,8,8,0,True,True,False,True,True
+long/13,long,Orchard records,native,378,1038,stop,False,8,8,6,True,True,False,False,False
+long/13,long,Orchard records,fixed,378,1030,stop,False,8,8,10,True,True,False,True,True
+long/14,long,Puppet theatre,native,384,938,stop,False,8,8,1,True,True,False,True,True
+long/14,long,Puppet theatre,fixed,384,948,stop,False,8,8,13,True,True,False,False,False
+long/15,long,Bicycle library,native,393,927,stop,False,8,8,0,True,True,False,False,False
+long/15,long,Bicycle library,fixed,393,838,stop,False,8,8,5,True,True,False,False,False
+long/16,long,Language club,native,375,897,stop,False,8,8,4,True,True,False,False,False
+long/16,long,Language club,fixed,375,886,stop,False,8,8,0,True,True,False,False,False
+long/17,long,Small press,native,380,926,stop,False,8,8,55,True,True,False,False,False
+long/17,long,Small press,fixed,380,883,stop,False,8,8,55,True,True,False,False,False
+long/18,long,Music archive,native,376,878,stop,False,8,8,1,True,True,False,True,True
+long/18,long,Music archive,fixed,376,779,stop,False,8,8,4,True,True,False,False,False
+long/19,long,Walking routes,native,392,1171,stop,False,8,8,24,True,True,False,True,True
+long/19,long,Walking routes,fixed,392,990,stop,False,8,8,24,True,True,False,True,True
+long/20,long,School newspaper,native,380,803,stop,False,8,8,3,True,True,False,False,False
+long/20,long,School newspaper,fixed,380,965,stop,True,8,8,0,True,True,False,True,False
+long/21,long,Stage design,native,386,865,stop,False,8,8,5,True,True,False,True,True
+long/21,long,Stage design,fixed,386,872,stop,False,8,8,0,True,True,False,True,True
+long/22,long,Community market,native,383,1013,stop,False,8,8,12,True,True,False,True,True
+long/22,long,Community market,fixed,383,985,stop,False,8,8,10,True,True,False,True,True
+long/23,long,Photography club,native,381,939,stop,False,8,8,0,True,True,False,False,True
+long/23,long,Photography club,fixed,381,967,stop,False,8,8,0,True,True,False,True,True
+long/24,long,Railway model,native,385,900,stop,False,8,8,0,True,True,False,True,True
+long/24,long,Railway model,fixed,385,903,stop,False,8,8,0,True,True,False,True,True

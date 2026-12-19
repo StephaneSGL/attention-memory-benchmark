@@ -1,0 +1,318 @@
+{
+  "correct": {
+    "arc": {
+      "n": 1172,
+      "tied_minimum": 248,
+      "fewest_changes_pct": 32.124573378839585,
+      "most_changes_pct": 31.313993174061434,
+      "uniform_policy_pct": 31.46757679180887,
+      "fewest_minus_most": {
+        "delta_pp": 0.8105802047781571,
+        "approximate95_pp": [
+          -0.1824288859673192,
+          1.8035892955236332
+        ],
+        "positive": 29,
+        "negative": 16
+      },
+      "fewest_minus_uniform": {
+        "delta_pp": 0.6569965870307166,
+        "approximate95_pp": [
+          0.005597710449896209,
+          1.3083954636115371
+        ],
+        "positive": 44,
+        "negative": 28
+      },
+      "fewest_minus_fixed": {
+        "delta_pp": 0.7252559726962458,
+        "approximate95_pp": [
+          -0.20907782710265355,
+          1.6595897724951452
+        ],
+        "positive": 22,
+        "negative": 13
+      },
+      "fewest_minus_guided": {
+        "delta_pp": 0.3839590443686007,
+        "approximate95_pp": [
+          -0.505000940489702,
+          1.2729190292269035
+        ],
+        "positive": 19,
+        "negative": 13
+      },
+      "fewest_minus_native": {
+        "delta_pp": 0.21331058020477817,
+        "approximate95_pp": [
+          -0.6104745558032834,
+          1.0370957162128398
+        ],
+        "positive": 15,
+        "negative": 13
+      }
+    },
+    "gsm": {
+      "n": 1319,
+      "tied_minimum": 208,
+      "fewest_changes_pct": 41.48344705585039,
+      "most_changes_pct": 40.75056861258529,
+      "uniform_policy_pct": 41.04624715693707,
+      "fewest_minus_most": {
+        "delta_pp": 0.7328784432650998,
+        "approximate95_pp": [
+          0.10442371273499429,
+          1.3613331737952052
+        ],
+        "positive": 15,
+        "negative": 5
+      },
+      "fewest_minus_uniform": {
+        "delta_pp": 0.4371998989133182,
+        "approximate95_pp": [
+          0.025534900906210856,
+          0.8488648969204255
+        ],
+        "positive": 22,
+        "negative": 11
+      },
+      "fewest_minus_fixed": {
+        "delta_pp": 0.31589588071771546,
+        "approximate95_pp": [
+          -0.20645868831996927,
+          0.8382504497554002
+        ],
+        "positive": 9,
+        "negative": 5
+      },
+      "fewest_minus_guided": {
+        "delta_pp": 0.4675259034622188,
+        "approximate95_pp": [
+          -0.10174384874693587,
+          1.0367956556713733
+        ],
+        "positive": 11,
+        "negative": 5
+      },
+      "fewest_minus_native": {
+        "delta_pp": 0.3917108920899671,
+        "approximate95_pp": [
+          -0.19051701953756117,
+          0.9739388037174954
+        ],
+        "positive": 11,
+        "negative": 6
+      }
+    },
+    "all": {
+      "n": 2491,
+      "tied_minimum": 456,
+      "fewest_changes_pct": 37.08015522547839,
+      "most_changes_pct": 36.31071858691289,
+      "uniform_policy_pct": 36.53954235246889,
+      "fewest_minus_most": {
+        "delta_pp": 0.7694366385655025,
+        "approximate95_pp": [
+          0.19583706656463684,
+          1.343036210566368
+        ],
+        "positive": 44,
+        "negative": 21
+      },
+      "fewest_minus_uniform": {
+        "delta_pp": 0.5406128730095008,
+        "approximate95_pp": [
+          0.16452196390772,
+          0.9167037821112816
+        ],
+        "positive": 66,
+        "negative": 39
+      },
+      "fewest_minus_fixed": {
+        "delta_pp": 0.5084972567911147,
+        "approximate95_pp": [
+          -0.010876054857473227,
+          1.0278705684397025
+        ],
+        "positive": 31,
+        "negative": 18
+      },
+      "fewest_minus_guided": {
+        "delta_pp": 0.4282082162451492,
+        "approximate95_pp": [
+          -0.08734426088059916,
+          0.9437606933708975
+        ],
+        "positive": 30,
+        "negative": 18
+      },
+      "fewest_minus_native": {
+        "delta_pp": 0.30777465542620097,
+        "approximate95_pp": [
+          -0.18747023086431402,
+          0.803019541716716
+        ],
+        "positive": 26,
+        "negative": 19
+      }
+    }
+  },
+  "leading_correct": {
+    "arc": {
+      "n": 1172,
+      "tied_minimum": 248,
+      "fewest_changes_pct": 94.7952218430034,
+      "most_changes_pct": 94.81655290102388,
+      "uniform_policy_pct": 94.7952218430034,
+      "fewest_minus_most": {
+        "delta_pp": -0.021331058020477817,
+        "approximate95_pp": [
+          -0.11484875206660518,
+          0.07218663602564955
+        ],
+        "positive": 1,
+        "negative": 1
+      },
+      "fewest_minus_uniform": {
+        "delta_pp": -4.736446350789917e-18,
+        "approximate95_pp": [
+          -0.047320664125600154,
+          0.04732066412560014
+        ],
+        "positive": 1,
+        "negative": 1
+      },
+      "fewest_minus_fixed": {
+        "delta_pp": 0,
+        "approximate95_pp": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "fewest_minus_guided": {
+        "delta_pp": 0,
+        "approximate95_pp": [
+          -0.23660332062800077,
+          0.23660332062800077
+        ],
+        "positive": 1,
+        "negative": 1
+      },
+      "fewest_minus_native": {
+        "delta_pp": 0.08532423208191127,
+        "approximate95_pp": [
+          -0.08190818980717184,
+          0.25255665397099436
+        ],
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    "gsm": {
+      "n": 1319,
+      "tied_minimum": 208,
+      "fewest_changes_pct": 41.48344705585039,
+      "most_changes_pct": 40.75056861258529,
+      "uniform_policy_pct": 41.04624715693707,
+      "fewest_minus_most": {
+        "delta_pp": 0.7328784432650998,
+        "approximate95_pp": [
+          0.10442371273499429,
+          1.3613331737952052
+        ],
+        "positive": 15,
+        "negative": 5
+      },
+      "fewest_minus_uniform": {
+        "delta_pp": 0.4371998989133182,
+        "approximate95_pp": [
+          0.025534900906210856,
+          0.8488648969204255
+        ],
+        "positive": 22,
+        "negative": 11
+      },
+      "fewest_minus_fixed": {
+        "delta_pp": 0.31589588071771546,
+        "approximate95_pp": [
+          -0.20645868831996927,
+          0.8382504497554002
+        ],
+        "positive": 9,
+        "negative": 5
+      },
+      "fewest_minus_guided": {
+        "delta_pp": 0.4675259034622188,
+        "approximate95_pp": [
+          -0.10174384874693587,
+          1.0367956556713733
+        ],
+        "positive": 11,
+        "negative": 5
+      },
+      "fewest_minus_native": {
+        "delta_pp": 0.3917108920899671,
+        "approximate95_pp": [
+          -0.19051701953756117,
+          0.9739388037174954
+        ],
+        "positive": 11,
+        "negative": 6
+      }
+    },
+    "all": {
+      "n": 2491,
+      "tied_minimum": 456,
+      "fewest_changes_pct": 66.5663053659842,
+      "most_changes_pct": 66.18827780008029,
+      "uniform_policy_pct": 66.33480529907668,
+      "fewest_minus_most": {
+        "delta_pp": 0.3780275659039208,
+        "approximate95_pp": [
+          0.04236063615330404,
+          0.7136944956545375
+        ],
+        "positive": 16,
+        "negative": 6
+      },
+      "fewest_minus_uniform": {
+        "delta_pp": 0.23150006690753377,
+        "approximate95_pp": [
+          0.012386828587462151,
+          0.4506133052276054
+        ],
+        "positive": 23,
+        "negative": 12
+      },
+      "fewest_minus_fixed": {
+        "delta_pp": 0.1672688344707614,
+        "approximate95_pp": [
+          -0.10932116013409854,
+          0.44385882907562135
+        ],
+        "positive": 9,
+        "negative": 5
+      },
+      "fewest_minus_guided": {
+        "delta_pp": 0.2475578750167269,
+        "approximate95_pp": [
+          -0.07377280377971432,
+          0.5688885538131682
+        ],
+        "positive": 12,
+        "negative": 6
+      },
+      "fewest_minus_native": {
+        "delta_pp": 0.2475578750167269,
+        "approximate95_pp": [
+          -0.07061752933878071,
+          0.5657332793722345
+        ],
+        "positive": 12,
+        "negative": 6
+      }
+    }
+  }
+}

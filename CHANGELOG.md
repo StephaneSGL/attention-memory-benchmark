@@ -1,5 +1,23 @@
 # Release history
 
+## 1.3.0 · 19 December 2026
+
+Seven new studies cover answer choice, serving, reading and writing. The release adds six papers, three research notes, three offline comparisons and 15 tables. Earlier tables and PDF files remain unchanged. The software attribution terms now explicitly cover the new verification scripts and HTML viewer code.
+
+| Study | Unit of analysis | Main evidence |
+|---|---|---|
+| 9 | 26,074 MMLU-Pro and MMLU items, three policies | [Choice accuracy](papers/09-choice-quality.pdf) |
+| 10 | 34,982 direct-choice items, five policies | [Choice data](studies/09-11/choices-10.csv) |
+| 11 | 96 timing observations at 8K and 32K | [Matched timings](papers/10-11-accuracy-and-speed.pdf) |
+| 12 | Seven load settings and two cache policies | [Server capacity](papers/12-concurrent-serving.pdf) |
+| 13 | 384 synthetic questions under five policies | [Controlled long contexts](papers/13-long-context-quality.pdf) |
+| 14 | 2,266 questions on 294 natural documents | [Public documents](papers/14-real-documents.pdf) |
+| 15 | 5,091 paired requests and a separate 12-pair supplement | [Reading and writing](papers/15-reading-and-writing.pdf) |
+
+Studies 9 and 10 score choices directly. The Study 15 supplement reuses documents from Study 14. The 640 items in the assembled files are a subset of the 4,883 short questions. Summing these counts would overstate independent evidence.
+
+The notes revisit [answer format](papers/note-07-response-format.pdf), [expert routing](papers/note-10-router-calibration.pdf) and [accuracy margins and decoding](papers/note-06-09-accuracy-speed-audit.pdf). The [GitHub v1.2.0 release](https://github.com/StephaneSGL/attention-memory-benchmark/releases/tag/v1.2.0) and [Hugging Face v1.2.0 revision](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark/tree/f571b13685d78448c724138298acadf9df60c34d) remain available.
+
 ## 1.2.0 · 19 December 2026
 
 [Volume IV](papers/04-all-layer-kv-cache.pdf) extends pair selection to every attention layer on four models. [Volume V](papers/05-moe-cache.pdf) compares two ways to store a lower-precision cache on Qwen3-30B-A3B. [Volume VI](papers/06-independent-tests.pdf) adds two complete external test splits and three random controls. [Volume VII](papers/07-long-context.pdf) measures the growing cache after 131,072 input tokens.

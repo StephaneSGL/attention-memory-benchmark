@@ -2,6 +2,8 @@
 
 Studies 1 through 4 use the original tables below. [Study 4](GUIDE-4.md) explains physical packing in selected layers. [Studies 5 and 6](GUIDE-5-6.md) extend packing to every layer and test a mixed-precision cache. [Studies 7 and 8](GUIDE-7-8.md) test independent questions, expert routing and extended generation.
 
+[Studies 9 to 11](GUIDE-9-11.md) compare layer selection, answer choice and timing. [Studies 12 to 14](GUIDE-12-14.md) cover serving, long contexts and natural documents. [Study 15](GUIDE-15.md) tests reading and writing with the same model weights. The HTML files in studies/ can be opened locally without a server.
+
 ## Recompute the published results
 
 Run from the root of the extracted archive with Python 3.11 or later.
@@ -12,6 +14,9 @@ python3 -B verify.py --math
 python3 -B verify_extra.py
 python3 -B verify_independent.py data
 python3 -B verify_long.py
+python3 -B verify_9_11.py
+python3 -B verify_12_14.py
+python3 -B verify_15.py
 ```
 
 The mathematical checks use the archived fixtures. The remaining scripts recompute comparisons from recorded observations. Repeating the GPU experiments and checking newly generated text require the model and inputs described in the study guides.

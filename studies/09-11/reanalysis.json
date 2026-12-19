@@ -1,0 +1,576 @@
+{
+  "comparison": "Guided minus Fixed, paired by split, batch and position.",
+  "definitions": {
+    "leading": "Leading extracted answer scored even with trailing material or no stop.",
+    "right_wrong": "Correctness of the leading extraction, not a judgment of full answer quality.",
+    "routing": "Fewer or more changed expert sets relative to the native model on the same input. Differences do not identify a causal effect. Route agreement is measured on the two conditioning tokens only.",
+    "strict": "Primary exact stopped answer within twelve tokens.",
+    "uncertainty": "Two-sided exact McNemar p and exact 95% Clopper-Pearson bounds for the conditional probability of a win among disagreements. Difference bounds are approximate paired 95% normal intervals in percentage points, stratifying splits and holding their observed sizes fixed. No multiplicity correction.",
+    "valid": "Requested answer format and normal stop. Extra_or_other means stopped without matching format. No_stop reached the token cap."
+  },
+  "results": {
+    "all": {
+      "leading": {
+        "approximate_95_pp": [
+          -0.44945558869387786,
+          0.2888775076019469
+        ],
+        "by_guided_set_changes_relative_to_fixed": {
+          "equal": {
+            "losses": 2,
+            "ties": 275
+          },
+          "fewer": {
+            "losses": 3,
+            "ties": 1161,
+            "wins": 3
+          },
+          "more": {
+            "losses": 7,
+            "ties": 1033,
+            "wins": 7
+          }
+        },
+        "changes_by_rule": {
+          "leading_correctness_only": {
+            "losses": 12,
+            "wins": 10
+          }
+        },
+        "conditional_win_probability_95": [
+          0.2438618659230165,
+          0.6778952454468283
+        ],
+        "difference_pp": -0.08028904054596547,
+        "discordant": 22,
+        "equal_changes_on_disagreements": 2,
+        "exact_two_sided_p": 0.8318119049072266,
+        "fewer_changes_selects_correct_versus_incorrect_on_untied_pairs": {
+          "conditional_win_probability_95": [
+            0.27195784956079183,
+            0.7280421504392082
+          ],
+          "discordant": 20,
+          "exact_two_sided_p": 1.0,
+          "losses": 10,
+          "wins": 10
+        },
+        "losses": 12,
+        "ties": 2469,
+        "wins": 10
+      },
+      "n": 2491,
+      "policies": {
+        "fixed": {
+          "changed_expert_sets": 28015,
+          "correct": {
+            "gained_native_wrong": 26,
+            "lost_native_correct": 31,
+            "retained_native_correct": 885,
+            "total": 911
+          },
+          "leading_correct": {
+            "gained_native_wrong": 10,
+            "lost_native_correct": 8,
+            "retained_native_correct": 1644,
+            "total": 1654
+          },
+          "states": {
+            "right_extra_or_other": 608,
+            "right_no_stop": 135,
+            "right_valid": 911,
+            "wrong_extra_or_other": 44,
+            "wrong_no_stop": 10,
+            "wrong_valid": 783
+          }
+        },
+        "guided": {
+          "changed_expert_sets": 27380,
+          "correct": {
+            "gained_native_wrong": 25,
+            "lost_native_correct": 28,
+            "retained_native_correct": 888,
+            "total": 913
+          },
+          "leading_correct": {
+            "gained_native_wrong": 10,
+            "lost_native_correct": 10,
+            "retained_native_correct": 1642,
+            "total": 1652
+          },
+          "states": {
+            "right_extra_or_other": 599,
+            "right_no_stop": 140,
+            "right_valid": 913,
+            "wrong_extra_or_other": 42,
+            "wrong_no_stop": 11,
+            "wrong_valid": 786
+          }
+        },
+        "native": {
+          "changed_expert_sets": 0,
+          "correct": {
+            "gained_native_wrong": 0,
+            "lost_native_correct": 0,
+            "retained_native_correct": 916,
+            "total": 916
+          },
+          "leading_correct": {
+            "gained_native_wrong": 0,
+            "lost_native_correct": 0,
+            "retained_native_correct": 1652,
+            "total": 1652
+          },
+          "states": {
+            "right_extra_or_other": 603,
+            "right_no_stop": 133,
+            "right_valid": 916,
+            "wrong_extra_or_other": 41,
+            "wrong_no_stop": 11,
+            "wrong_valid": 787
+          }
+        }
+      },
+      "strict": {
+        "approximate_95_pp": [
+          -0.5293433958670295,
+          0.6899214769589606
+        ],
+        "by_guided_set_changes_relative_to_fixed": {
+          "equal": {
+            "losses": 3,
+            "ties": 274
+          },
+          "fewer": {
+            "losses": 11,
+            "ties": 1141,
+            "wins": 15
+          },
+          "more": {
+            "losses": 15,
+            "ties": 1016,
+            "wins": 16
+          }
+        },
+        "changes_by_rule": {
+          "both_right_format_only": {
+            "losses": 14,
+            "wins": 19
+          },
+          "both_right_no_stop": {
+            "losses": 4,
+            "wins": 3
+          },
+          "leading_correctness_only": {
+            "losses": 11,
+            "wins": 9
+          }
+        },
+        "conditional_win_probability_95": [
+          0.38394601733159694,
+          0.6476870699978736
+        ],
+        "difference_pp": 0.08028904054596547,
+        "discordant": 60,
+        "equal_changes_on_disagreements": 3,
+        "exact_two_sided_p": 0.8974218269914305,
+        "fewer_changes_selects_correct_versus_incorrect_on_untied_pairs": {
+          "conditional_win_probability_95": [
+            0.38965217762731585,
+            0.6601516773684695
+          ],
+          "discordant": 57,
+          "exact_two_sided_p": 0.7913664277791806,
+          "losses": 27,
+          "wins": 30
+        },
+        "losses": 29,
+        "ties": 2431,
+        "wins": 31
+      },
+      "transition_fixed_to_guided": {
+        "right_extra_or_other -> right_extra_or_other": 584,
+        "right_extra_or_other -> right_no_stop": 4,
+        "right_extra_or_other -> right_valid": 19,
+        "right_extra_or_other -> wrong_extra_or_other": 1,
+        "right_no_stop -> right_no_stop": 132,
+        "right_no_stop -> right_valid": 3,
+        "right_valid -> right_extra_or_other": 14,
+        "right_valid -> right_no_stop": 4,
+        "right_valid -> right_valid": 882,
+        "right_valid -> wrong_valid": 11,
+        "wrong_extra_or_other -> right_extra_or_other": 1,
+        "wrong_extra_or_other -> wrong_extra_or_other": 41,
+        "wrong_extra_or_other -> wrong_no_stop": 1,
+        "wrong_extra_or_other -> wrong_valid": 1,
+        "wrong_no_stop -> wrong_no_stop": 10,
+        "wrong_valid -> right_valid": 9,
+        "wrong_valid -> wrong_valid": 774
+      }
+    },
+    "arc": {
+      "leading": {
+        "approximate_95_pp": [
+          -0.23660332062800069,
+          0.23660332062800069
+        ],
+        "by_guided_set_changes_relative_to_fixed": {
+          "equal": {
+            "losses": 1,
+            "ties": 145
+          },
+          "fewer": {
+            "ties": 545
+          },
+          "more": {
+            "ties": 480,
+            "wins": 1
+          }
+        },
+        "changes_by_rule": {
+          "leading_correctness_only": {
+            "losses": 1,
+            "wins": 1
+          }
+        },
+        "conditional_win_probability_95": [
+          0.01257911709342505,
+          0.9874208829065749
+        ],
+        "difference_pp": 0.0,
+        "discordant": 2,
+        "equal_changes_on_disagreements": 1,
+        "exact_two_sided_p": 1.0,
+        "fewer_changes_selects_correct_versus_incorrect_on_untied_pairs": {
+          "conditional_win_probability_95": [
+            0.0,
+            0.975
+          ],
+          "discordant": 1,
+          "exact_two_sided_p": 1.0,
+          "losses": 1,
+          "wins": 0
+        },
+        "losses": 1,
+        "ties": 1170,
+        "wins": 1
+      },
+      "n": 1172,
+      "policies": {
+        "fixed": {
+          "changed_expert_sets": 11372,
+          "correct": {
+            "gained_native_wrong": 17,
+            "lost_native_correct": 23,
+            "retained_native_correct": 351,
+            "total": 368
+          },
+          "leading_correct": {
+            "gained_native_wrong": 1,
+            "lost_native_correct": 0,
+            "retained_native_correct": 1110,
+            "total": 1111
+          },
+          "states": {
+            "right_extra_or_other": 608,
+            "right_no_stop": 135,
+            "right_valid": 368,
+            "wrong_extra_or_other": 44,
+            "wrong_no_stop": 9,
+            "wrong_valid": 8
+          }
+        },
+        "guided": {
+          "changed_expert_sets": 11175,
+          "correct": {
+            "gained_native_wrong": 16,
+            "lost_native_correct": 18,
+            "retained_native_correct": 356,
+            "total": 372
+          },
+          "leading_correct": {
+            "gained_native_wrong": 1,
+            "lost_native_correct": 0,
+            "retained_native_correct": 1110,
+            "total": 1111
+          },
+          "states": {
+            "right_extra_or_other": 599,
+            "right_no_stop": 140,
+            "right_valid": 372,
+            "wrong_extra_or_other": 42,
+            "wrong_no_stop": 10,
+            "wrong_valid": 9
+          }
+        },
+        "native": {
+          "changed_expert_sets": 0,
+          "correct": {
+            "gained_native_wrong": 0,
+            "lost_native_correct": 0,
+            "retained_native_correct": 374,
+            "total": 374
+          },
+          "leading_correct": {
+            "gained_native_wrong": 0,
+            "lost_native_correct": 0,
+            "retained_native_correct": 1110,
+            "total": 1110
+          },
+          "states": {
+            "right_extra_or_other": 603,
+            "right_no_stop": 133,
+            "right_valid": 374,
+            "wrong_extra_or_other": 41,
+            "wrong_no_stop": 11,
+            "wrong_valid": 10
+          }
+        }
+      },
+      "strict": {
+        "approximate_95_pp": [
+          -0.7166447065844943,
+          1.3992385632397843
+        ],
+        "by_guided_set_changes_relative_to_fixed": {
+          "equal": {
+            "losses": 2,
+            "ties": 144
+          },
+          "fewer": {
+            "losses": 8,
+            "ties": 525,
+            "wins": 12
+          },
+          "more": {
+            "losses": 8,
+            "ties": 463,
+            "wins": 10
+          }
+        },
+        "changes_by_rule": {
+          "both_right_format_only": {
+            "losses": 14,
+            "wins": 19
+          },
+          "both_right_no_stop": {
+            "losses": 4,
+            "wins": 3
+          }
+        },
+        "conditional_win_probability_95": [
+          0.3849067945340132,
+          0.7074116499601201
+        ],
+        "difference_pp": 0.3412969283276451,
+        "discordant": 40,
+        "equal_changes_on_disagreements": 2,
+        "exact_two_sided_p": 0.6358280026288412,
+        "fewer_changes_selects_correct_versus_incorrect_on_untied_pairs": {
+          "conditional_win_probability_95": [
+            0.35818343626050364,
+            0.6901926983917921
+          ],
+          "discordant": 38,
+          "exact_two_sided_p": 0.8714146793645341,
+          "losses": 18,
+          "wins": 20
+        },
+        "losses": 18,
+        "ties": 1132,
+        "wins": 22
+      },
+      "transition_fixed_to_guided": {
+        "right_extra_or_other -> right_extra_or_other": 584,
+        "right_extra_or_other -> right_no_stop": 4,
+        "right_extra_or_other -> right_valid": 19,
+        "right_extra_or_other -> wrong_extra_or_other": 1,
+        "right_no_stop -> right_no_stop": 132,
+        "right_no_stop -> right_valid": 3,
+        "right_valid -> right_extra_or_other": 14,
+        "right_valid -> right_no_stop": 4,
+        "right_valid -> right_valid": 350,
+        "wrong_extra_or_other -> right_extra_or_other": 1,
+        "wrong_extra_or_other -> wrong_extra_or_other": 41,
+        "wrong_extra_or_other -> wrong_no_stop": 1,
+        "wrong_extra_or_other -> wrong_valid": 1,
+        "wrong_no_stop -> wrong_no_stop": 9,
+        "wrong_valid -> wrong_valid": 8
+      }
+    },
+    "gsm": {
+      "leading": {
+        "approximate_95_pp": [
+          -0.8163673359876926,
+          0.5131072904986858
+        ],
+        "by_guided_set_changes_relative_to_fixed": {
+          "equal": {
+            "losses": 1,
+            "ties": 130
+          },
+          "fewer": {
+            "losses": 3,
+            "ties": 616,
+            "wins": 3
+          },
+          "more": {
+            "losses": 7,
+            "ties": 553,
+            "wins": 6
+          }
+        },
+        "changes_by_rule": {
+          "leading_correctness_only": {
+            "losses": 11,
+            "wins": 9
+          }
+        },
+        "conditional_win_probability_95": [
+          0.2305778967759241,
+          0.6847218669594515
+        ],
+        "difference_pp": -0.1516300227445034,
+        "discordant": 20,
+        "equal_changes_on_disagreements": 1,
+        "exact_two_sided_p": 0.8238029479980469,
+        "fewer_changes_selects_correct_versus_incorrect_on_untied_pairs": {
+          "conditional_win_probability_95": [
+            0.2886432479169988,
+            0.7555253105338039
+          ],
+          "discordant": 19,
+          "exact_two_sided_p": 1.0,
+          "losses": 9,
+          "wins": 10
+        },
+        "losses": 11,
+        "ties": 1299,
+        "wins": 9
+      },
+      "n": 1319,
+      "policies": {
+        "fixed": {
+          "changed_expert_sets": 16643,
+          "correct": {
+            "gained_native_wrong": 9,
+            "lost_native_correct": 8,
+            "retained_native_correct": 534,
+            "total": 543
+          },
+          "leading_correct": {
+            "gained_native_wrong": 9,
+            "lost_native_correct": 8,
+            "retained_native_correct": 534,
+            "total": 543
+          },
+          "states": {
+            "right_valid": 543,
+            "wrong_no_stop": 1,
+            "wrong_valid": 775
+          }
+        },
+        "guided": {
+          "changed_expert_sets": 16205,
+          "correct": {
+            "gained_native_wrong": 9,
+            "lost_native_correct": 10,
+            "retained_native_correct": 532,
+            "total": 541
+          },
+          "leading_correct": {
+            "gained_native_wrong": 9,
+            "lost_native_correct": 10,
+            "retained_native_correct": 532,
+            "total": 541
+          },
+          "states": {
+            "right_valid": 541,
+            "wrong_no_stop": 1,
+            "wrong_valid": 777
+          }
+        },
+        "native": {
+          "changed_expert_sets": 0,
+          "correct": {
+            "gained_native_wrong": 0,
+            "lost_native_correct": 0,
+            "retained_native_correct": 542,
+            "total": 542
+          },
+          "leading_correct": {
+            "gained_native_wrong": 0,
+            "lost_native_correct": 0,
+            "retained_native_correct": 542,
+            "total": 542
+          },
+          "states": {
+            "right_valid": 542,
+            "wrong_valid": 777
+          }
+        }
+      },
+      "strict": {
+        "approximate_95_pp": [
+          -0.8163673359876926,
+          0.5131072904986858
+        ],
+        "by_guided_set_changes_relative_to_fixed": {
+          "equal": {
+            "losses": 1,
+            "ties": 130
+          },
+          "fewer": {
+            "losses": 3,
+            "ties": 616,
+            "wins": 3
+          },
+          "more": {
+            "losses": 7,
+            "ties": 553,
+            "wins": 6
+          }
+        },
+        "changes_by_rule": {
+          "leading_correctness_only": {
+            "losses": 11,
+            "wins": 9
+          }
+        },
+        "conditional_win_probability_95": [
+          0.2305778967759241,
+          0.6847218669594515
+        ],
+        "difference_pp": -0.1516300227445034,
+        "discordant": 20,
+        "equal_changes_on_disagreements": 1,
+        "exact_two_sided_p": 0.8238029479980469,
+        "fewer_changes_selects_correct_versus_incorrect_on_untied_pairs": {
+          "conditional_win_probability_95": [
+            0.2886432479169988,
+            0.7555253105338039
+          ],
+          "discordant": 19,
+          "exact_two_sided_p": 1.0,
+          "losses": 9,
+          "wins": 10
+        },
+        "losses": 11,
+        "ties": 1299,
+        "wins": 9
+      },
+      "transition_fixed_to_guided": {
+        "right_valid -> right_valid": 532,
+        "right_valid -> wrong_valid": 11,
+        "wrong_no_stop -> wrong_no_stop": 1,
+        "wrong_valid -> right_valid": 9,
+        "wrong_valid -> wrong_valid": 766
+      }
+    }
+  },
+  "scope": "Study 7 reanalysis. The leading rubric, format decomposition and routing subgroups are exploratory.",
+  "source_sha256": {
+    "independent_pairs.csv": "e9bbbaac21f9e73efb5c0d48c1bffb538a361c7e10650b8c812d40d2c581e041",
+    "independent_trials.csv": "068937d5334bd3e5b1ff44a289d8007739631f48ea9e04b6d70e949822e9d610"
+  }
+}

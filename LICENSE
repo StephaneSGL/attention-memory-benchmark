@@ -21,8 +21,9 @@ style is mandatory.
 
 2. Research software attribution license, version 1.0
 
-This separate grant covers the original software in methods/, verify.py
-and the original computation scripts in annexes/reference-fixtures.zip.
+This separate grant covers the original software in methods/ and studies/,
+the verification scripts named verify*.py, the original code in the offline
+HTML viewers and the original scripts in annexes/reference-fixtures.zip.
 It does not add conditions to material licensed under section 1.
 
 Permission is granted free of charge to use, reproduce, modify and

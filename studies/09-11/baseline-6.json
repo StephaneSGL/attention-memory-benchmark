@@ -1,0 +1,91 @@
+{
+  "sha256": "540848e289ea02ff3c3439c13857da9afee71d557752ef5e45e449230cda4c15",
+  "8192": {
+    "prefill": {
+      "native_ms": 455.83920176432,
+      "guided_ms": 456.23643512954004,
+      "gap_ms": 0.39723336522001773,
+      "throughput": {
+        "pct": -0.08706743579285359,
+        "ci95_pct": [
+          -0.2784232573864842,
+          0.10458484835564885
+        ],
+        "faster_prompts": 2
+      }
+    },
+    "decode": {
+      "native_ms": 2368.1620122515596,
+      "guided_ms": 2521.5287183818873,
+      "gap_ms": 153.36670613032766,
+      "throughput": {
+        "pct": -6.082290675981117,
+        "ci95_pct": [
+          -6.505199807498984,
+          -5.657032777382942
+        ],
+        "faster_prompts": 0
+      }
+    },
+    "total": {
+      "native_ms": 2824.0012140158797,
+      "guided_ms": 2977.7651535114273,
+      "gap_ms": 153.76393949554767,
+      "throughput": {
+        "pct": -5.163736277665376,
+        "ci95_pct": [
+          -5.547223107041566,
+          -4.778330091255234
+        ],
+        "faster_prompts": 0
+      }
+    },
+    "decode_ms_per_step_gap": 4.947313100978311,
+    "required_ms_per_step_with_prefill": 4.960127080501538,
+    "required_decode_speedup_pct_if_prefill_unchanged": 6.494054682571515
+  },
+  "32736": {
+    "prefill": {
+      "native_ms": 2586.1351812345674,
+      "guided_ms": 2597.9782321228413,
+      "gap_ms": 11.843050888273865,
+      "throughput": {
+        "pct": -0.45585643258437836,
+        "ci95_pct": [
+          -1.1292436188895083,
+          0.22634520852320428
+        ],
+        "faster_prompts": 3
+      }
+    },
+    "decode": {
+      "native_ms": 2382.5765535002574,
+      "guided_ms": 2527.7357278682757,
+      "gap_ms": 145.15917436801828,
+      "throughput": {
+        "pct": -5.742656274057412,
+        "ci95_pct": [
+          -6.126906528503861,
+          -5.358828742143218
+        ],
+        "faster_prompts": 0
+      }
+    },
+    "total": {
+      "native_ms": 4968.711734734825,
+      "guided_ms": 5125.713959991117,
+      "gap_ms": 157.00222525629215,
+      "throughput": {
+        "pct": -3.063031345131173,
+        "ci95_pct": [
+          -3.426709976735376,
+          -2.6968043083731685
+        ],
+        "faster_prompts": 0
+      }
+    },
+    "decode_ms_per_step_gap": 4.682554011871558,
+    "required_ms_per_step_with_prefill": 5.0645879114932955,
+    "required_decode_speedup_pct_if_prefill_unchanged": 6.622516832166636
+  }
+}

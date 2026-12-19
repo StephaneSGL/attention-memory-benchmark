@@ -1,48 +1,54 @@
 # One Key per Pair
 
-**Can a language model use 40% less memory for its KV cache and still give the same answers at the same speed?**
+**Can a language model remember a long document with less GPU memory and still answer questions about it?**
 
-When you give a model a long document, it keeps a working memory of what it has read. Engineers call this the *KV cache*. We tried cutting it in half by dropping entries. That cost us too many correct answers. We got better results by keeping every position and using fewer bits to store it.
+On Qwen3-30B-A3B-Instruct-2507, we reduced the memory used to store each token in the attention cache by **40.36%**. The model kept its original weights. On 4,883 short reading questions, accuracy stayed within **one percentage point** of the original. For longer documents, the answer depends on what you ask the model to do.
 
-On **Qwen3-30B-A3B**, a 131,072-token prompt took **7.08 GiB** of cache instead of **12.00 GiB**. That freed **4.92 GiB** on one RTX PRO 6000 Blackwell. The model weights stayed the same size. We hit the 40% target on eight short answers at this length. We narrowly missed it on the long response.
+[Read the latest paper](papers/15-reading-and-writing.pdf) · [Compare 48 writing samples](studies/15/writing.html) · [Reproduce the results](GUIDE.md) · [GitHub](https://github.com/StephaneSGL/attention-memory-benchmark) · [Hugging Face](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark)
 
-[Independent tests](papers/06-independent-tests.pdf) · [128K experiment](papers/07-long-context.pdf) · [Reproduce the results](GUIDE.md) · [Download the release](https://github.com/StephaneSGL/attention-memory-benchmark/releases/tag/v1.2.0)
+![KV cache storage fell from 98,304 to 58,624 bytes per token. Only the short reading interval fits entirely inside the one-point margin.](assets/study-15.png)
 
-## Does the saving last?
+## What changes on a GPU?
 
-Every new token goes into the cache at full precision. The number of bytes saved stays constant, but it becomes a smaller share of the total. After 4,096 appends, the cache used **7.45 GiB instead of 12.38 GiB**. That is **39.77% less**, just short of the target.
+When the model reads a document, it keeps a record of each token so it can refer back to it. This record is called the *key-value cache*, or *KV cache*. Dropping entries saved memory but cost too many correct answers. We got better results by keeping every position and using fewer bits to store it.
 
-![The percentage saved falls from 41.02% at the end of the prompt to 39.77% after 4,096 appends.](assets/long-storage.png)
+In our latest vLLM test, **Fixed** stored keys and values in INT8 on 40 layers. Eight evenly spaced layers kept the original BF16 precision. On an RTX PRO 6000 Blackwell 96 GB, the same 16 GiB cache budget then held **292,992 token slots instead of 174,720** across requests. The 40.36% saving applies to the KV bytes per token. Total GPU memory also includes model weights and working buffers.
 
-We compared the original cache (**Native**) with two versions that keep eight layers at full precision and compress the other forty. **Fixed** spaces those eight layers evenly. **Guided** chooses layers where compression most often changed which experts the model used during calibration.
+## How close were the answers?
 
-| Cache at 128K | Correct | Same output as Native | 31-step decode, tokens/s | Prompt + 31 steps, mean | 4,096-step decode, tokens/s |
-|---|---:|---:|---:|---:|---:|
-| Native | 4/8 | 8/8 | 11.40 | 27.294 s | 11.28 |
-| Fixed | 4/8 | 8/8 | 11.89 | 27.193 s | 11.87 |
-| Guided | 4/8 | 8/8 | 11.88 | 27.191 s | 11.82 |
+| Study 15 reading test | Original BF16 | Fixed | Change in points | 95% interval | What the test supports |
+|---|---:|---:|---:|---:|---|
+| 1,389 short passages | 92.50% | 92.34% | -0.16 | [-0.57, +0.23] | Within ±1 point |
+| 160 assembled files over 32K tokens | 85.16% | 85.16% | 0.00 | [-3.005, +3.005] | Within ±5 points |
 
-The first four columns of measurements cover eight inventory questions. All three versions made the same four mistakes. We timed the same 31 tokens under each policy and scored answers separately. Guided changed decoding throughput by **+4.16%**. Including prompt processing, the change was **+0.38%**. The highest PyTorch allocation fell from 75.25 to 70.45 GiB.
+Each passage or file counts equally. We used 640 of the short questions again in files of 33,260 to 41,667 tokens. Both configurations answered 545 correctly. Fixed gained seven answers and lost seven. With 160 files, the uncertainty is too wide to establish the one-point claim. The earlier test on [natural documents](papers/14-real-documents.pdf) remains a separate comparison.
 
-The last column comes from one separate task. We asked for a numbered list, one line at a time. All three versions generated exactly the same 4,096 tokens, including 819 complete, correctly numbered lines. Including the prompt, Native took 387.80 seconds, Fixed 369.76 and Guided 371.06. Overall throughput rose **4.88% for Fixed** and **4.51% for Guided**. This checks a predictable sequence. It tells us little about long essays or multi-step reasoning.
+**Writing revealed a different problem.** Both configurations finished all 48 original writing tasks. In short reply 20, Fixed invented opening hours and a supervision rule. Two blinded AI readers flagged material factual problems in 7 of 24 short BF16 replies and 11 of 24 Fixed replies. This small sample cannot establish a change in writing quality. In a separate test on 12 long documents, each configuration met the combined requirements for choice, supporting excerpts, layout and length on just one document.
 
-## Did calibration help on other questions?
+[Reading and writing methods](GUIDE-15.md) · [Scores by question](studies/15/short.csv) · [Long files](studies/15/packet.csv) · [Long answers after long inputs](studies/15/supplement.csv)
 
-We ran the full [ARC-Challenge](https://huggingface.co/datasets/allenai/ai2_arc) and [GSM8K](https://huggingface.co/datasets/openai/gsm8k) test splits. Each response had twelve tokens to give just a letter or a number and stop. A second, exploratory check counted a correct first answer even if an explanation followed or the response ran out of space.
+## Does it run faster?
 
-| Cache | ARC strict / 1,172 | GSM8K strict / 1,319 | ARC first answer | GSM8K first answer |
-|---|---:|---:|---:|---:|
-| Native | 374 | 542 | 1,110 | 542 |
-| Fixed | 368 | 543 | 1,111 | 543 |
-| Guided | 372 | 541 | 1,111 | 541 |
+Speed depends on the engine and workload. In [Study 12](papers/12-concurrent-serving.pdf), the router-guided cache let vLLM decode eight 32K requests at once, compared with five for BF16. At eight requests, throughput including prompt processing fell **17.9%**. [Study 11](papers/10-11-accuracy-and-speed.pdf) used a custom reader. Its optimized path gained 9.00% at 32K against plain BF16 and trailed BF16 by 0.30% when both paths used the same projection graphs. Study 15 measured answer quality and cache capacity.
 
-Guided gained **25** correct answers and lost **28** relative to Native on the strict test. It reproduced **2,371 of 2,491** native token sequences exactly. Calibration helped preserve the model's expert choices. Guided changed **11.45%** of expert sets, compared with **11.72%** for Fixed. The pooled reduction was 0.27 percentage points (approximate 95% interval from 0.09 to 0.44). That small routing benefit did not establish an accuracy gain. Guided got just two more answers right than Fixed, with 31 gains and 29 losses. On these short prompts, overall throughput was 1.37% below Native.
+## Explore the experiments
 
-![Paired differences between Guided and two controls in the fraction of expert sets that changed.](assets/routing-effect.png)
+Download the HTML comparisons and open them locally. Each file works offline.
 
-The three random layer selections and the paired uncertainty estimates are in the [policy summaries](data/independent_summary.csv) and [paired comparisons](data/independent_pairs.csv). These are direct-answer tests on one model. They do not measure unrestricted reasoning or writing quality.
+| Study | Main question | Paper or comparison |
+|---|---|---|
+| 15 | How close are the scores, and can the model write a grounded answer? | [Paper](papers/15-reading-and-writing.pdf) · [Writing](studies/15/writing.html) |
+| 14 | Does the result extend to QuALITY and LongBench v2? | [Paper](papers/14-real-documents.pdf) · [Paired grades](studies/12-14/14-compare.html) |
+| 13 | How well does the model use records at 8K and 32K? | [Paper](papers/13-long-context-quality.pdf) · [Paired grades](studies/12-14/13-compare.html) |
+| 12 | How many requests can one GPU serve together? | [Server measurements](papers/12-concurrent-serving.pdf) |
+| 10 and 11 | How close are five policies on 34,982 questions, and how much do projection graphs matter? | [Accuracy and speed](papers/10-11-accuracy-and-speed.pdf) |
+| 9 | Does expert routing improve MMLU-Pro or MMLU scores? | [Answer choice](papers/09-choice-quality.pdf) |
 
-## How we got here
+Better preservation of expert choices did not establish an improvement in answer quality. Three research notes examine [the routing criterion](papers/note-10-router-calibration.pdf), [the scoring format](papers/note-07-response-format.pdf) and [the cost of decoding](papers/note-06-09-accuracy-speed-audit.pdf).
+
+[Choice and timing data](GUIDE-9-11.md) · [Serving and long-context data](GUIDE-12-14.md) · [Reading and writing data](GUIDE-15.md) · [Release history](CHANGELOG.md)
+
+## Earlier work on five models
 
 | Study | Finding | Evidence |
 |---|---|---|
@@ -55,14 +61,14 @@ The three random layer selections and the paired uncertainty estimates are in th
 | 7. Independent evaluation | Six policies answered 2,491 questions each, with expert choices recorded on matched inputs. | [Independent tests](papers/06-independent-tests.pdf) |
 | 8. Long context | We followed cache storage and speed for 4,096 updates after a 131,072-token prompt. | [Long context](papers/07-long-context.pdf) |
 
-The collection includes **24,413 graded generations** across eight studies and five models on NVIDIA RTX PRO 6000 Blackwell 96 GB cards. Repeated questions, timing replays and intermediate checkpoints are distinct from independent questions. [See the counts](CHANGELOG.md).
+The first eight studies include 24,413 graded generations. Later studies also report direct answer choices, repeated timing trials and multiple questions per document. The [release history](CHANGELOG.md) lists these units separately.
 
-[Research code](methods/) · [Five-layer results](GUIDE-4.md) · [All layers and mixed precision](GUIDE-5-6.md) · [Independent and long-context tables](GUIDE-7-8.md) · [Model revisions](annexes/models.json)
+[Research code](methods/) · [Five-layer results](GUIDE-4.md) · [Mixed precision](GUIDE-5-6.md) · [Independent tests and 128K](GUIDE-7-8.md) · [Model revisions](annexes/models.json)
 
 ## Citation and reuse
 
-**Stephane LEOPOLD (2026). _One Key per Pair: Attention Memory Benchmark_. Version 1.2.0.** [Hugging Face dataset](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark) · [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
+**Stephane LEOPOLD (2026). _One Key per Pair: Attention Memory Benchmark_. Version 1.3.0.** [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
 
-The papers, figures and protected dataset content are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Stephane LEOPOLD when sharing covered material and indicate changes. The [research software terms](LICENSE) require citation when publishing results produced with the supplied software.
+The papers, figures and protected dataset content are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Stephane LEOPOLD when sharing covered material and indicate changes. The [software terms](LICENSE) require citation when publishing results produced with the supplied research software.
 
 Stephane LEOPOLD and AI assisted

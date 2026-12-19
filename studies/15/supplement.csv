@@ -1,0 +1,25 @@
+doc,domain,arm,prompt,finish,tokens,correct,valid,truncated,quotes_ok,form,words,complete,excerpt_1_strict,excerpt_1_relaxed,excerpt_1_words,excerpt_2_strict,excerpt_2_relaxed,excerpt_2_words
+9b2eb81245d0960d7031138add314a560f23ec4ea46ff2ebf6b9e1b201492aa6,Multi-Document QA,native,33587,stop,601,True,True,False,False,True,449,False,True,True,5,False,True,5
+5bc75e14e3170393a0294e84436ba6c89c78f6b1e727da39ae3afab22a422203,Multi-Document QA,native,34238,stop,627,False,True,False,False,True,475,False,False,False,6,False,False,6
+15c8cd2a1795c3030f7c709c84954ca0f2ff9bf689e09f8f35b80bb14e89455a,Single-Document QA,native,34429,stop,636,True,True,False,False,True,485,False,False,False,9,True,True,6
+85b26eade9efc5bc14623de41e4d34a87acd4fe05307d2d744c6066158d7d7ef,Single-Document QA,native,34560,stop,613,False,True,False,False,True,465,False,False,True,3,False,True,7
+843f0343db9f60cd5a199fa6cb8d66ddcc02ce3ad8f3e272c173000fced2d110,Single-Document QA,native,34903,stop,692,True,True,False,True,True,565,True,True,True,5,True,True,4
+220376e7a426ea7e676e47d11967c0c33c919ba07c4fbcc4dbc43e038bae5246,Single-Document QA,native,35929,stop,559,False,True,False,False,True,424,False,False,False,9,False,False,8
+2005306cb0bd29d4111b22c3ed09d6ba3594bda6d407de3f57fa9544662eba33,Single-Document QA,native,37054,stop,624,True,True,False,False,True,457,False,True,False,3,False,False,5
+37bd9baa1af0314732ed18056fe1f431c7082cf0800f13b682fbd889d9545a48,Single-Document QA,native,37557,stop,585,True,True,False,False,True,465,False,False,False,6,True,True,4
+99ae4ac3180921d07ec8c504ab25b6bb46888808f1f76388840256a14220a585,Single-Document QA,native,37909,stop,604,True,True,False,False,True,475,False,False,True,8,True,True,9
+14d5aacde461b45cf5ce2662dd6656e9f1460a4b599246cee6fcd8d692a7f841,Single-Document QA,native,38428,stop,558,True,True,False,False,False,165,False,False,False,3,False,False,5
+b8c1eafc93efdd12215172c9145b32af4e2ef4e2fb37c8f5d7c9115424253dee,Multi-Document QA,native,39393,stop,616,False,True,False,False,True,430,False,True,True,3,True,True,2
+23c48669146d0eac8858c6cd5d7270c125734aed2e92e4bde0a7a35d3957b65d,Multi-Document QA,native,39528,stop,619,False,True,False,True,True,460,False,True,True,4,True,True,8
+9b2eb81245d0960d7031138add314a560f23ec4ea46ff2ebf6b9e1b201492aa6,Multi-Document QA,fixed,33587,stop,535,True,True,False,False,True,381,False,False,False,10,False,True,9
+5bc75e14e3170393a0294e84436ba6c89c78f6b1e727da39ae3afab22a422203,Multi-Document QA,fixed,34238,stop,536,False,True,False,False,True,412,False,False,True,4,False,True,6
+15c8cd2a1795c3030f7c709c84954ca0f2ff9bf689e09f8f35b80bb14e89455a,Single-Document QA,fixed,34429,stop,637,True,True,False,False,True,478,False,False,False,11,True,True,10
+85b26eade9efc5bc14623de41e4d34a87acd4fe05307d2d744c6066158d7d7ef,Single-Document QA,fixed,34560,stop,543,False,True,False,False,True,409,False,True,True,4,False,True,6
+843f0343db9f60cd5a199fa6cb8d66ddcc02ce3ad8f3e272c173000fced2d110,Single-Document QA,fixed,34903,stop,618,True,True,False,True,True,496,True,True,True,8,True,True,8
+220376e7a426ea7e676e47d11967c0c33c919ba07c4fbcc4dbc43e038bae5246,Single-Document QA,fixed,35929,stop,641,False,True,False,False,True,482,False,False,False,9,False,False,8
+2005306cb0bd29d4111b22c3ed09d6ba3594bda6d407de3f57fa9544662eba33,Single-Document QA,fixed,37054,stop,603,True,True,False,False,True,431,False,True,True,6,False,False,5
+37bd9baa1af0314732ed18056fe1f431c7082cf0800f13b682fbd889d9545a48,Single-Document QA,fixed,37557,stop,516,True,True,False,False,True,416,False,False,False,7,False,False,5
+99ae4ac3180921d07ec8c504ab25b6bb46888808f1f76388840256a14220a585,Single-Document QA,fixed,37909,stop,628,True,True,False,False,True,458,False,True,True,3,False,False,3
+14d5aacde461b45cf5ce2662dd6656e9f1460a4b599246cee6fcd8d692a7f841,Single-Document QA,fixed,38428,stop,624,True,True,False,False,True,486,False,False,False,3,False,False,4
+b8c1eafc93efdd12215172c9145b32af4e2ef4e2fb37c8f5d7c9115424253dee,Multi-Document QA,fixed,39393,stop,574,False,True,False,False,True,397,False,True,False,2,False,False,3
+23c48669146d0eac8858c6cd5d7270c125734aed2e92e4bde0a7a35d3957b65d,Multi-Document QA,fixed,39528,stop,730,False,True,False,False,True,525,False,False,False,9,True,True,8

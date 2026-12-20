@@ -1,0 +1,4571 @@
+{
+  "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "revision": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
+  "weights": "BF16",
+  "verified_model_files": 16,
+  "weight_bytes": 61066575656,
+  "measures": {
+    "mixed": {
+      "cache": {
+        "bytes_per_token": 58624,
+        "blocks": 572,
+        "tokens": 18304,
+        "reserved_per_rank": 536870912,
+        "allocated_per_rank": 536526848,
+        "unallocated_per_rank": 344064,
+        "peak_used_mib": {
+          "0": 15432,
+          "1": 15429
+        },
+        "ranks": [
+          {
+            "rank": 0,
+            "mode": "benchmark",
+            "case": "mixed",
+            "layers": 48,
+            "gpu_bf16_expert_layers": 21,
+            "amd_bf16_expert_layers": 16,
+            "cpu_bf16_expert_layers": 11,
+            "kv_per_layer": {
+              "0": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "1": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "2": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "3": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "4": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "5": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "6": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "7": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "8": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "9": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "10": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "11": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "12": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "13": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "14": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "15": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "16": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "17": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "18": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "19": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "20": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "21": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "22": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "23": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "24": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "25": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "26": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "27": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "28": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "29": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "30": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "31": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "32": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "33": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "34": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "35": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "36": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "37": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "38": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "39": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "40": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "41": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "42": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "43": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "44": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "45": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "46": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "47": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ]
+            },
+            "offloaded_checksums": {
+              "0": "826d8253482c799aa8c7a403b3f2420953a451d1680968adc3c5eea6dc9771fb",
+              "1": "e5303455e354e9f05cde498b58f87363ca3b88783e833b98a544d4d2c786e4ab",
+              "2": "4ba62c9612bd904eb94fd1063942589e30126eb011be0fdd22bfa18c458de509",
+              "3": "9db8b476194a9f6552e85bbbb3c2843c15022c8ae1c724ac1368ad1e107006fc",
+              "4": "9dd226826a0c84d479817987b97dc7b3f5af31b963485092937c076a66f16250",
+              "5": "d38810bd1474f826d80e3e2e3520b2e0532af957b3e332b605ec40f0ab628b2d",
+              "6": "7a329dc112544f3d23bc81214dae39163ac98275a562c11ee02236640c023703",
+              "7": "fffc0e2dd4f87487cfee3a4bde93210e18dc19624d75755d5c7a69d31a4e698e",
+              "8": "5f1e40890f4fafcf7a5facab542905ea7920e76495a714a23c8d5c925422d584",
+              "10": "e07f8a13b25a6c194363e5c67d73ad926863d99180e8f1de071fcfce21143316",
+              "11": "d7dd94c602d9d0d34ff48136a94da042186b6cfba20855520b1eb54ad26bdb1c",
+              "9": "e0518f92c217193dfe551e6044059854307abdd0fe73c286ee856b88ffab21f8",
+              "12": "285e23e6f24b348652d813e3db9bfab99a29842e441966b9cd6a0894000271b5",
+              "13": "83d28347779e442163e6f52de380b025a1c5ef97696f5659594ac9ba9c785467",
+              "14": "f184070dffd097b0384dd0b6f1a7b951b2a1837373d14bbfef9185d5337d347d",
+              "15": "911ed91b680e2008b459038cb0fe9f6a75512de7a86ede24721ea269390f8f47",
+              "16": "37baf7803311c849f9ebef7a7d64f4a522cf3304719e95b0349174704bf18071",
+              "17": "ac546a50f942f864334e466ee4cd39de0450f873699cde0d19d5d9741ac33fb2",
+              "18": "b63da5d2f8466b213a368b7cecd3b083eb520a2b1819e4fb7762449380113ea1",
+              "19": "37aa0741381d522f8a3f5e985240ffc33893a1fb6409ae270fc28a0284326ac1",
+              "20": "9d97e7e33c9e186f6c51d44eb3094b5966bd75e19313ef9e55dc00bd13cbb682",
+              "21": "b37a3c686bca7a155fae20fd7dcdaef113ba3805536d2f234e07cbc37598bbec",
+              "22": "4aa638335c8a11ef737a2d21ebd1af413c117824b651e60721c15af71e5e6874",
+              "23": "3e4f81ff829c0f3b93e5b1f2cd74ade5bf72859958e31a0a2d4fa15e5e253638",
+              "24": "cc1fe90d8d13d8f3bc44b41cc8e0139b953878cf584e2cc41c9356baf61b1b49",
+              "25": "ee3804043c0363d4093ef5ec002d5e0be9c76ff2c02e7455734d43ce2bb63302",
+              "26": "22af4b83fc137382683f74dca9a327ddd1a7ad908463f0f6f0b6268d0c109d7b"
+            },
+            "staging_tensors_mib": 576,
+            "amd_roundtrip_layers": 16,
+            "projected_weights_per_layer": 384,
+            "model_dtype": "bfloat16",
+            "experts": 128,
+            "top_k": 8,
+            "moe_backend": "TRITON",
+            "cuda": "NVIDIA RTX PRO 2000 Blackwell",
+            "pinned_staging_per_rank_mib": 96,
+            "executions": [
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125
+            ],
+            "bytes_amd_cpu": 3936192823296,
+            "bytes_cpu_gpu_local": 2694410403840,
+            "num_blocks": 572,
+            "kv_tensor_bytes": 536526848,
+            "cache_tensors": 2,
+            "unique_storages": 1,
+            "gpu_peak_allocated": 15618868224
+          },
+          {
+            "rank": 1,
+            "mode": "benchmark",
+            "case": "mixed",
+            "layers": 48,
+            "gpu_bf16_expert_layers": 21,
+            "amd_bf16_expert_layers": 16,
+            "cpu_bf16_expert_layers": 11,
+            "kv_per_layer": {
+              "0": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "1": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "2": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "3": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "4": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "5": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "6": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "7": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "8": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "9": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "10": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "11": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "12": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "13": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "14": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "15": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "16": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "17": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "18": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "19": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "20": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "21": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "22": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "23": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "24": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "25": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "26": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "27": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "28": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "29": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "30": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "31": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "32": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "33": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "34": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "35": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "36": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "37": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "38": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "39": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "40": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "41": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "42": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "43": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "44": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "45": [
+                "auto",
+                "torch.bfloat16",
+                "TRITON_ATTN"
+              ],
+              "46": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "47": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ]
+            },
+            "offloaded_checksums": {
+              "0": "dc873088ee7fa90489e961f7179270220d4710c797083dbaf58922bf3194bd18",
+              "1": "4d06be663286cd161a054f1f3073cde59364c678c1897d9c6333311a64210205",
+              "2": "57da49352e1382b30873b96125c5cd07001bf1e797a0265ddb5d2de0ef25679e",
+              "3": "c8535ca62aef1e7960cff287c9a1a202d971320bf0429c7226990a4b3a02c7b2",
+              "4": "4dd7064b6267a168e22392e10f0f6e9b9d00fe175e7f93b1e40cbc01221bf45d",
+              "5": "8b94fe5426b01cf007bb57da76e85139a438de223a19d5c15918f6dba55d3705",
+              "6": "79a975cd723f00fb756237cdf51be16bd09994190ec81a0c00a35ac01499679b",
+              "7": "2fd58560ee3307a63cb0e013b6c14e2d4a6e4460ac84062299af6e551ecfd752",
+              "8": "8475bc0386be9b3ac049f9c88b855393444173deaac85248173a0e9bbe3f5586",
+              "10": "957e34aa26f9ec537ff89cefaa8d895dbc67e86f147ef9e1013dd1350b254bc0",
+              "11": "3bebee7f81494f0418b3ff8d6767f332cafc2e659004b8de8098bc18e444aa3b",
+              "9": "899e83000064d80320c270ce4c4181abd9820525cec2d44cf2ba044b8dd08a61",
+              "12": "d4a12f7463a07779e22208fbd18f777884a9793ee2b7ec954dffe8631671a834",
+              "13": "6e57922827fa4e552c248dd8d52e25e2efc67c8aea748379b7fa1a10d87a368a",
+              "14": "12c2e9da6066a4b1c212582c3d8c56d8b8f0bdb267e360e0ee71c869e07711e5",
+              "15": "5654cd2cb9359f5702913bfcc19944b759c1cb3ba024127441a4d69a710b6ff4",
+              "16": "b346a4554b643440d12a6b390f35876bf99c7104e4975b03f9e583087b4e5ca7",
+              "17": "0fd09edfe8f5b666976695da3ddc17ce157e0edf14ea9f5dab1f0981fc2543c4",
+              "18": "42ff03ed4fe996ea502d5581735915f412903fb5bc9105c6a230c48305a4c543",
+              "19": "1c5b82d025bf9c5467336b11961720c9a22da7e591280be726d6c7ed1b83ecf7",
+              "20": "41737570f988de05669f0ef5a3d4729fc6ff0f97cabf6bf4a6fa68b2982de706",
+              "21": "da4c23a1f164c224b8deb41ff7277c85bc016d22017167ea8f4cfd321b876c79",
+              "22": "69a5ed03ff6b8a08968593af2b362615adf24d70afedd2e9b17a148f7e46a954",
+              "23": "dfe33f5766bc674e36c5f1baf69424b592272d22f8139a1ca4315c88048940ab",
+              "24": "3f19cc7e8fdaa32be4ee1ca5e8ac81bf9ba0a2aea06bf3dcd81a94df1b4cd33e",
+              "25": "8578a1876d0a86c493c99dd29b5cf60d7098eef1af0262b960d85ab9e52ac8b8",
+              "26": "e7f3f282bde8ee2e0509f52eb30a5c97bf9b1a16d2e47234eedb2200ec727379"
+            },
+            "staging_tensors_mib": 576,
+            "amd_roundtrip_layers": 16,
+            "projected_weights_per_layer": 384,
+            "model_dtype": "bfloat16",
+            "experts": 128,
+            "top_k": 8,
+            "moe_backend": "TRITON",
+            "cuda": "NVIDIA RTX PRO 2000 Blackwell",
+            "pinned_staging_per_rank_mib": 96,
+            "executions": [
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125,
+              1125
+            ],
+            "bytes_amd_cpu": 3936192823296,
+            "bytes_cpu_gpu_local": 2694410403840,
+            "num_blocks": 572,
+            "kv_tensor_bytes": 536526848,
+            "cache_tensors": 2,
+            "unique_storages": 1,
+            "gpu_peak_allocated": 15618868224
+          }
+        ]
+      },
+      "performance": {
+        "1": {
+          "output_tokens_s": 1.5857480027675972,
+          "total_seconds": 60.53925329399863,
+          "requests": 6,
+          "trials_s": [
+            10.117355504000443,
+            10.108069173000331,
+            10.061892218000139,
+            10.036585350999303,
+            10.159440390998498,
+            10.055910656999913
+          ],
+          "trials_tps": [
+            1.5814409203742554,
+            1.5828937976342314,
+            1.5901581584601883,
+            1.5941676815817587,
+            1.5748898939528575,
+            1.591104032816999
+          ],
+          "range_tps": [
+            1.5748898939528575,
+            1.5941676815817587
+          ],
+          "median_tps": 1.5865259780472099,
+          "first_visible_median_s": 6.751221338499818,
+          "first_visible_p95_s": 6.841281998998966,
+          "e2e_median_s": 10.084759164999923,
+          "e2e_p95_s": 10.159184010999525,
+          "sustained_peak": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.22591943957968474,
+          "traces": [
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            }
+          ]
+        },
+        "4": {
+          "output_tokens_s": 1.7935978341062324,
+          "total_seconds": 214.09481696399962,
+          "requests": 24,
+          "trials_s": [
+            35.97860564900111,
+            35.21365567099929,
+            35.80264302999967,
+            35.951334798999596,
+            35.85542173000067,
+            35.29315608499928
+          ],
+          "trials_tps": [
+            1.7788349171829803,
+            1.817476736807764,
+            1.7875775245523986,
+            1.7801842506771377,
+            1.784946234405895,
+            1.8133827376011307
+          ],
+          "range_tps": [
+            1.7788349171829803,
+            1.817476736807764
+          ],
+          "median_tps": 1.786261879479147,
+          "first_visible_median_s": 19.989288223499898,
+          "first_visible_p95_s": 28.206892840000364,
+          "e2e_median_s": 34.816269134500544,
+          "e2e_p95_s": 35.950243092000164,
+          "sustained_peak": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.9036777583187391,
+          "traces": [
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 103629717504,
+              "rank0_cpu_bytes": 70476890112
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 101223235584,
+              "rank0_cpu_bytes": 69212307456
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 103120109568,
+              "rank0_cpu_bytes": 70113558528
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 103172014080,
+              "rank0_cpu_bytes": 69599232000
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 102884179968,
+              "rank0_cpu_bytes": 70052216832
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 103497596928,
+              "rank0_cpu_bytes": 69943689216
+            }
+          ]
+        },
+        "5": {
+          "output_tokens_s": 1.771633964225537,
+          "total_seconds": 270.93632753300153,
+          "requests": 30,
+          "trials_s": [
+            45.371161850000135,
+            45.001176022000436,
+            45.2820495570013,
+            44.92307376399913,
+            45.23642880100124,
+            45.12243753899929
+          ],
+          "trials_tps": [
+            1.7632345467476664,
+            1.7777313188635144,
+            1.766704484064829,
+            1.780822043039075,
+            1.7684861984116067,
+            1.7729538642688807
+          ],
+          "range_tps": [
+            1.7632345467476664,
+            1.780822043039075
+          ],
+          "median_tps": 1.7707200313402436,
+          "first_visible_median_s": 23.541102830498858,
+          "first_visible_p95_s": 41.433344442000816,
+          "e2e_median_s": 41.84582560200033,
+          "e2e_p95_s": 45.28092805400047,
+          "sustained_peak": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.9036777583187391,
+          "traces": [
+            {
+              "steps": 36,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 129581973504,
+              "rank0_cpu_bytes": 87841308672
+            },
+            {
+              "steps": 36,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 129270546432,
+              "rank0_cpu_bytes": 87827152896
+            },
+            {
+              "steps": 36,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 129619722240,
+              "rank0_cpu_bytes": 88020615168
+            },
+            {
+              "steps": 36,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 128454230016,
+              "rank0_cpu_bytes": 88048926720
+            },
+            {
+              "steps": 36,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 129775435776,
+              "rank0_cpu_bytes": 87860183040
+            },
+            {
+              "steps": 36,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 129681063936,
+              "rank0_cpu_bytes": 87864901632
+            }
+          ]
+        }
+      },
+      "quality": {
+        "correct": 35,
+        "n": 60,
+        "by_length": {
+          "1024": {
+            "correct": 7,
+            "n": 12
+          },
+          "4096": {
+            "correct": 11,
+            "n": 18
+          },
+          "8192": {
+            "correct": 11,
+            "n": 18
+          },
+          "16384": {
+            "correct": 6,
+            "n": 12
+          }
+        },
+        "by_hops": {
+          "1": {
+            "n": 30,
+            "correct": 30
+          },
+          "2": {
+            "n": 30,
+            "correct": 5
+          }
+        },
+        "incorrect_at_12": 5,
+        "by_case": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "protection": {
+        "physical_bytes": 48537559040,
+        "baseline_available_min": 42224017408,
+        "baseline_available_max": 42249670656,
+        "baseline_seconds": 15,
+        "reserve_bytes": 12884901888,
+        "admission_extra": 5368709120,
+        "cutoff_extra": 4294967296,
+        "cgroup_limit": 23353884672,
+        "swap_limit": 0,
+        "peak_cgroup": 22549860352,
+        "peak_cgroup_swap": 0,
+        "peak_private": 20215279616,
+        "min_available": 21419315200,
+        "min_memory_margin": 7311257600,
+        "max_poll_gap": 0.0604240659995412,
+        "samples": 32667,
+        "peak_pressure_avg10": [
+          0.64,
+          0.64
+        ],
+        "events": {
+          "low": 0,
+          "high": 41499,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0,
+          "sock_throttled": 0
+        },
+        "abort": null,
+        "exit_code": 0,
+        "end_available": 35103326208
+      },
+      "startup_s": 235.1529571709998,
+      "work": {
+        "requests": 120,
+        "input_tokens": 675840,
+        "output_tokens": 1405
+      },
+      "amd_vram_used_delta_peak_mib": 18866.890625
+    },
+    "int8": {
+      "cache": {
+        "bytes_per_token": 50688,
+        "blocks": 661,
+        "tokens": 21152,
+        "reserved_per_rank": 536870912,
+        "allocated_per_rank": 536076288,
+        "unallocated_per_rank": 794624,
+        "peak_used_mib": {
+          "0": 15432,
+          "1": 15429
+        },
+        "ranks": [
+          {
+            "rank": 0,
+            "mode": "benchmark",
+            "case": "int8",
+            "layers": 48,
+            "gpu_bf16_expert_layers": 21,
+            "amd_bf16_expert_layers": 16,
+            "cpu_bf16_expert_layers": 11,
+            "kv_per_layer": {
+              "0": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "1": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "2": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "3": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "4": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "5": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "6": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "7": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "8": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "9": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "10": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "11": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "12": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "13": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "14": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "15": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "16": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "17": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "18": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "19": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "20": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "21": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "22": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "23": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "24": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "25": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "26": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "27": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "28": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "29": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "30": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "31": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "32": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "33": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "34": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "35": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "36": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "37": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "38": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "39": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "40": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "41": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "42": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "43": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "44": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "45": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "46": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "47": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ]
+            },
+            "offloaded_checksums": {
+              "0": "826d8253482c799aa8c7a403b3f2420953a451d1680968adc3c5eea6dc9771fb",
+              "1": "e5303455e354e9f05cde498b58f87363ca3b88783e833b98a544d4d2c786e4ab",
+              "2": "4ba62c9612bd904eb94fd1063942589e30126eb011be0fdd22bfa18c458de509",
+              "3": "9db8b476194a9f6552e85bbbb3c2843c15022c8ae1c724ac1368ad1e107006fc",
+              "4": "9dd226826a0c84d479817987b97dc7b3f5af31b963485092937c076a66f16250",
+              "5": "d38810bd1474f826d80e3e2e3520b2e0532af957b3e332b605ec40f0ab628b2d",
+              "6": "7a329dc112544f3d23bc81214dae39163ac98275a562c11ee02236640c023703",
+              "7": "fffc0e2dd4f87487cfee3a4bde93210e18dc19624d75755d5c7a69d31a4e698e",
+              "8": "5f1e40890f4fafcf7a5facab542905ea7920e76495a714a23c8d5c925422d584",
+              "10": "e07f8a13b25a6c194363e5c67d73ad926863d99180e8f1de071fcfce21143316",
+              "11": "d7dd94c602d9d0d34ff48136a94da042186b6cfba20855520b1eb54ad26bdb1c",
+              "9": "e0518f92c217193dfe551e6044059854307abdd0fe73c286ee856b88ffab21f8",
+              "12": "285e23e6f24b348652d813e3db9bfab99a29842e441966b9cd6a0894000271b5",
+              "13": "83d28347779e442163e6f52de380b025a1c5ef97696f5659594ac9ba9c785467",
+              "14": "f184070dffd097b0384dd0b6f1a7b951b2a1837373d14bbfef9185d5337d347d",
+              "15": "911ed91b680e2008b459038cb0fe9f6a75512de7a86ede24721ea269390f8f47",
+              "16": "37baf7803311c849f9ebef7a7d64f4a522cf3304719e95b0349174704bf18071",
+              "17": "ac546a50f942f864334e466ee4cd39de0450f873699cde0d19d5d9741ac33fb2",
+              "18": "b63da5d2f8466b213a368b7cecd3b083eb520a2b1819e4fb7762449380113ea1",
+              "19": "37aa0741381d522f8a3f5e985240ffc33893a1fb6409ae270fc28a0284326ac1",
+              "20": "9d97e7e33c9e186f6c51d44eb3094b5966bd75e19313ef9e55dc00bd13cbb682",
+              "21": "b37a3c686bca7a155fae20fd7dcdaef113ba3805536d2f234e07cbc37598bbec",
+              "22": "4aa638335c8a11ef737a2d21ebd1af413c117824b651e60721c15af71e5e6874",
+              "23": "3e4f81ff829c0f3b93e5b1f2cd74ade5bf72859958e31a0a2d4fa15e5e253638",
+              "24": "cc1fe90d8d13d8f3bc44b41cc8e0139b953878cf584e2cc41c9356baf61b1b49",
+              "25": "ee3804043c0363d4093ef5ec002d5e0be9c76ff2c02e7455734d43ce2bb63302",
+              "26": "22af4b83fc137382683f74dca9a327ddd1a7ad908463f0f6f0b6268d0c109d7b"
+            },
+            "staging_tensors_mib": 576,
+            "amd_roundtrip_layers": 16,
+            "projected_weights_per_layer": 384,
+            "model_dtype": "bfloat16",
+            "experts": 128,
+            "top_k": 8,
+            "moe_backend": "TRITON",
+            "cuda": "NVIDIA RTX PRO 2000 Blackwell",
+            "pinned_staging_per_rank_mib": 96,
+            "executions": [
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050
+            ],
+            "bytes_amd_cpu": 3849101770752,
+            "bytes_cpu_gpu_local": 2634819305472,
+            "num_blocks": 661,
+            "kv_tensor_bytes": 536076288,
+            "cache_tensors": 1,
+            "unique_storages": 1,
+            "gpu_peak_allocated": 15617352704
+          },
+          {
+            "rank": 1,
+            "mode": "benchmark",
+            "case": "int8",
+            "layers": 48,
+            "gpu_bf16_expert_layers": 21,
+            "amd_bf16_expert_layers": 16,
+            "cpu_bf16_expert_layers": 11,
+            "kv_per_layer": {
+              "0": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "1": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "2": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "3": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "4": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "5": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "6": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "7": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "8": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "9": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "10": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "11": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "12": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "13": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "14": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "15": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "16": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "17": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "18": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "19": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "20": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "21": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "22": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "23": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "24": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "25": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "26": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "27": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "28": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "29": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "30": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "31": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "32": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "33": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "34": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "35": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "36": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "37": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "38": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "39": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "40": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "41": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "42": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "43": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "44": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "45": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "46": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ],
+              "47": [
+                "int8_per_token_head",
+                "torch.int8",
+                "TRITON_ATTN"
+              ]
+            },
+            "offloaded_checksums": {
+              "0": "dc873088ee7fa90489e961f7179270220d4710c797083dbaf58922bf3194bd18",
+              "1": "4d06be663286cd161a054f1f3073cde59364c678c1897d9c6333311a64210205",
+              "2": "57da49352e1382b30873b96125c5cd07001bf1e797a0265ddb5d2de0ef25679e",
+              "3": "c8535ca62aef1e7960cff287c9a1a202d971320bf0429c7226990a4b3a02c7b2",
+              "4": "4dd7064b6267a168e22392e10f0f6e9b9d00fe175e7f93b1e40cbc01221bf45d",
+              "5": "8b94fe5426b01cf007bb57da76e85139a438de223a19d5c15918f6dba55d3705",
+              "6": "79a975cd723f00fb756237cdf51be16bd09994190ec81a0c00a35ac01499679b",
+              "7": "2fd58560ee3307a63cb0e013b6c14e2d4a6e4460ac84062299af6e551ecfd752",
+              "8": "8475bc0386be9b3ac049f9c88b855393444173deaac85248173a0e9bbe3f5586",
+              "10": "957e34aa26f9ec537ff89cefaa8d895dbc67e86f147ef9e1013dd1350b254bc0",
+              "11": "3bebee7f81494f0418b3ff8d6767f332cafc2e659004b8de8098bc18e444aa3b",
+              "9": "899e83000064d80320c270ce4c4181abd9820525cec2d44cf2ba044b8dd08a61",
+              "12": "d4a12f7463a07779e22208fbd18f777884a9793ee2b7ec954dffe8631671a834",
+              "13": "6e57922827fa4e552c248dd8d52e25e2efc67c8aea748379b7fa1a10d87a368a",
+              "14": "12c2e9da6066a4b1c212582c3d8c56d8b8f0bdb267e360e0ee71c869e07711e5",
+              "15": "5654cd2cb9359f5702913bfcc19944b759c1cb3ba024127441a4d69a710b6ff4",
+              "16": "b346a4554b643440d12a6b390f35876bf99c7104e4975b03f9e583087b4e5ca7",
+              "17": "0fd09edfe8f5b666976695da3ddc17ce157e0edf14ea9f5dab1f0981fc2543c4",
+              "18": "42ff03ed4fe996ea502d5581735915f412903fb5bc9105c6a230c48305a4c543",
+              "19": "1c5b82d025bf9c5467336b11961720c9a22da7e591280be726d6c7ed1b83ecf7",
+              "20": "41737570f988de05669f0ef5a3d4729fc6ff0f97cabf6bf4a6fa68b2982de706",
+              "21": "da4c23a1f164c224b8deb41ff7277c85bc016d22017167ea8f4cfd321b876c79",
+              "22": "69a5ed03ff6b8a08968593af2b362615adf24d70afedd2e9b17a148f7e46a954",
+              "23": "dfe33f5766bc674e36c5f1baf69424b592272d22f8139a1ca4315c88048940ab",
+              "24": "3f19cc7e8fdaa32be4ee1ca5e8ac81bf9ba0a2aea06bf3dcd81a94df1b4cd33e",
+              "25": "8578a1876d0a86c493c99dd29b5cf60d7098eef1af0262b960d85ab9e52ac8b8",
+              "26": "e7f3f282bde8ee2e0509f52eb30a5c97bf9b1a16d2e47234eedb2200ec727379"
+            },
+            "staging_tensors_mib": 576,
+            "amd_roundtrip_layers": 16,
+            "projected_weights_per_layer": 384,
+            "model_dtype": "bfloat16",
+            "experts": 128,
+            "top_k": 8,
+            "moe_backend": "TRITON",
+            "cuda": "NVIDIA RTX PRO 2000 Blackwell",
+            "pinned_staging_per_rank_mib": 96,
+            "executions": [
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050,
+              1050
+            ],
+            "bytes_amd_cpu": 3849101770752,
+            "bytes_cpu_gpu_local": 2634819305472,
+            "num_blocks": 661,
+            "kv_tensor_bytes": 536076288,
+            "cache_tensors": 1,
+            "unique_storages": 1,
+            "gpu_peak_allocated": 15617352704
+          }
+        ]
+      },
+      "performance": {
+        "1": {
+          "output_tokens_s": 1.6170019018710926,
+          "total_seconds": 59.36913239799833,
+          "requests": 6,
+          "trials_s": [
+            10.00473036600124,
+            9.846077717998924,
+            9.840995593000116,
+            9.824305528998593,
+            9.822626749999472,
+            10.030396441999983
+          ],
+          "trials_tps": [
+            1.5992434992923243,
+            1.625012564216462,
+            1.6258517594887223,
+            1.628613844792641,
+            1.6288921901670406,
+            1.5951513075797954
+          ],
+          "range_tps": [
+            1.5951513075797954,
+            1.6288921901670406
+          ],
+          "median_tps": 1.6254321618525922,
+          "first_visible_median_s": 6.602634658999705,
+          "first_visible_p95_s": 6.7492486979990645,
+          "e2e_median_s": 9.843302272999608,
+          "e2e_p95_s": 10.030160500999045,
+          "sustained_peak": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.19545454545454544,
+          "traces": [
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            }
+          ]
+        },
+        "4": {
+          "output_tokens_s": 1.820985980851444,
+          "total_seconds": 210.87477006300287,
+          "requests": 24,
+          "trials_s": [
+            35.88143620000119,
+            35.48955426300017,
+            35.33134757300104,
+            35.04406576300062,
+            34.482155657000476,
+            34.646210606999375
+          ],
+          "trials_tps": [
+            1.7836521270572185,
+            1.8033475294087744,
+            1.8114225580488905,
+            1.826272112169443,
+            1.856032454485104,
+            1.847243865309485
+          ],
+          "range_tps": [
+            1.7836521270572185,
+            1.856032454485104
+          ],
+          "median_tps": 1.8188473351091667,
+          "first_visible_median_s": 19.84472279249985,
+          "first_visible_p95_s": 27.84524516700003,
+          "e2e_median_s": 34.28301779149933,
+          "e2e_p95_s": 35.48858956000004,
+          "sustained_peak": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.7818181818181819,
+          "traces": [
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 103884521472,
+              "rank0_cpu_bytes": 70524076032
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 103190888448,
+              "rank0_cpu_bytes": 69929533440
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 102030114816,
+              "rank0_cpu_bytes": 69740789760
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 103351320576,
+              "rank0_cpu_bytes": 69684166656
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 101501632512,
+              "rank0_cpu_bytes": 69301960704
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 101775310848,
+              "rank0_cpu_bytes": 69561483264
+            }
+          ]
+        },
+        "5": {
+          "output_tokens_s": 1.8518766593900944,
+          "total_seconds": 259.1965277850013,
+          "requests": 30,
+          "trials_s": [
+            43.35376158500003,
+            43.30360177699913,
+            42.91432463000092,
+            42.981261283001004,
+            43.695331783001166,
+            42.94824672699906
+          ],
+          "trials_tps": [
+            1.8452839401986103,
+            1.84742138568465,
+            1.8641794013943984,
+            1.8612762308964588,
+            1.8308591956068514,
+            1.862707004281706
+          ],
+          "range_tps": [
+            1.8308591956068514,
+            1.8641794013943984
+          ],
+          "median_tps": 1.8543488082905544,
+          "first_visible_median_s": 23.446672619499623,
+          "first_visible_p95_s": 34.923610346000714,
+          "e2e_median_s": 41.99123603749922,
+          "e2e_p95_s": 43.352540160998615,
+          "sustained_peak": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.9772727272727273,
+          "traces": [
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 126052466688,
+              "rank0_cpu_bytes": 85307424768
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 126274240512,
+              "rank0_cpu_bytes": 85194178560
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 126326145024,
+              "rank0_cpu_bytes": 85246083072
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 124651044864,
+              "rank0_cpu_bytes": 85198897152
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 125637230592,
+              "rank0_cpu_bytes": 85264957440
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 125028532224,
+              "rank0_cpu_bytes": 85180022784
+            }
+          ]
+        }
+      },
+      "quality": {
+        "correct": 34,
+        "n": 60,
+        "by_length": {
+          "1024": {
+            "correct": 7,
+            "n": 12
+          },
+          "4096": {
+            "correct": 10,
+            "n": 18
+          },
+          "8192": {
+            "correct": 11,
+            "n": 18
+          },
+          "16384": {
+            "correct": 6,
+            "n": 12
+          }
+        },
+        "by_hops": {
+          "1": {
+            "n": 30,
+            "correct": 30
+          },
+          "2": {
+            "n": 30,
+            "correct": 4
+          }
+        },
+        "incorrect_at_12": 5,
+        "by_case": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "protection": {
+        "physical_bytes": 48537559040,
+        "baseline_available_min": 42158161920,
+        "baseline_available_max": 42171838464,
+        "baseline_seconds": 15,
+        "reserve_bytes": 12884901888,
+        "admission_extra": 5368709120,
+        "cutoff_extra": 4294967296,
+        "cgroup_limit": 23353884672,
+        "swap_limit": 0,
+        "peak_cgroup": 22549655552,
+        "peak_cgroup_swap": 0,
+        "peak_private": 20207501312,
+        "min_available": 20078190592,
+        "min_memory_margin": 5047193600,
+        "max_poll_gap": 0.07712960600110819,
+        "samples": 32203,
+        "peak_pressure_avg10": [
+          20.21,
+          19.99
+        ],
+        "events": {
+          "low": 0,
+          "high": 35098,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0,
+          "sock_throttled": 0
+        },
+        "abort": null,
+        "exit_code": 0,
+        "end_available": 33865990144
+      },
+      "startup_s": 228.51755184099966,
+      "work": {
+        "requests": 120,
+        "input_tokens": 675840,
+        "output_tokens": 1405
+      },
+      "amd_vram_used_delta_peak_mib": 18866.9296875
+    },
+    "fp8": {
+      "cache": {
+        "bytes_per_token": 50688,
+        "blocks": 661,
+        "tokens": 21152,
+        "reserved_per_rank": 536870912,
+        "allocated_per_rank": 536076288,
+        "unallocated_per_rank": 794624,
+        "peak_used_mib": {
+          "0": 15432,
+          "1": 15429
+        },
+        "ranks": [
+          {
+            "rank": 0,
+            "mode": "benchmark",
+            "case": "fp8",
+            "layers": 48,
+            "gpu_bf16_expert_layers": 21,
+            "amd_bf16_expert_layers": 16,
+            "cpu_bf16_expert_layers": 11,
+            "kv_per_layer": {
+              "0": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "1": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "2": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "3": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "4": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "5": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "6": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "7": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "8": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "9": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "10": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "11": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "12": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "13": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "14": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "15": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "16": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "17": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "18": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "19": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "20": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "21": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "22": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "23": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "24": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "25": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "26": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "27": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "28": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "29": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "30": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "31": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "32": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "33": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "34": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "35": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "36": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "37": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "38": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "39": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "40": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "41": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "42": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "43": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "44": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "45": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "46": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "47": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ]
+            },
+            "offloaded_checksums": {
+              "0": "826d8253482c799aa8c7a403b3f2420953a451d1680968adc3c5eea6dc9771fb",
+              "1": "e5303455e354e9f05cde498b58f87363ca3b88783e833b98a544d4d2c786e4ab",
+              "2": "4ba62c9612bd904eb94fd1063942589e30126eb011be0fdd22bfa18c458de509",
+              "3": "9db8b476194a9f6552e85bbbb3c2843c15022c8ae1c724ac1368ad1e107006fc",
+              "4": "9dd226826a0c84d479817987b97dc7b3f5af31b963485092937c076a66f16250",
+              "5": "d38810bd1474f826d80e3e2e3520b2e0532af957b3e332b605ec40f0ab628b2d",
+              "6": "7a329dc112544f3d23bc81214dae39163ac98275a562c11ee02236640c023703",
+              "7": "fffc0e2dd4f87487cfee3a4bde93210e18dc19624d75755d5c7a69d31a4e698e",
+              "8": "5f1e40890f4fafcf7a5facab542905ea7920e76495a714a23c8d5c925422d584",
+              "10": "e07f8a13b25a6c194363e5c67d73ad926863d99180e8f1de071fcfce21143316",
+              "11": "d7dd94c602d9d0d34ff48136a94da042186b6cfba20855520b1eb54ad26bdb1c",
+              "9": "e0518f92c217193dfe551e6044059854307abdd0fe73c286ee856b88ffab21f8",
+              "12": "285e23e6f24b348652d813e3db9bfab99a29842e441966b9cd6a0894000271b5",
+              "13": "83d28347779e442163e6f52de380b025a1c5ef97696f5659594ac9ba9c785467",
+              "14": "f184070dffd097b0384dd0b6f1a7b951b2a1837373d14bbfef9185d5337d347d",
+              "15": "911ed91b680e2008b459038cb0fe9f6a75512de7a86ede24721ea269390f8f47",
+              "16": "37baf7803311c849f9ebef7a7d64f4a522cf3304719e95b0349174704bf18071",
+              "17": "ac546a50f942f864334e466ee4cd39de0450f873699cde0d19d5d9741ac33fb2",
+              "18": "b63da5d2f8466b213a368b7cecd3b083eb520a2b1819e4fb7762449380113ea1",
+              "19": "37aa0741381d522f8a3f5e985240ffc33893a1fb6409ae270fc28a0284326ac1",
+              "20": "9d97e7e33c9e186f6c51d44eb3094b5966bd75e19313ef9e55dc00bd13cbb682",
+              "21": "b37a3c686bca7a155fae20fd7dcdaef113ba3805536d2f234e07cbc37598bbec",
+              "22": "4aa638335c8a11ef737a2d21ebd1af413c117824b651e60721c15af71e5e6874",
+              "23": "3e4f81ff829c0f3b93e5b1f2cd74ade5bf72859958e31a0a2d4fa15e5e253638",
+              "24": "cc1fe90d8d13d8f3bc44b41cc8e0139b953878cf584e2cc41c9356baf61b1b49",
+              "25": "ee3804043c0363d4093ef5ec002d5e0be9c76ff2c02e7455734d43ce2bb63302",
+              "26": "22af4b83fc137382683f74dca9a327ddd1a7ad908463f0f6f0b6268d0c109d7b"
+            },
+            "staging_tensors_mib": 576,
+            "amd_roundtrip_layers": 16,
+            "projected_weights_per_layer": 384,
+            "model_dtype": "bfloat16",
+            "experts": 128,
+            "top_k": 8,
+            "moe_backend": "TRITON",
+            "cuda": "NVIDIA RTX PRO 2000 Blackwell",
+            "pinned_staging_per_rank_mib": 96,
+            "executions": [
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075
+            ],
+            "bytes_amd_cpu": 3946800218112,
+            "bytes_cpu_gpu_local": 2705725587456,
+            "num_blocks": 661,
+            "kv_tensor_bytes": 536076288,
+            "cache_tensors": 1,
+            "unique_storages": 1,
+            "gpu_peak_allocated": 15617352704
+          },
+          {
+            "rank": 1,
+            "mode": "benchmark",
+            "case": "fp8",
+            "layers": 48,
+            "gpu_bf16_expert_layers": 21,
+            "amd_bf16_expert_layers": 16,
+            "cpu_bf16_expert_layers": 11,
+            "kv_per_layer": {
+              "0": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "1": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "2": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "3": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "4": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "5": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "6": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "7": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "8": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "9": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "10": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "11": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "12": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "13": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "14": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "15": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "16": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "17": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "18": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "19": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "20": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "21": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "22": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "23": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "24": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "25": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "26": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "27": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "28": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "29": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "30": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "31": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "32": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "33": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "34": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "35": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "36": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "37": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "38": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "39": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "40": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "41": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "42": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "43": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "44": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "45": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "46": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ],
+              "47": [
+                "fp8_per_token_head",
+                "torch.uint8",
+                "TRITON_ATTN"
+              ]
+            },
+            "offloaded_checksums": {
+              "0": "dc873088ee7fa90489e961f7179270220d4710c797083dbaf58922bf3194bd18",
+              "1": "4d06be663286cd161a054f1f3073cde59364c678c1897d9c6333311a64210205",
+              "2": "57da49352e1382b30873b96125c5cd07001bf1e797a0265ddb5d2de0ef25679e",
+              "3": "c8535ca62aef1e7960cff287c9a1a202d971320bf0429c7226990a4b3a02c7b2",
+              "4": "4dd7064b6267a168e22392e10f0f6e9b9d00fe175e7f93b1e40cbc01221bf45d",
+              "5": "8b94fe5426b01cf007bb57da76e85139a438de223a19d5c15918f6dba55d3705",
+              "6": "79a975cd723f00fb756237cdf51be16bd09994190ec81a0c00a35ac01499679b",
+              "7": "2fd58560ee3307a63cb0e013b6c14e2d4a6e4460ac84062299af6e551ecfd752",
+              "8": "8475bc0386be9b3ac049f9c88b855393444173deaac85248173a0e9bbe3f5586",
+              "10": "957e34aa26f9ec537ff89cefaa8d895dbc67e86f147ef9e1013dd1350b254bc0",
+              "11": "3bebee7f81494f0418b3ff8d6767f332cafc2e659004b8de8098bc18e444aa3b",
+              "9": "899e83000064d80320c270ce4c4181abd9820525cec2d44cf2ba044b8dd08a61",
+              "12": "d4a12f7463a07779e22208fbd18f777884a9793ee2b7ec954dffe8631671a834",
+              "13": "6e57922827fa4e552c248dd8d52e25e2efc67c8aea748379b7fa1a10d87a368a",
+              "14": "12c2e9da6066a4b1c212582c3d8c56d8b8f0bdb267e360e0ee71c869e07711e5",
+              "15": "5654cd2cb9359f5702913bfcc19944b759c1cb3ba024127441a4d69a710b6ff4",
+              "16": "b346a4554b643440d12a6b390f35876bf99c7104e4975b03f9e583087b4e5ca7",
+              "17": "0fd09edfe8f5b666976695da3ddc17ce157e0edf14ea9f5dab1f0981fc2543c4",
+              "18": "42ff03ed4fe996ea502d5581735915f412903fb5bc9105c6a230c48305a4c543",
+              "19": "1c5b82d025bf9c5467336b11961720c9a22da7e591280be726d6c7ed1b83ecf7",
+              "20": "41737570f988de05669f0ef5a3d4729fc6ff0f97cabf6bf4a6fa68b2982de706",
+              "21": "da4c23a1f164c224b8deb41ff7277c85bc016d22017167ea8f4cfd321b876c79",
+              "22": "69a5ed03ff6b8a08968593af2b362615adf24d70afedd2e9b17a148f7e46a954",
+              "23": "dfe33f5766bc674e36c5f1baf69424b592272d22f8139a1ca4315c88048940ab",
+              "24": "3f19cc7e8fdaa32be4ee1ca5e8ac81bf9ba0a2aea06bf3dcd81a94df1b4cd33e",
+              "25": "8578a1876d0a86c493c99dd29b5cf60d7098eef1af0262b960d85ab9e52ac8b8",
+              "26": "e7f3f282bde8ee2e0509f52eb30a5c97bf9b1a16d2e47234eedb2200ec727379"
+            },
+            "staging_tensors_mib": 576,
+            "amd_roundtrip_layers": 16,
+            "projected_weights_per_layer": 384,
+            "model_dtype": "bfloat16",
+            "experts": 128,
+            "top_k": 8,
+            "moe_backend": "TRITON",
+            "cuda": "NVIDIA RTX PRO 2000 Blackwell",
+            "pinned_staging_per_rank_mib": 96,
+            "executions": [
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075,
+              1075
+            ],
+            "bytes_amd_cpu": 3946800218112,
+            "bytes_cpu_gpu_local": 2705725587456,
+            "num_blocks": 661,
+            "kv_tensor_bytes": 536076288,
+            "cache_tensors": 1,
+            "unique_storages": 1,
+            "gpu_peak_allocated": 15617352704
+          }
+        ]
+      },
+      "performance": {
+        "1": {
+          "output_tokens_s": 1.6208054558077671,
+          "total_seconds": 59.22981049700138,
+          "requests": 6,
+          "trials_s": [
+            10.022440377999374,
+            9.828884002999985,
+            9.86487929299983,
+            9.825479162000192,
+            9.848584117000428,
+            9.839543544001572
+          ],
+          "trials_tps": [
+            1.5964175786091166,
+            1.6278552066660323,
+            1.621915436041238,
+            1.6284193102642384,
+            1.6245990093521283,
+            1.6260916909864171
+          ],
+          "range_tps": [
+            1.5964175786091166,
+            1.6284193102642384
+          ],
+          "median_tps": 1.6253453501692727,
+          "first_visible_median_s": 6.60588942350023,
+          "first_visible_p95_s": 6.715738544000487,
+          "e2e_median_s": 9.843824677500379,
+          "e2e_p95_s": 10.022162205001223,
+          "sustained_peak": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.19545454545454544,
+          "traces": [
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            },
+            {
+              "steps": 17,
+              "max_sustained_decode": 1,
+              "consecutive_steps": 15,
+              "max_observed_decode": 1,
+              "peak_scheduled": 1,
+              "decode_count": 15,
+              "decode_target": 15,
+              "scheduled_tokens": 4111,
+              "expected_tokens": 4111,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 28387049472,
+              "rank0_cpu_bytes": 19516096512
+            }
+          ]
+        },
+        "4": {
+          "output_tokens_s": 1.8294950869408215,
+          "total_seconds": 209.89397716399617,
+          "requests": 24,
+          "trials_s": [
+            35.48476020999988,
+            34.848521502999574,
+            35.376023549999445,
+            34.86220729999877,
+            34.49960545799877,
+            34.82285914299973
+          ],
+          "trials_tps": [
+            1.8035911648055694,
+            1.8365198074326115,
+            1.8091349331431854,
+            1.8357988479978504,
+            1.855093678619491,
+            1.83787321245463
+          ],
+          "range_tps": [
+            1.8035911648055694,
+            1.855093678619491
+          ],
+          "median_tps": 1.8361593277152308,
+          "first_visible_median_s": 19.817551756499597,
+          "first_visible_p95_s": 27.754015380000055,
+          "e2e_median_s": 34.25499553500049,
+          "e2e_p95_s": 35.375154591001774,
+          "sustained_peak": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.7818181818181819,
+          "traces": [
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 103681622016,
+              "rank0_cpu_bytes": 70467452928
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 101256265728,
+              "rank0_cpu_bytes": 69235900416
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 104219541504,
+              "rank0_cpu_bytes": 70207930368
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 102464225280,
+              "rank0_cpu_bytes": 69684166656
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 101416697856,
+              "rank0_cpu_bytes": 69259493376
+            },
+            {
+              "steps": 24,
+              "max_sustained_decode": 4,
+              "consecutive_steps": 8,
+              "max_observed_decode": 4,
+              "peak_scheduled": 4,
+              "decode_count": 60,
+              "decode_target": 60,
+              "scheduled_tokens": 16444,
+              "expected_tokens": 16444,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 102365134848,
+              "rank0_cpu_bytes": 70000312320
+            }
+          ]
+        },
+        "5": {
+          "output_tokens_s": 1.8898206350343247,
+          "total_seconds": 253.992358376001,
+          "requests": 30,
+          "trials_s": [
+            42.34166298699893,
+            42.62355720200139,
+            42.43843506899975,
+            42.13470841100025,
+            42.06235250099962,
+            42.39164220600105
+          ],
+          "trials_tps": [
+            1.8893920161936986,
+            1.8768963749521026,
+            1.8850836481111921,
+            1.8986722115089834,
+            1.9019383187875376,
+            1.8871644465020283
+          ],
+          "range_tps": [
+            1.8768963749521026,
+            1.9019383187875376
+          ],
+          "median_tps": 1.8882782313478634,
+          "first_visible_median_s": 22.994940519999545,
+          "first_visible_p95_s": 34.30975472999853,
+          "e2e_median_s": 41.225145972000064,
+          "e2e_p95_s": 42.43689409900071,
+          "sustained_peak": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "preemptions": 0,
+          "extra_scheduled": 0,
+          "peak_kv_sampled": 0.9772727272727273,
+          "traces": [
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 124443426816,
+              "rank0_cpu_bytes": 85236645888
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 125656104960,
+              "rank0_cpu_bytes": 84981841920
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 124986064896,
+              "rank0_cpu_bytes": 85397078016
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 123919663104,
+              "rank0_cpu_bytes": 85387640832
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 123730919424,
+              "rank0_cpu_bytes": 84651540480
+            },
+            {
+              "steps": 26,
+              "max_sustained_decode": 5,
+              "consecutive_steps": 6,
+              "max_observed_decode": 5,
+              "peak_scheduled": 5,
+              "decode_count": 75,
+              "decode_target": 75,
+              "scheduled_tokens": 20555,
+              "expected_tokens": 20555,
+              "extra_scheduled": 0,
+              "preemptions": 0,
+              "rank0_amd_bytes": 124920004608,
+              "rank0_cpu_bytes": 85194178560
+            }
+          ]
+        }
+      },
+      "quality": {
+        "correct": 36,
+        "n": 60,
+        "by_length": {
+          "1024": {
+            "correct": 7,
+            "n": 12
+          },
+          "4096": {
+            "correct": 11,
+            "n": 18
+          },
+          "8192": {
+            "correct": 12,
+            "n": 18
+          },
+          "16384": {
+            "correct": 6,
+            "n": 12
+          }
+        },
+        "by_hops": {
+          "1": {
+            "n": 30,
+            "correct": 30
+          },
+          "2": {
+            "n": 30,
+            "correct": 6
+          }
+        },
+        "incorrect_at_12": 6,
+        "by_case": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "protection": {
+        "physical_bytes": 48537559040,
+        "baseline_available_min": 40872988672,
+        "baseline_available_max": 40904859648,
+        "baseline_seconds": 15,
+        "reserve_bytes": 12884901888,
+        "admission_extra": 5368709120,
+        "cutoff_extra": 4294967296,
+        "cgroup_limit": 22280142848,
+        "swap_limit": 0,
+        "peak_cgroup": 21476069376,
+        "peak_cgroup_swap": 0,
+        "peak_private": 20202917888,
+        "min_available": 20186918912,
+        "min_memory_margin": 4929261568,
+        "max_poll_gap": 0.05570579000050202,
+        "samples": 32629,
+        "peak_pressure_avg10": [
+          0.58,
+          0.58
+        ],
+        "events": {
+          "low": 0,
+          "high": 56663,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0,
+          "sock_throttled": 0
+        },
+        "abort": null,
+        "exit_code": 0,
+        "end_available": 33807204352
+      },
+      "startup_s": 265.4690240689997,
+      "work": {
+        "requests": 120,
+        "input_tokens": 675840,
+        "output_tokens": 1410
+      },
+      "amd_vram_used_delta_peak_mib": 18866.94921875
+    }
+  },
+  "pairs": {
+    "mixed_vs_int8": {
+      "quality": {
+        "only_a": 1,
+        "only_b": 0,
+        "both": 34,
+        "neither": 25,
+        "difference_pp": 1.6666666666666667,
+        "mcnemar_exact_two_sided": 1
+      },
+      "throughput": {
+        "1": {
+          "a_vs_b_pct": -1.932830076905323,
+          "p025": -2.68958039341044,
+          "p975": -1.0978684304362774
+        },
+        "4": {
+          "a_vs_b_pct": -1.504028423788606,
+          "p025": -2.6869031760716644,
+          "p975": -0.30371063541083654
+        },
+        "5": {
+          "a_vs_b_pct": -4.333047493075748,
+          "p025": -4.811099150516506,
+          "p975": -3.854406564219026
+        }
+      }
+    },
+    "mixed_vs_fp8": {
+      "quality": {
+        "only_a": 0,
+        "only_b": 1,
+        "both": 35,
+        "neither": 24,
+        "difference_pp": -1.6666666666666667,
+        "mcnemar_exact_two_sided": 1
+      },
+      "throughput": {
+        "1": {
+          "a_vs_b_pct": -2.162964895913333,
+          "p025": -2.669319653563429,
+          "p975": -1.6133110654371174
+        },
+        "4": {
+          "a_vs_b_pct": -1.9621398871649598,
+          "p025": -2.849637732012422,
+          "p975": -1.201551695205727
+        },
+        "5": {
+          "a_vs_b_pct": -6.253856509860856,
+          "p025": -6.665126599679416,
+          "p975": -5.811660009329522
+        }
+      }
+    },
+    "int8_vs_fp8": {
+      "quality": {
+        "only_a": 0,
+        "only_b": 2,
+        "both": 34,
+        "neither": 24,
+        "difference_pp": -3.3333333333333335,
+        "mcnemar_exact_two_sided": 0.5
+      },
+      "throughput": {
+        "1": {
+          "a_vs_b_pct": -0.23467060300453868,
+          "p025": -0.9247083294842029,
+          "p975": 0.20042804895201716
+        },
+        "4": {
+          "a_vs_b_pct": -0.46510680187756837,
+          "p025": -1.1345470695273696,
+          "p975": 0.1328234614799806
+        },
+        "5": {
+          "a_vs_b_pct": -2.0078083041749184,
+          "p025": -2.7785235757477045,
+          "p975": -1.392033460184039
+        }
+      }
+    }
+  },
+  "control": {
+    "matching": true,
+    "tokens": 56,
+    "ids_sha256": "66f6402941cfbf95bebc6329212459478eff3f6bac37eb5069db55b2027c2d60",
+    "scores_sha256": "af4e4fc845efc59627d682709f8e2df1bfb36154b1e8b189b6a487bec5daae31",
+    "layers": 5,
+    "experts": 128,
+    "torch": "2.14.0+cu132",
+    "reference": {
+      "physical_bytes": 48537559040,
+      "baseline_available_min": 42316124160,
+      "baseline_available_max": 42345861120,
+      "baseline_seconds": 15,
+      "reserve_bytes": 12884901888,
+      "admission_extra": 5368709120,
+      "cutoff_extra": 4294967296,
+      "cgroup_limit": 13958643712,
+      "swap_limit": 0,
+      "peak_cgroup": 13154385920,
+      "peak_cgroup_swap": 0,
+      "peak_private": 5672951808,
+      "min_available": 36367671296,
+      "min_memory_margin": 23482769408,
+      "max_poll_gap": 0.05438099999992119,
+      "samples": 1370,
+      "peak_pressure_avg10": [
+        2.86,
+        2.86
+      ],
+      "events": {
+        "low": 0,
+        "high": 349,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "abort": null,
+      "exit_code": 0,
+      "end_available": 42269872128
+    },
+    "tiered": {
+      "physical_bytes": 48537559040,
+      "baseline_available_min": 42289840128,
+      "baseline_available_max": 42330263552,
+      "baseline_seconds": 8,
+      "reserve_bytes": 12884901888,
+      "admission_extra": 5368709120,
+      "cutoff_extra": 4294967296,
+      "cgroup_limit": 13958643712,
+      "swap_limit": 0,
+      "peak_cgroup": 7845408768,
+      "peak_cgroup_swap": 0,
+      "peak_private": 7108976640,
+      "min_available": 35031105536,
+      "min_memory_margin": 22146203648,
+      "max_poll_gap": 0.05106800899920927,
+      "samples": 616,
+      "peak_pressure_avg10": [
+        0.0,
+        0.0
+      ],
+      "events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "abort": null,
+      "exit_code": 0,
+      "end_available": 42184949760
+    }
+  },
+  "invariants": {
+    "profile": "study",
+    "seed": 723094,
+    "temperature": 0,
+    "max_model_len": 16416,
+    "workload_sha256": "4e8b8674716def0770f8bdfbfb995eb6944d90b82b6d04995c068bd9467c5917",
+    "client_sha256": "a304106e6ff17d3c8fc8d502eb12e318be9b9a98efe6f9c4596d59da33b42835",
+    "warmup_excluded": {
+      "warmup": {
+        "input_tokens": 4096,
+        "output_tokens": 6
+      },
+      "warmup_5": {
+        "input_tokens": 2560,
+        "output_tokens": 30
+      }
+    },
+    "quality_metric": "exact six digits after stripping whitespace",
+    "ttft_definition": "seconds to first nonempty SSE text",
+    "checkpoint": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
+    "engine": "0.1.dev2+gf9fbce215.precompiled",
+    "weights": "bf16",
+    "kv_bytes_per_gpu": 536870912,
+    "attention_backend": "TRITON_ATTN",
+    "tensor_parallel": 2,
+    "nccl_p2p_disabled": true,
+    "cpu_offload_gib_per_gpu": 6.1875,
+    "amd_offload_gib_total": 18.0,
+    "amd_layers": 16,
+    "cpu_layers": 11,
+    "nvidia_layers": 21,
+    "kv_block_size": 32,
+    "max_batched_tokens": 2048,
+    "max_seqs": 5,
+    "script_checksums": {
+      "paged_bf16.py": "98de842c99e52c46179c7d8e2d8c76979d748e11d16fbb36cdb553f1ef82abc0",
+      "hipstore.py": "57d72e9d2392aaa5216326a7a536b63eec50a4cb060b63640e4c3188d6a29c2d",
+      "tiered.py": "bf31981889871129a512e8bc2af817811c2d80be325cb80475bd961c8b060198",
+      "service.py": "4c5b668f3cfd7b6403c1a16c6a9e62f22302bc18abe3b4e75a49aa8e73e5b09e",
+      "bench_client.py": "a304106e6ff17d3c8fc8d502eb12e318be9b9a98efe6f9c4596d59da33b42835",
+      "guard.py": "3f43cd00e102b72cade20410f582e7e83718a870fbc48051232719c24ef4c81b",
+      "run_resident.py": "92a9ef9535ffc0074ea6f8e2be367535080b73fb3fc2ad2d633a403cff6bfcd9"
+    }
+  },
+  "cache_geometry": {
+    "page_bytes_per_rank": {
+      "mixed": 937984,
+      "int8": 811008,
+      "fp8": 811008
+    },
+    "common_budget_for_unchanged_blocks_per_rank_inclusive": [
+      536526848,
+      536887295
+    ],
+    "common_page_multiple": 185720832
+  },
+  "checks": {
+    "total_ram_samples": 97499,
+    "identical_sampled_peak_vram": true,
+    "matching_offloaded_partitions_per_policy": 54
+  },
+  "auxiliary_incomplete": {
+    "incomplete": true,
+    "excluded_from_primary": true,
+    "policy": "fp8",
+    "source_workload_sha256": "4e8b8674716def0770f8bdfbfb995eb6944d90b82b6d04995c068bd9467c5917",
+    "workload_sha256": "68e00420359a3963537021b7a895672fb51745473676acd822f344dde08c06dd",
+    "min_available": 20337418240,
+    "peak_cgroup_swap": 0,
+    "oom_kills": 0,
+    "cache_bytes_per_rank": 557162496,
+    "saved_performance_requests": 30,
+    "saved_quality_requests": 48,
+    "correct": 30,
+    "before_correct": 30,
+    "decisions_changed": 0,
+    "driver_xids": [
+      175,
+      154
+    ],
+    "thermal_cause_established": false,
+    "captured_temperature": false,
+    "captured_power": false,
+    "reason": "GPU firmware timeout and reset required. Only complete batches retained.",
+    "performance": {
+      "1": {
+        "requests": 3,
+        "output_tokens_s": 1.61773778184086,
+        "pure_decode_steps": 45,
+        "attention_ms_rank0_median": 2.924992023035884,
+        "step_ms_median": 217.66941899841186
+      },
+      "4": {
+        "requests": 12,
+        "output_tokens_s": 1.821306319845839,
+        "pure_decode_steps": 24,
+        "attention_ms_rank0_median": 2.1463520042598248,
+        "step_ms_median": 638.9765684998565
+      },
+      "5": {
+        "requests": 15,
+        "output_tokens_s": 1.8788883002110137,
+        "pure_decode_steps": 18,
+        "attention_ms_rank0_median": 2.484943961724639,
+        "step_ms_median": 703.9254044993868
+      }
+    },
+    "ranks": [
+      {
+        "rank": 0,
+        "mode": "benchmark",
+        "case": "fp8",
+        "layers": 48,
+        "gpu_bf16_expert_layers": 21,
+        "amd_bf16_expert_layers": 16,
+        "cpu_bf16_expert_layers": 11,
+        "kv_per_layer": {
+          "0": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "1": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "2": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "3": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "4": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "5": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "6": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "7": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "8": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "9": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "10": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "11": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "12": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "13": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "14": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "15": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "16": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "17": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "18": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "19": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "20": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "21": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "22": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "23": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "24": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "25": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "26": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "27": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "28": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "29": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "30": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "31": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "32": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "33": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "34": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "35": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "36": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "37": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "38": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "39": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "40": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "41": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "42": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "43": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "44": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "45": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "46": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "47": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ]
+        },
+        "offloaded_checksums": {
+          "0": "826d8253482c799aa8c7a403b3f2420953a451d1680968adc3c5eea6dc9771fb",
+          "1": "e5303455e354e9f05cde498b58f87363ca3b88783e833b98a544d4d2c786e4ab",
+          "2": "4ba62c9612bd904eb94fd1063942589e30126eb011be0fdd22bfa18c458de509",
+          "3": "9db8b476194a9f6552e85bbbb3c2843c15022c8ae1c724ac1368ad1e107006fc",
+          "4": "9dd226826a0c84d479817987b97dc7b3f5af31b963485092937c076a66f16250",
+          "5": "d38810bd1474f826d80e3e2e3520b2e0532af957b3e332b605ec40f0ab628b2d",
+          "6": "7a329dc112544f3d23bc81214dae39163ac98275a562c11ee02236640c023703",
+          "7": "fffc0e2dd4f87487cfee3a4bde93210e18dc19624d75755d5c7a69d31a4e698e",
+          "8": "5f1e40890f4fafcf7a5facab542905ea7920e76495a714a23c8d5c925422d584",
+          "10": "e07f8a13b25a6c194363e5c67d73ad926863d99180e8f1de071fcfce21143316",
+          "11": "d7dd94c602d9d0d34ff48136a94da042186b6cfba20855520b1eb54ad26bdb1c",
+          "9": "e0518f92c217193dfe551e6044059854307abdd0fe73c286ee856b88ffab21f8",
+          "12": "285e23e6f24b348652d813e3db9bfab99a29842e441966b9cd6a0894000271b5",
+          "13": "83d28347779e442163e6f52de380b025a1c5ef97696f5659594ac9ba9c785467",
+          "14": "f184070dffd097b0384dd0b6f1a7b951b2a1837373d14bbfef9185d5337d347d",
+          "15": "911ed91b680e2008b459038cb0fe9f6a75512de7a86ede24721ea269390f8f47",
+          "16": "37baf7803311c849f9ebef7a7d64f4a522cf3304719e95b0349174704bf18071",
+          "17": "ac546a50f942f864334e466ee4cd39de0450f873699cde0d19d5d9741ac33fb2",
+          "18": "b63da5d2f8466b213a368b7cecd3b083eb520a2b1819e4fb7762449380113ea1",
+          "19": "37aa0741381d522f8a3f5e985240ffc33893a1fb6409ae270fc28a0284326ac1",
+          "20": "9d97e7e33c9e186f6c51d44eb3094b5966bd75e19313ef9e55dc00bd13cbb682",
+          "21": "b37a3c686bca7a155fae20fd7dcdaef113ba3805536d2f234e07cbc37598bbec",
+          "22": "4aa638335c8a11ef737a2d21ebd1af413c117824b651e60721c15af71e5e6874",
+          "23": "3e4f81ff829c0f3b93e5b1f2cd74ade5bf72859958e31a0a2d4fa15e5e253638",
+          "24": "cc1fe90d8d13d8f3bc44b41cc8e0139b953878cf584e2cc41c9356baf61b1b49",
+          "25": "ee3804043c0363d4093ef5ec002d5e0be9c76ff2c02e7455734d43ce2bb63302",
+          "26": "22af4b83fc137382683f74dca9a327ddd1a7ad908463f0f6f0b6268d0c109d7b"
+        },
+        "staging_tensors_mib": 576,
+        "amd_roundtrip_layers": 16,
+        "projected_weights_per_layer": 384,
+        "model_dtype": "bfloat16",
+        "experts": 128,
+        "top_k": 8,
+        "moe_backend": "TRITON",
+        "cuda": "NVIDIA RTX PRO 2000 Blackwell",
+        "pinned_staging_per_rank_mib": 96,
+        "executions": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "bytes_amd_cpu": 2292702511104,
+        "bytes_cpu_gpu_local": 1571074080768,
+        "num_blocks": 687,
+        "kv_tensor_bytes": 557162496,
+        "cache_tensors": 1,
+        "unique_storages": 1,
+        "gpu_peak_allocated": 15638438912
+      },
+      {
+        "rank": 1,
+        "mode": "benchmark",
+        "case": "fp8",
+        "layers": 48,
+        "gpu_bf16_expert_layers": 21,
+        "amd_bf16_expert_layers": 16,
+        "cpu_bf16_expert_layers": 11,
+        "kv_per_layer": {
+          "0": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "1": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "2": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "3": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "4": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "5": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "6": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "7": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "8": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "9": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "10": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "11": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "12": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "13": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "14": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "15": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "16": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "17": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "18": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "19": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "20": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "21": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "22": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "23": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "24": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "25": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "26": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "27": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "28": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "29": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "30": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "31": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "32": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "33": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "34": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "35": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "36": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "37": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "38": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "39": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "40": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "41": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "42": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "43": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "44": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "45": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "46": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ],
+          "47": [
+            "fp8_per_token_head",
+            "torch.uint8",
+            "TRITON_ATTN"
+          ]
+        },
+        "offloaded_checksums": {
+          "0": "dc873088ee7fa90489e961f7179270220d4710c797083dbaf58922bf3194bd18",
+          "1": "4d06be663286cd161a054f1f3073cde59364c678c1897d9c6333311a64210205",
+          "2": "57da49352e1382b30873b96125c5cd07001bf1e797a0265ddb5d2de0ef25679e",
+          "3": "c8535ca62aef1e7960cff287c9a1a202d971320bf0429c7226990a4b3a02c7b2",
+          "4": "4dd7064b6267a168e22392e10f0f6e9b9d00fe175e7f93b1e40cbc01221bf45d",
+          "5": "8b94fe5426b01cf007bb57da76e85139a438de223a19d5c15918f6dba55d3705",
+          "6": "79a975cd723f00fb756237cdf51be16bd09994190ec81a0c00a35ac01499679b",
+          "7": "2fd58560ee3307a63cb0e013b6c14e2d4a6e4460ac84062299af6e551ecfd752",
+          "8": "8475bc0386be9b3ac049f9c88b855393444173deaac85248173a0e9bbe3f5586",
+          "10": "957e34aa26f9ec537ff89cefaa8d895dbc67e86f147ef9e1013dd1350b254bc0",
+          "11": "3bebee7f81494f0418b3ff8d6767f332cafc2e659004b8de8098bc18e444aa3b",
+          "9": "899e83000064d80320c270ce4c4181abd9820525cec2d44cf2ba044b8dd08a61",
+          "12": "d4a12f7463a07779e22208fbd18f777884a9793ee2b7ec954dffe8631671a834",
+          "13": "6e57922827fa4e552c248dd8d52e25e2efc67c8aea748379b7fa1a10d87a368a",
+          "14": "12c2e9da6066a4b1c212582c3d8c56d8b8f0bdb267e360e0ee71c869e07711e5",
+          "15": "5654cd2cb9359f5702913bfcc19944b759c1cb3ba024127441a4d69a710b6ff4",
+          "16": "b346a4554b643440d12a6b390f35876bf99c7104e4975b03f9e583087b4e5ca7",
+          "17": "0fd09edfe8f5b666976695da3ddc17ce157e0edf14ea9f5dab1f0981fc2543c4",
+          "18": "42ff03ed4fe996ea502d5581735915f412903fb5bc9105c6a230c48305a4c543",
+          "19": "1c5b82d025bf9c5467336b11961720c9a22da7e591280be726d6c7ed1b83ecf7",
+          "20": "41737570f988de05669f0ef5a3d4729fc6ff0f97cabf6bf4a6fa68b2982de706",
+          "21": "da4c23a1f164c224b8deb41ff7277c85bc016d22017167ea8f4cfd321b876c79",
+          "22": "69a5ed03ff6b8a08968593af2b362615adf24d70afedd2e9b17a148f7e46a954",
+          "23": "dfe33f5766bc674e36c5f1baf69424b592272d22f8139a1ca4315c88048940ab",
+          "24": "3f19cc7e8fdaa32be4ee1ca5e8ac81bf9ba0a2aea06bf3dcd81a94df1b4cd33e",
+          "25": "8578a1876d0a86c493c99dd29b5cf60d7098eef1af0262b960d85ab9e52ac8b8",
+          "26": "e7f3f282bde8ee2e0509f52eb30a5c97bf9b1a16d2e47234eedb2200ec727379"
+        },
+        "staging_tensors_mib": 576,
+        "amd_roundtrip_layers": 16,
+        "projected_weights_per_layer": 384,
+        "model_dtype": "bfloat16",
+        "experts": 128,
+        "top_k": 8,
+        "moe_backend": "TRITON",
+        "cuda": "NVIDIA RTX PRO 2000 Blackwell",
+        "pinned_staging_per_rank_mib": 96,
+        "executions": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "bytes_amd_cpu": 2292702511104,
+        "bytes_cpu_gpu_local": 1571074080768,
+        "num_blocks": 687,
+        "kv_tensor_bytes": 557162496,
+        "cache_tensors": 1,
+        "unique_storages": 1,
+        "gpu_peak_allocated": 15638438912
+      }
+    ]
+  },
+  "study": 16,
+  "hardware": {
+    "compute": "2 x NVIDIA RTX PRO 2000 Blackwell 16 GB",
+    "extra_storage": "AMD Radeon RX 7900 XT",
+    "cpu": "AMD Ryzen 9 9900X",
+    "driver": "595.112.07"
+  },
+  "method": {
+    "vllm_commit": "f9fbce215ef9621ac041f4add064233867c9a845",
+    "prefix_cache": false,
+    "eager": true,
+    "max_generation_free": 12,
+    "forced_perf_tokens": 16,
+    "engine_seed": 20261220,
+    "order": [
+      "mixed",
+      "int8",
+      "fp8"
+    ],
+    "mixed_bf16_zero_based": [
+      3,
+      9,
+      15,
+      21,
+      27,
+      33,
+      39,
+      45
+    ],
+    "measurements_per_policy": 120,
+    "warmup_requests_per_policy": 6,
+    "primary_only": true
+  }
+}

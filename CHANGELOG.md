@@ -1,5 +1,13 @@
 # Release history
 
+## Study 16 · 20 December 2026
+
+[Mixed and uniform KV caches at a fixed memory budget](GUIDE-16.md) · [White PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget.pdf) · [Black PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget-black.pdf)
+
+The same BF16 Qwen3 model ran with three cache policies and 512 MiB of KV storage per GPU. The study reports 360 measured requests, 2,027,520 input tokens and 18 excluded warm-up requests. The separate interrupted FP8 control has 78 saved requests and contributes no primary observations. [Numerical results](studies/16-results.json) · [Evidence](studies/16-evidence.zip) · [White and black figures](FIGURES.md)
+
+The published results include a standalone verifier and the source for both PDF editions. This addition leaves the existing numbered releases and their data unchanged.
+
 ## PDF editions · 20 December 2026
 
 All 13 papers and three notes are available with white and black backgrounds. The revised layout uses embedded fonts and vector graphics. The diagrams summarize the original measurements. Study numbers, data, scores and conclusions are unchanged. The companion charts follow the same two themes. The original source commits remain available under their existing Git tags.

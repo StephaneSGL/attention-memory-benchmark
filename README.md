@@ -1,8 +1,10 @@
 # One Key per Pair
 
+**Study 16** · [White PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget.pdf) · [Black PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget-black.pdf) · [Methods](GUIDE-16.md) · [Figures](FIGURES.md)
+
 **Study 15** · [White PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing.pdf) · [Black PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing-black.pdf) · [Figures](FIGURES.md)
 
-[All 18 papers and reports in white and black](PAPERS.md) · Mobile index · [White](reading-list/index.pdf) · [Black](reading-list/index-black.pdf)
+[All 19 papers and reports in white and black](PAPERS.md) · Mobile index · [White](reading-list/index.pdf) · [Black](reading-list/index-black.pdf)
 
 **Can a language model remember a long document with less GPU memory and still answer questions about it?**
 
@@ -40,12 +42,24 @@ Each passage or file counts equally. We used 640 of the short questions again in
 
 Speed depends on the engine and workload. In Study 12 ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/12-concurrent-serving.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/12-concurrent-serving-black.pdf)), the router-guided cache let vLLM decode eight 32K requests at once, compared with five for BF16. At eight requests, throughput including prompt processing fell **17.9%**. Study 11 ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/10-11-accuracy-and-speed.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/10-11-accuracy-and-speed-black.pdf)) used a custom reader. Its optimized path gained 9.00% at 32K against plain BF16 and trailed BF16 by 0.30% when both paths used the same projection graphs. Study 15 measured answer quality and cache capacity.
 
+In [Study 16](GUIDE-16.md) ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget-black.pdf)), the same Qwen3 model ran on two RTX PRO 2000 GPUs with **512 MiB of KV cache per GPU**. A fixed mix of eight BF16 and forty INT8 layers sustained four concurrent decodes. Uniform INT8 and FP8 sustained five. With five clients, FP8 delivered 6.67% more output tokens per second than the mixture. The 60 paired synthetic cases did not establish a quality winner. This run used expert offloading and a fixed layer list.
+
+[Results](studies/16-results.json) · [Numerical evidence](studies/16-evidence.zip) · [Offline verification](verify_16.py)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/study-16-black.png">
+  <img src="assets/study-16.png" alt="Five requests need 645 blocks. The fixed mixture supplies 572 blocks and each uniform cache supplies 661.">
+</picture>
+
+[Figure on white](assets/study-16.png) · [Figure on black](assets/study-16-black.png)
+
 ## Explore the experiments
 
 Download the HTML comparisons and open them locally. Each file works offline.
 
 | Study | Main question | Paper or comparison |
 |---|---|---|
+| 16 | Can the same cache budget admit a fifth request? | Paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget-black.pdf)) · [Results](studies/16-results.json) · [Verifier](verify_16.py) |
 | 15 | How close are the scores, and can the model write a grounded answer? | Paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing-black.pdf)) · [Writing](studies/15/writing.html) |
 | 14 | Does the result extend to QuALITY and LongBench v2? | Paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/14-real-documents.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/14-real-documents-black.pdf)) · [Paired grades](studies/12-14/14-compare.html) |
 | 13 | How well does the model use records at 8K and 32K? | Paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/13-long-context-quality.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/13-long-context-quality-black.pdf)) · [Paired grades](studies/12-14/13-compare.html) |
@@ -75,6 +89,8 @@ The first eight studies include 24,413 graded generations. Later studies also re
 [Research code](methods/) · [Five-layer results](GUIDE-4.md) · [Mixed precision](GUIDE-5-6.md) · [Independent tests and 128K](GUIDE-7-8.md) · [Model revisions](annexes/models.json)
 
 ## Citation and reuse
+
+For the new comparison, cite Stephane LEOPOLD (2026), *One Key per Pair, Study 16. Mixed and Uniform KV Caches at a Fixed Memory Budget*, 20 December 2026. [White edition](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget.pdf) · [Black edition](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget-black.pdf)
 
 **Stephane LEOPOLD (2026). _One Key per Pair: Attention Memory Benchmark_. Version 1.3.0.** [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
 

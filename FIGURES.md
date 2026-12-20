@@ -11,3 +11,5 @@ Each pair uses the same observations and axes. Choose the background that suits 
 | Changes in expert selection on independent questions | [White](assets/routing-effect.png) | [Black](assets/routing-effect-black.png) |
 | Cache savings during 4,096 updates | [White](assets/long-storage.png) | [Black](assets/long-storage-black.png) |
 | Reading accuracy and cache size | [White](assets/study-15.png) | [Black](assets/study-15-black.png) |
+| Study 16 · Cache capacity and throughput with five clients | [White](assets/study-16.png) | [Black](assets/study-16-black.png) |
+| Study 16 · First visible text by response order | [White](assets/study-16-latency.png) | [Black](assets/study-16-latency-black.png) |

@@ -1,5 +1,7 @@
 # Research papers
 
+Mobile index · [White](reading-list/index.pdf) · [Black](reading-list/index-black.pdf)
+
 Choose a background for each PDF. Both editions have the same text and page numbers. The fonts are embedded. If the colors look reversed, turn off automatic color inversion in your PDF reader.
 
 ## One Key per Pair

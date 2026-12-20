@@ -2,7 +2,7 @@
 
 **Study 15** · [White PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing.pdf) · [Black PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing-black.pdf) · [Figures](FIGURES.md)
 
-[All 18 papers and reports in white and black](PAPERS.md)
+[All 18 papers and reports in white and black](PAPERS.md) · Mobile index · [White](reading-list/index.pdf) · [Black](reading-list/index-black.pdf)
 
 **Can a language model remember a long document with less GPU memory and still answer questions about it?**
 

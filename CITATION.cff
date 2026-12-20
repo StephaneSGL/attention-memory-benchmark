@@ -5,8 +5,8 @@ title: "One Key per Pair: Attention Memory Benchmark"
 authors:
   - family-names: LEOPOLD
     given-names: Stephane
-version: "1.3.0"
-date-released: "2026-12-19"
+version: "1.4.0"
+date-released: "2026-12-20"
 license: CC-BY-4.0
 url: "https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark"
 keywords:

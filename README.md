@@ -92,7 +92,7 @@ The first eight studies include 24,413 graded generations. Later studies also re
 
 For the new comparison, cite Stephane LEOPOLD (2026), *One Key per Pair, Study 16. Mixed and Uniform KV Caches at a Fixed Memory Budget*, 20 December 2026. [White edition](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget.pdf) · [Black edition](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/16-equal-budget-black.pdf)
 
-**Stephane LEOPOLD (2026). _One Key per Pair: Attention Memory Benchmark_. Version 1.3.0.** [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
+**Stephane LEOPOLD (2026). _One Key per Pair: Attention Memory Benchmark_. Version 1.4.0.** [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
 
 The papers, figures and protected dataset content are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Stephane LEOPOLD when sharing covered material and indicate changes. The [software terms](LICENSE) require citation when publishing results produced with the supplied research software.
 

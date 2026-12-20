@@ -1,4 +1,4 @@
-"""Rebuild both five-page reading lists with the paper's Typst environment.
+"""Rebuild both mobile reading lists with the paper's Typst environment.
 
 Run python3 reading-list/build.py at the root of the collection after updating
 index.json. Each row has a title, a short category and two public links.

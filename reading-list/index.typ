@@ -6,9 +6,11 @@
 #let papers = json("index.json")
 #let edition(url, name, dark) = link(url, block(width:66pt, height:30pt,stroke: 0.75pt + ink,fill: if dark {black} else {white}, radius:2pt,
  align(center+horizon,text(font:sans,size:10.8pt,weight:"bold",fill:if dark {white} else {black},name))))
-// Six titles per page. The first seven figures form the attention study series.
-#let pages = papers.filter(it => it.white.ends-with(".pdf")).chunks(6)
-#let figures = papers.filter(it => it.white.ends-with(".png")).chunks(7)
+// Keep the studies together on two pages, then the notes and other papers.
+// Balance the figure pages to avoid a last page with only one entry.
+#let pages = papers.filter(it => it.white.ends-with(".pdf")).chunks(7)
+#let charts = papers.filter(it => it.white.ends-with(".png"))
+#let figures = charts.chunks(calc.ceil(charts.len() / calc.ceil(charts.len() / 7)))
 #let groups = pages + figures
 #for (page, group) in groups.enumerate() {
  if page > 0 {pagebreak()}

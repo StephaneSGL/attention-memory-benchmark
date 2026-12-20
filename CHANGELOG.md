@@ -1,5 +1,9 @@
 # Release history
 
+## PDF editions · 20 December 2026
+
+All 13 papers and three notes are available with white and black backgrounds. The revised layout uses embedded fonts and vector graphics. The diagrams summarize the original measurements. Study numbers, data, scores and conclusions are unchanged. The versioned release archives retain the original PDFs.
+
 ## 1.3.0 · 19 December 2026
 
 Seven new studies cover answer choice, serving, reading and writing. The release adds six papers, three research notes, three offline comparisons and 15 tables. Earlier tables and PDF files remain unchanged. The software attribution terms now explicitly cover the new verification scripts and HTML viewer code.

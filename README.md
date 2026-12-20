@@ -1,10 +1,12 @@
 # One Key per Pair
 
+[All 18 papers and reports in white and black](PAPERS.md)
+
 **Can a language model remember a long document with less GPU memory and still answer questions about it?**
 
 On Qwen3-30B-A3B-Instruct-2507, we reduced the memory used to store each token in the attention cache by **40.36%**. The model kept its original weights. On 4,883 short reading questions, accuracy stayed within **one percentage point** of the original. For longer documents, the answer depends on what you ask the model to do.
 
-[Read the latest paper](papers/15-reading-and-writing.pdf) · [Compare 48 writing samples](studies/15/writing.html) · [Reproduce the results](GUIDE.md) · [GitHub](https://github.com/StephaneSGL/attention-memory-benchmark) · [Hugging Face](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark)
+Latest paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing-black.pdf)) · [Compare 48 writing samples](studies/15/writing.html) · [Reproduce the results](GUIDE.md) · [GitHub](https://github.com/StephaneSGL/attention-memory-benchmark) · [Hugging Face](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark)
 
 ![KV cache storage fell from 98,304 to 58,624 bytes per token. Only the short reading interval fits entirely inside the one-point margin.](assets/study-15.png)
 
@@ -21,7 +23,7 @@ In our latest vLLM test, **Fixed** stored keys and values in INT8 on 40 layers. 
 | 1,389 short passages | 92.50% | 92.34% | -0.16 | [-0.57, +0.23] | Within ±1 point |
 | 160 assembled files over 32K tokens | 85.16% | 85.16% | 0.00 | [-3.005, +3.005] | Within ±5 points |
 
-Each passage or file counts equally. We used 640 of the short questions again in files of 33,260 to 41,667 tokens. Both configurations answered 545 correctly. Fixed gained seven answers and lost seven. With 160 files, the uncertainty is too wide to establish the one-point claim. The earlier test on [natural documents](papers/14-real-documents.pdf) remains a separate comparison.
+Each passage or file counts equally. We used 640 of the short questions again in files of 33,260 to 41,667 tokens. Both configurations answered 545 correctly. Fixed gained seven answers and lost seven. With 160 files, the uncertainty is too wide to establish the one-point claim. The earlier test on natural documents ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/14-real-documents.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/14-real-documents-black.pdf)) remains a separate comparison.
 
 **Writing revealed a different problem.** Both configurations finished all 48 original writing tasks. In short reply 20, Fixed invented opening hours and a supervision rule. Two blinded AI readers flagged material factual problems in 7 of 24 short BF16 replies and 11 of 24 Fixed replies. This small sample cannot establish a change in writing quality. In a separate test on 12 long documents, each configuration met the combined requirements for choice, supporting excerpts, layout and length on just one document.
 
@@ -29,7 +31,7 @@ Each passage or file counts equally. We used 640 of the short questions again in
 
 ## Does it run faster?
 
-Speed depends on the engine and workload. In [Study 12](papers/12-concurrent-serving.pdf), the router-guided cache let vLLM decode eight 32K requests at once, compared with five for BF16. At eight requests, throughput including prompt processing fell **17.9%**. [Study 11](papers/10-11-accuracy-and-speed.pdf) used a custom reader. Its optimized path gained 9.00% at 32K against plain BF16 and trailed BF16 by 0.30% when both paths used the same projection graphs. Study 15 measured answer quality and cache capacity.
+Speed depends on the engine and workload. In Study 12 ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/12-concurrent-serving.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/12-concurrent-serving-black.pdf)), the router-guided cache let vLLM decode eight 32K requests at once, compared with five for BF16. At eight requests, throughput including prompt processing fell **17.9%**. Study 11 ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/10-11-accuracy-and-speed.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/10-11-accuracy-and-speed-black.pdf)) used a custom reader. Its optimized path gained 9.00% at 32K against plain BF16 and trailed BF16 by 0.30% when both paths used the same projection graphs. Study 15 measured answer quality and cache capacity.
 
 ## Explore the experiments
 
@@ -37,14 +39,14 @@ Download the HTML comparisons and open them locally. Each file works offline.
 
 | Study | Main question | Paper or comparison |
 |---|---|---|
-| 15 | How close are the scores, and can the model write a grounded answer? | [Paper](papers/15-reading-and-writing.pdf) · [Writing](studies/15/writing.html) |
-| 14 | Does the result extend to QuALITY and LongBench v2? | [Paper](papers/14-real-documents.pdf) · [Paired grades](studies/12-14/14-compare.html) |
-| 13 | How well does the model use records at 8K and 32K? | [Paper](papers/13-long-context-quality.pdf) · [Paired grades](studies/12-14/13-compare.html) |
-| 12 | How many requests can one GPU serve together? | [Server measurements](papers/12-concurrent-serving.pdf) |
-| 10 and 11 | How close are five policies on 34,982 questions, and how much do projection graphs matter? | [Accuracy and speed](papers/10-11-accuracy-and-speed.pdf) |
-| 9 | Does expert routing improve MMLU-Pro or MMLU scores? | [Answer choice](papers/09-choice-quality.pdf) |
+| 15 | How close are the scores, and can the model write a grounded answer? | Paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing-black.pdf)) · [Writing](studies/15/writing.html) |
+| 14 | Does the result extend to QuALITY and LongBench v2? | Paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/14-real-documents.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/14-real-documents-black.pdf)) · [Paired grades](studies/12-14/14-compare.html) |
+| 13 | How well does the model use records at 8K and 32K? | Paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/13-long-context-quality.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/13-long-context-quality-black.pdf)) · [Paired grades](studies/12-14/13-compare.html) |
+| 12 | How many requests can one GPU serve together? | Server measurements ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/12-concurrent-serving.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/12-concurrent-serving-black.pdf)) |
+| 10 and 11 | How close are five policies on 34,982 questions, and how much do projection graphs matter? | Accuracy and speed ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/10-11-accuracy-and-speed.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/10-11-accuracy-and-speed-black.pdf)) |
+| 9 | Does expert routing improve MMLU-Pro or MMLU scores? | Answer choice ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/09-choice-quality.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/09-choice-quality-black.pdf)) |
 
-Better preservation of expert choices did not establish an improvement in answer quality. Three research notes examine [the routing criterion](papers/note-10-router-calibration.pdf), [the scoring format](papers/note-07-response-format.pdf) and [the cost of decoding](papers/note-06-09-accuracy-speed-audit.pdf).
+Better preservation of expert choices did not establish an improvement in answer quality. Three research notes examine the routing criterion ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/note-10-router-calibration.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/note-10-router-calibration-black.pdf)), the scoring format ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/note-07-response-format.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/note-07-response-format-black.pdf)) and the cost of decoding ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/note-06-09-accuracy-speed-audit.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/note-06-09-accuracy-speed-audit-black.pdf)).
 
 [Choice and timing data](GUIDE-9-11.md) · [Serving and long-context data](GUIDE-12-14.md) · [Reading and writing data](GUIDE-15.md) · [Release history](CHANGELOG.md)
 
@@ -52,14 +54,14 @@ Better preservation of expert choices did not establish an improvement in answer
 
 | Study | Finding | Evidence |
 |---|---|---|
-| 1. Affine summary | At 363 tokens on Qwen4, R040 used 28.9% fewer bytes but took 5.1 times as long to read. | [Mathematics](papers/01-mathematics.pdf) |
-| 2. Individual layers | We tested each of 232 attention layers in four models. | [Model experiments](papers/02-benchmarks.pdf) |
+| 1. Affine summary | At 363 tokens on Qwen4, R040 used 28.9% fewer bytes but took 5.1 times as long to read. | Mathematics ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/01-mathematics.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/01-mathematics-black.pdf)) |
+| 2. Individual layers | We tested each of 232 attention layers in four models. | Model experiments ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/02-benchmarks.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/02-benchmarks-black.pdf)) |
 | 3. One key per pair | Across four models, R059 scored 135/256 against 138/256 for native attention. | [Earlier scores](data/scores.csv) |
-| 4. Packing five layers | The same total score of 138/256 hid three gains and three losses. | [Physical storage](papers/03-physical-kv-cache.pdf) |
-| 5. Packing every layer | At 32,736 tokens, the four models went from 20/32 correct to 5/32. | [All-layer tests](papers/04-all-layer-kv-cache.pdf) |
-| 6. Mixed precision | Qwen3 retained 48/80 correct. At 32,736 tokens, Guided saved 40.98% after 31 steps and overall throughput fell 3.06%. | [Calibration](papers/05-moe-cache.pdf) |
-| 7. Independent evaluation | Six policies answered 2,491 questions each, with expert choices recorded on matched inputs. | [Independent tests](papers/06-independent-tests.pdf) |
-| 8. Long context | We followed cache storage and speed for 4,096 updates after a 131,072-token prompt. | [Long context](papers/07-long-context.pdf) |
+| 4. Packing five layers | The same total score of 138/256 hid three gains and three losses. | Physical storage ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/03-physical-kv-cache.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/03-physical-kv-cache-black.pdf)) |
+| 5. Packing every layer | At 32,736 tokens, the four models went from 20/32 correct to 5/32. | All-layer tests ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/04-all-layer-kv-cache.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/04-all-layer-kv-cache-black.pdf)) |
+| 6. Mixed precision | Qwen3 retained 48/80 correct. At 32,736 tokens, Guided saved 40.98% after 31 steps and overall throughput fell 3.06%. | Calibration ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/05-moe-cache.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/05-moe-cache-black.pdf)) |
+| 7. Independent evaluation | Six policies answered 2,491 questions each, with expert choices recorded on matched inputs. | Independent tests ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/06-independent-tests.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/06-independent-tests-black.pdf)) |
+| 8. Long context | We followed cache storage and speed for 4,096 updates after a 131,072-token prompt. | Long context ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/07-long-context.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/07-long-context-black.pdf)) |
 
 The first eight studies include 24,413 graded generations. Later studies also report direct answer choices, repeated timing trials and multiple questions per document. The [release history](CHANGELOG.md) lists these units separately.
 

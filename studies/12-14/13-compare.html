@@ -5,33 +5,37 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline'">
 <title>Long-context answer comparison | Study 13</title>
 <style>
+:root{color-scheme:light;--paper:#fff;--ink:#111;--soft:#41464d;--rule:#717881;--line:#c8cbd0;--accent:#234d8e;--gain:#00664e;--loss:#9d3438;--panel:#f4f6f9;--aqua:#e3f3ec;--peach:#fcebea;--serif:"Nimbus Roman","Times New Roman",Times,serif;--sans:"Liberation Sans",Arial,sans-serif}
+@media screen and (prefers-color-scheme:dark){
+ :root{color-scheme:dark;--paper:#000;--ink:#ececec;--soft:#c0c3ca;--rule:#8a929b;--line:#484e57;--accent:#98bcfc;--gain:#8ad8bf;--loss:#ffa7a3;--panel:#17191c;--aqua:#102c25;--peach:#32191b}
+}
+html{background:var(--paper);accent-color:var(--accent)}
+::selection{background:var(--accent);color:var(--paper)}
 *{box-sizing:border-box}
-:root{--ink:#16364c;--muted:#496171;--line:#cbd8db;--teal:#086760;--loss:#973b21;--aqua:#e7f5ef;--peach:#fff0e7;--fog:#f3f6f7}
-body{margin:0;color:var(--ink);background:#fcfdfc;font:16px/1.48 Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.48 var(--serif);font-variant-numeric:tabular-nums}
 main{width:min(1220px,93%);margin:24px auto}
 header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-header,footer{font-size:.80rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 0;color:var(--muted)}
-header{border-bottom:2px solid var(--teal)}
-header b,.good,.pos{color:var(--teal)}.bad,.neg{color:var(--loss)}
-h1{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.16;letter-spacing:-.03em;margin:28px 0 7px}
-h2{font-size:1.19rem;line-height:1.24;margin:14px 0 8px}p{margin:6px 0 14px}
-.lead{max-width:85ch;font-size:1.03rem;color:var(--muted)}
-.inputs{display:grid;grid-template-columns:1.65fr 1fr 1.15fr 1.3fr;gap:16px;margin:26px 0 20px}
-label,small{font-size:.81rem;font-weight:bold;color:var(--muted)}
-select,button{background:white;color:var(--ink);font:inherit;border:1px solid #9aafb5;border-radius:4px;padding:8px;cursor:pointer}
+header,footer{font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 0;color:var(--soft)}
+header b{color:var(--ink)}.good,.pos{color:var(--gain)}.bad,.neg{color:var(--loss)}
+h1{text-align:center;font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.16;font-variant:small-caps;letter-spacing:.044em;text-wrap:balance;margin:0 0 16px;padding:14px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink)}
+h2{font-variant:small-caps;letter-spacing:.035em;font-size:1.19rem;line-height:1.24;margin:14px 0 8px}p{margin:6px 0 14px}
+.lead{max-width:75ch;font-size:1.03rem;color:var(--soft)}
+.inputs label{min-width:0}.inputs{display:grid;grid-template-columns:1.65fr 1fr 1.15fr 1.3fr;gap:16px;margin:26px 0 20px}
+label,small{font-size:.81rem;font-weight:bold;color:var(--soft)}
+select,button{background:var(--paper);color:var(--ink);font:inherit;border:1px solid var(--rule);border-radius:4px;padding:8px;cursor:pointer}
 select{display:block;width:100%;margin-top:5px;font-weight:400;font-size:1rem}
-button:hover,select:hover{border-color:var(--teal);background:#f0f8f6}
-:focus-visible{outline:3px solid #076db0;outline-offset:3px}
-button:disabled{color:#697a84;background:var(--fog);cursor:default}
-.tally{background:var(--fog);border-block:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 34px;padding:15px 16px}
+button:hover,select:hover{border-color:var(--gain);background:var(--panel)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+button:disabled{color:var(--soft);background:var(--panel);cursor:default}
+.tally{background:var(--panel);border-block:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 34px;padding:15px 16px}
 .tally span{display:inline-flex;gap:8px;align-items:baseline;font-size:.95rem}
 .tally strong{font-size:1.45rem}
-#scope{font-size:.89rem;color:var(--muted);margin:9px 0 18px}
+#scope{font-size:.89rem;color:var(--soft);margin:9px 0 18px}
 .layout{display:grid;grid-template-columns:minmax(285px,30%) 1fr;gap:26px;border-top:1px solid var(--line)}
 nav{border-right:1px solid var(--line);padding-right:16px}
-#list{max-height:590px;overflow-y:auto;scrollbar-color:#9bb2b4 var(--fog)}
+#list{max-height:590px;overflow-y:auto;scrollbar-color:var(--rule) var(--panel)}
 #list button{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;width:100%;padding:10px 10px 10px 12px;border:0;border-left:3px solid transparent;border-radius:0;border-bottom:1px solid var(--line);font-size:.89rem}
-#list button[aria-current=true]{border-left-color:var(--teal);background:var(--aqua);font-weight:bold}
+#list button[aria-current=true]{border-left-color:var(--gain);background:var(--aqua);font-weight:bold}
 #list button:focus-visible{outline-offset:-3px}
 #list span+span{font-size:.8rem}
 #list span:first-child{flex-grow:1}
@@ -39,23 +43,27 @@ nav{border-right:1px solid var(--line);padding-right:16px}
 article{min-width:0;padding:16px 0 8px}
 article p{overflow-wrap:anywhere}
 #key,#leftText,#rightText{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.52;font-size:1rem;margin-top:8px}
-#prev,#next{font-size:.86rem;padding:7px 12px;min-height:36px}
+#prev,#next{font-size:.86rem;padding:7px 12px;min-height:44px}
 #question{font-size:1.06rem;margin:16px 0}
-#key{padding:10px 14px;border-left:3px solid var(--teal);background:var(--fog)}
+#key{padding:10px 14px;border-left:3px solid var(--gain);background:var(--panel)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:19px;margin:19px 0 12px}
 .pair section{min-width:0;border-top:2px solid var(--line);padding-top:10px}
 .pair b{font-size:.98rem}
 .flag{padding:3px 7px;font-size:.78rem;font-weight:bold;white-space:nowrap}
 .good{background:var(--aqua)}.bad{background:var(--peach)}
 details{padding:14px 0;border-top:1px solid var(--line);font-size:.96rem}
-summary{cursor:pointer;color:var(--teal);font-weight:bold}
+summary{cursor:pointer;color:var(--gain);font-weight:bold}
 #records{padding-left:22px}
 #records li{padding:9px 0;white-space:pre-wrap}
-#notes{margin-top:16px;max-width:100ch;color:var(--muted)}
+#notes{margin-top:16px;max-width:100ch;color:var(--soft)}
 footer{border-top:1px solid var(--line);text-transform:none;letter-spacing:0;margin:20px 0}
 [hidden]{display:none!important}
-@media(max-width:850px){.inputs{grid-template-columns:1fr 1fr;gap:11px}.layout{display:flex;flex-direction:column;gap:0}nav{border-right:0;border-bottom:1px solid var(--line);padding:0 0 12px}#list{max-height:146px}.pair{gap:12px}header{font-size:.73rem}}
-@media(max-width:560px){.pair{grid-template-columns:1fr}.tally{gap:7px 20px}.inputs{grid-template-columns:1fr 1fr}.inputs label:first-child,.inputs label:last-child{grid-column:span 2}main{margin:11px auto}h1{margin-top:18px}#meta{font-size:.76rem}.tally strong{font-size:1.20rem}nav h2{margin-top:12px}select{font-size:.95rem}}
+@media(max-width:850px){.inputs{grid-template-columns:1fr 1fr;gap:11px}.layout{display:flex;flex-direction:column;gap:0}nav{border-right:0;border-bottom:1px solid var(--line);padding:0 0 12px}#list{max-height:146px}.pair{gap:12px}header{font-size:.81rem;gap:4px}}
+@media(max-width:560px){.pair{grid-template-columns:1fr}.tally{gap:7px 20px}.inputs{grid-template-columns:1fr 1fr}.inputs label:first-child,.inputs label:last-child{grid-column:span 2}main{margin:11px auto}#meta{font-size:.76rem}.tally strong{font-size:1.20rem}nav h2{margin-top:12px}}
+label,select,input,button,small{font-family:var(--sans)}
+select,button,input[type=search]{min-height:44px;min-width:0}
+select,button{color:var(--ink)}
+summary{padding-block:7px}
 </style>
 <main>
 <header><b>One Key per Pair &nbsp; / &nbsp; Study 13</b><span>Qwen3-30B-A3B-Instruct-2507</span></header>

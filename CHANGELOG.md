@@ -2,7 +2,7 @@
 
 ## PDF editions · 20 December 2026
 
-All 13 papers and three notes are available with white and black backgrounds. The revised layout uses embedded fonts and vector graphics. The diagrams summarize the original measurements. Study numbers, data, scores and conclusions are unchanged. The versioned release archives retain the original PDFs.
+All 13 papers and three notes are available with white and black backgrounds. The revised layout uses embedded fonts and vector graphics. The diagrams summarize the original measurements. Study numbers, data, scores and conclusions are unchanged. The companion charts follow the same two themes. The original source commits remain available under their existing Git tags.
 
 ## 1.3.0 · 19 December 2026
 
@@ -10,21 +10,21 @@ Seven new studies cover answer choice, serving, reading and writing. The release
 
 | Study | Unit of analysis | Main evidence |
 |---|---|---|
-| 9 | 26,074 MMLU-Pro and MMLU items, three policies | [Choice accuracy](papers/09-choice-quality.pdf) |
+| 9 | 26,074 MMLU-Pro and MMLU items, three policies | Choice accuracy ([white](papers/09-choice-quality.pdf) · [black](papers/09-choice-quality-black.pdf)) |
 | 10 | 34,982 direct-choice items, five policies | [Choice data](studies/09-11/choices-10.csv) |
-| 11 | 96 timing observations at 8K and 32K | [Matched timings](papers/10-11-accuracy-and-speed.pdf) |
-| 12 | Seven load settings and two cache policies | [Server capacity](papers/12-concurrent-serving.pdf) |
-| 13 | 384 synthetic questions under five policies | [Controlled long contexts](papers/13-long-context-quality.pdf) |
-| 14 | 2,266 questions on 294 natural documents | [Public documents](papers/14-real-documents.pdf) |
-| 15 | 5,091 paired requests and a separate 12-pair supplement | [Reading and writing](papers/15-reading-and-writing.pdf) |
+| 11 | 96 timing observations at 8K and 32K | Matched timings ([white](papers/10-11-accuracy-and-speed.pdf) · [black](papers/10-11-accuracy-and-speed-black.pdf)) |
+| 12 | Seven load settings and two cache policies | Server capacity ([white](papers/12-concurrent-serving.pdf) · [black](papers/12-concurrent-serving-black.pdf)) |
+| 13 | 384 synthetic questions under five policies | Controlled long contexts ([white](papers/13-long-context-quality.pdf) · [black](papers/13-long-context-quality-black.pdf)) |
+| 14 | 2,266 questions on 294 natural documents | Public documents ([white](papers/14-real-documents.pdf) · [black](papers/14-real-documents-black.pdf)) |
+| 15 | 5,091 paired requests and a separate 12-pair supplement | Reading and writing ([white](papers/15-reading-and-writing.pdf) · [black](papers/15-reading-and-writing-black.pdf)) |
 
 Studies 9 and 10 score choices directly. The Study 15 supplement reuses documents from Study 14. The 640 items in the assembled files are a subset of the 4,883 short questions. Summing these counts would overstate independent evidence.
 
-The notes revisit [answer format](papers/note-07-response-format.pdf), [expert routing](papers/note-10-router-calibration.pdf) and [accuracy margins and decoding](papers/note-06-09-accuracy-speed-audit.pdf). The [GitHub v1.2.0 release](https://github.com/StephaneSGL/attention-memory-benchmark/releases/tag/v1.2.0) and [Hugging Face v1.2.0 revision](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark/tree/f571b13685d78448c724138298acadf9df60c34d) remain available.
+The notes revisit answer format ([white](papers/note-07-response-format.pdf) · [black](papers/note-07-response-format-black.pdf)), expert routing ([white](papers/note-10-router-calibration.pdf) · [black](papers/note-10-router-calibration-black.pdf)) and accuracy margins and decoding ([white](papers/note-06-09-accuracy-speed-audit.pdf) · [black](papers/note-06-09-accuracy-speed-audit-black.pdf)). The [GitHub v1.2.0 release](https://github.com/StephaneSGL/attention-memory-benchmark/releases/tag/v1.2.0) and [Hugging Face v1.2.0 revision](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark/tree/f571b13685d78448c724138298acadf9df60c34d) remain available.
 
 ## 1.2.0 · 19 December 2026
 
-[Volume IV](papers/04-all-layer-kv-cache.pdf) extends pair selection to every attention layer on four models. [Volume V](papers/05-moe-cache.pdf) compares two ways to store a lower-precision cache on Qwen3-30B-A3B. [Volume VI](papers/06-independent-tests.pdf) adds two complete external test splits and three random controls. [Volume VII](papers/07-long-context.pdf) measures the growing cache after 131,072 input tokens.
+Volume IV ([white](papers/04-all-layer-kv-cache.pdf) · [black](papers/04-all-layer-kv-cache-black.pdf)) extends pair selection to every attention layer on four models. Volume V ([white](papers/05-moe-cache.pdf) · [black](papers/05-moe-cache-black.pdf)) compares two ways to store a lower-precision cache on Qwen3-30B-A3B. Volume VI ([white](papers/06-independent-tests.pdf) · [black](papers/06-independent-tests-black.pdf)) adds two complete external test splits and three random controls. Volume VII ([white](papers/07-long-context.pdf) · [black](papers/07-long-context-black.pdf)) measures the growing cache after 131,072 input tokens.
 
 | Study | Scored generations | Measured work |
 |---|---:|---|
@@ -41,7 +41,7 @@ The [previous release](https://huggingface.co/datasets/StephaneGSL/attention-mem
 
 ## 1.1.0 · 19 December 2026
 
-[Volume III](papers/03-physical-kv-cache.pdf) adds a fourth GPU campaign. It tests whether physically discarding zero-weight KV entries reduces storage, peak allocation and inference time. The five-layer packed reader retained the aggregate native score of 138/256. Three answers became correct and three became wrong. Live allocation after prefill fell, while peak memory and overall throughput did not improve.
+Volume III ([white](papers/03-physical-kv-cache.pdf) · [black](papers/03-physical-kv-cache-black.pdf)) adds a fourth GPU campaign. It tests whether physically discarding zero-weight KV entries reduces storage, peak allocation and inference time. The five-layer packed reader retained the aggregate native score of 138/256. Three answers became correct and three became wrong. Live allocation after prefill fell, while peak memory and overall throughput did not improve.
 
 | Measurement | 1.0.0 | 1.1.0 |
 |---|---:|---:|

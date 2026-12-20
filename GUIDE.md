@@ -53,7 +53,7 @@ The [model manifest](annexes/models.json) identifies the checkpoints and immutab
 
 ## Reading the physical cache results
 
-[Volume III](papers/03-physical-kv-cache.pdf) reports eight model-by-depth comparisons. [The environment record](annexes/4-environment.json) lists the device, library versions, head counts, prompt lengths and tokenizer input digests. All three tables below refer only to campaign 4.
+Volume III ([white](papers/03-physical-kv-cache.pdf) · [black](papers/03-physical-kv-cache-black.pdf)) reports eight model-by-depth comparisons. [The environment record](annexes/4-environment.json) lists the device, library versions, head counts, prompt lengths and tokenizer input digests. All three tables below refer only to campaign 4.
 
 | Table | What one row represents | Key | Rows |
 |---|---|---|---:|

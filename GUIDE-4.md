@@ -6,9 +6,14 @@ We tried it on four models. For each eligible pair, we kept one entry and double
 
 The models got **138 out of 256 answers right**, exactly the same total as the original models. Three answers improved and three got worse. The shorter cache saved memory after the models read the prompts. The full run took longer on every model.
 
-[Read Volume III](papers/03-physical-kv-cache.pdf) · [Compare the measurements](data/cache_comparison.csv) · [Explore studies 1 through 4](data/scores.csv) · [Verify the results](GUIDE.md)
+Read Volume III ([white](papers/03-physical-kv-cache.pdf) · [black](papers/03-physical-kv-cache-black.pdf)) · [Compare the measurements](data/cache_comparison.csv) · [Explore studies 1 through 4](data/scores.csv) · [Verify the results](GUIDE.md)
 
-![Five-layer packing saved 2.68% to 4.83% of the whole cache. Combined throughput fell 1.99% to 4.07% versus native attention.](assets/physical-cache.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/physical-cache-black.png">
+  <img src="assets/physical-cache.png" alt="Five-layer packing saved 2.68% to 4.83% of the whole cache. Combined throughput fell 1.99% to 4.07% versus native attention.">
+</picture>
+
+[Figure on white](assets/physical-cache.png) · [Figure on black](assets/physical-cache-black.png)
 
 ## Where did the memory go?
 
@@ -45,7 +50,12 @@ Compared with Native, 222 of 256 sequences stayed identical. All 64 locker-code 
 
 Campaign 3 scored **135/256** with R059. It multiplied probabilities after softmax. Campaign 4 adds a log weight before softmax, which is equivalent in exact arithmetic. Floating-point rounding can change the next token. The full-cache score with that implementation was **137/256**. Comparing **137 with 138** isolates the storage change in this experiment.
 
-![Campaign 3 only. Correct answers gained and lost against native attention under three selection rules.](assets/paired-results.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paired-results-black.png">
+  <img src="assets/paired-results.png" alt="Campaign 3 only. Correct answers gained and lost against native attention under three selection rules.">
+</picture>
+
+[Figure on white](assets/paired-results.png) · [Figure on black](assets/paired-results-black.png)
 
 [Return to the complete benchmark](README.md)
 

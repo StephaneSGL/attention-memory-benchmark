@@ -1,14 +1,21 @@
 # One Key per Pair
 
+**Study 15** · [White PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing.pdf) · [Black PDF](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing-black.pdf) · [Figures](FIGURES.md)
+
 [All 18 papers and reports in white and black](PAPERS.md)
 
 **Can a language model remember a long document with less GPU memory and still answer questions about it?**
 
 On Qwen3-30B-A3B-Instruct-2507, we reduced the memory used to store each token in the attention cache by **40.36%**. The model kept its original weights. On 4,883 short reading questions, accuracy stayed within **one percentage point** of the original. For longer documents, the answer depends on what you ask the model to do.
 
-Latest paper ([white](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing.pdf) · [black](https://raw.githubusercontent.com/StephaneSGL/attention-memory-benchmark/main/papers/15-reading-and-writing-black.pdf)) · [Compare 48 writing samples](studies/15/writing.html) · [Reproduce the results](GUIDE.md) · [GitHub](https://github.com/StephaneSGL/attention-memory-benchmark) · [Hugging Face](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark)
+[Compare 48 writing samples](studies/15/writing.html) · [Reproduce the results](GUIDE.md) · [GitHub](https://github.com/StephaneSGL/attention-memory-benchmark) · [Hugging Face](https://huggingface.co/datasets/StephaneGSL/attention-memory-benchmark)
 
-![KV cache storage fell from 98,304 to 58,624 bytes per token. Only the short reading interval fits entirely inside the one-point margin.](assets/study-15.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/study-15-black.png">
+  <img src="assets/study-15.png" alt="KV cache storage fell from 98,304 to 58,624 bytes per token. Only the short reading interval fits entirely inside the one-point margin.">
+</picture>
+
+[Figure on white](assets/study-15.png) · [Figure on black](assets/study-15-black.png)
 
 ## What changes on a GPU?
 

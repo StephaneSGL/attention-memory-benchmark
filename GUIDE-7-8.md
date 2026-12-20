@@ -1,6 +1,8 @@
 # Independent questions and long generation
 
-[Volume VI](papers/06-independent-tests.pdf) covers two complete test splits. [Volume VII](papers/07-long-context.pdf) covers eight inventory questions and a numbered sequence. The two studies ran independently on separate NVIDIA RTX PRO 6000 Blackwell Server Edition 96 GB cards. Both used [Qwen3-30B-A3B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/tree/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe) with unchanged BF16 weights. No fine-tuning was involved.
+Volume VI ([white](papers/06-independent-tests.pdf) · [black](papers/06-independent-tests-black.pdf)) covers two complete test splits. Volume VII ([white](papers/07-long-context.pdf) · [black](papers/07-long-context-black.pdf)) covers eight inventory questions and a numbered sequence. The two studies ran independently on separate NVIDIA RTX PRO 6000 Blackwell Server Edition 96 GB cards. Both used [Qwen3-30B-A3B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/tree/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe) with unchanged BF16 weights. No fine-tuning was involved.
+
+Routing comparison ([white](assets/routing-effect.png) · [black](assets/routing-effect-black.png)) · Cache storage ([white](assets/long-storage.png) · [black](assets/long-storage-black.png))
 
 ## How to check the results
 

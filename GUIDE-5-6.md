@@ -4,7 +4,7 @@ At 32,736 prompt tokens, storing one key and value per eligible pair cut the cac
 
 ## 5. Packing every layer
 
-[Volume IV · All-layer measurements](papers/04-all-layer-kv-cache.pdf) · [Results at 32,736 tokens](assets/32k-results.png)
+Volume IV · All-layer measurements ([white](papers/04-all-layer-kv-cache.pdf) · [black](papers/04-all-layer-kv-cache-black.pdf)) · Results at 32,736 tokens ([white](assets/32k-results.png) · [black](assets/32k-results-black.png))
 
 Each model used its [pinned checkpoint](annexes/models.json) on an RTX PRO 6000 Blackwell 96 GB. The native run used scaled dot product attention with a BF16 cache. The packed run applied R059 in every attention layer. The first four positions and the unfinished tail remained intact. Within each eligible 32-token block, the reader gave one member of each pair double weight and discarded the other after the block. The cache retained the original position indices for decoding.
 
@@ -18,7 +18,7 @@ On 52 of the 69 short questions where packing lost a correct answer, the first g
 
 ## 6. Keeping every position in Qwen3-30B-A3B
 
-[Volume V · Router-guided KV storage](papers/05-moe-cache.pdf) · [Layer sensitivity](assets/router-sensitivity.png)
+Volume V · Router-guided KV storage ([white](papers/05-moe-cache.pdf) · [black](papers/05-moe-cache-black.pdf)) · Layer sensitivity ([white](assets/router-sensitivity.png) · [black](assets/router-sensitivity-black.png))
 
 The experiment kept the weights, prefill computation and expert router unchanged. Both variants stored the prefix in signed INT8 for 40 of 48 layers. Each 128-element key or value had its own FP16 scale. The remaining eight layers and every new token stayed in BF16. Layer indices start at zero.
 
